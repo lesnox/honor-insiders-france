@@ -44,7 +44,14 @@ window.CONTENU = {
       gamme: "Magic",
       chapo: "Avec le téléconvertisseur G500 et sa poignée, HONOR pousse le Magic9 Pro Max jusqu'à 500 mm en équivalent, une première sur smartphone. Ce que contient le kit, comment il fonctionne et à qui il s'adresse.",
       images: [
-        { src: "https://www-file.honor.com/content/dam/honor/cn/product/accessories/honor-m9-g500/assets/imgs/section-kv/sec1-product-pc.svg", legende: "Le téléconvertisseur G500 et sa poignée photo (visuel officiel HONOR)" }
+        { src: "images/g500/arc-de-triomphe.jpg", legende: "L'Arc de Triomphe depuis les Champs-Élysées, au coucher du soleil" },
+        { src: "https://www-file.honor.com/content/dam/honor/cn/product/accessories/honor-m9-g500/assets/imgs/section-kv/sec1-product-pc.svg", legende: "Le téléconvertisseur G500 et sa poignée photo (visuel officiel HONOR)" },
+        { src: "images/g500/casse-noisette.jpg", legende: "Un soldat casse-noisette sur une façade décorée pour Noël" },
+        { src: "images/g500/robe-lolita.jpg", legende: "Une robe tout en dentelle, saisie de loin sur une place" },
+        { src: "images/g500/escaliers.jpg", legende: "Les lignes d'un escalier de granit" },
+        { src: "images/g500/bateau-poseidon.jpg", legende: "Le Poseidon et les reflets de l'eau" },
+        { src: "images/g500/bitte-amarrage.jpg", legende: "Une bitte d'amarrage rouillée, avec un joli flou d'arrière-plan" },
+        { src: "images/g500/fleurs.jpg", legende: "Bruyères et chrysanthèmes chez un fleuriste" }
       ],
       corps: [
         { p: "Présenté avec la série Magic9 le 28 septembre en Chine, le téléconvertisseur HONOR G500 est l'accessoire le plus spectaculaire du Magic9 Pro Max. En Chine, on le surnomme le « canon géant » (巨炮), par opposition au petit G200 de 200 mm, dit « pouce ». HONOR le présente comme le premier téléconvertisseur de 500 mm pour smartphone : les modèles concurrents restaient jusqu'ici sous les 400 mm." },
@@ -69,6 +76,8 @@ window.CONTENU = {
         ] },
         { h: "Prix et compatibilité" },
         { p: "Le G500 est réservé au Magic9 Pro Max, seul modèle de la série à avoir le téléobjectif adapté. Pour les autres, HONOR propose le G200 de 200 mm, bien plus discret avec ses 81 mm pour 88 g, mais il ne se monte pas sur tous les modèles : vérifiez la compatibilité avant d'acheter. En Chine, le kit G500 avec sa poignée est vendu un peu moins de 2 000 yuans sur la boutique officielle HONOR de JD.com. Aucune sortie en France n'est annoncée pour l'instant : il faut passer par l'import." },
+        { h: "Mes photos" },
+        { p: "Les photos de cet article sont les miennes, prises avec le Magic9 Pro Max et son kit photo, en Chine et à Paris. Le téléobjectif permet de saisir une scène de loin, sans se faire remarquer, et d'isoler un détail : une façade, une texture, un reflet sur l'eau. Le flou d'arrière-plan, naturel à longue focale, fait le reste." },
         { h: "Mon avis" },
         { p: "Dans mon test du Magic9 Pro Max, le kit photo est ce qui m'a le plus marqué : c'est lui qui fait passer le téléphone d'excellent photophone à véritable outil de prise de vue. Il ne remplacera pas un appareil photo hybride avec un vrai téléobjectif, mais pour la Lune, un concert ou une sortie nature, il permet des images qu'aucun smartphone seul ne peut faire. Mon test complet du Magic9 Pro Max est à lire sur le site." }
       ],
