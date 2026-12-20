@@ -113,7 +113,7 @@ section.soft{background:var(--soft)}
 .source{font-size:15px;color:var(--mute);border-top:1px solid var(--line);margin-top:32px;padding-top:16px}
 .source a{color:var(--acc)}
 .notes{display:grid;gap:10px;margin:8px 0 4px}
-.note{display:grid;grid-template-columns:110px minmax(0,1fr) 46px;gap:12px;align-items:center;font-size:15px}
+.note{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 52px;gap:12px;align-items:center;font-size:15px}
 .bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:#13a36b}
 .pm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
 .pm ul{margin:0}
@@ -299,9 +299,10 @@ footer strong{color:var(--band-ink)}
   const embed = (src, titre) => `<div class="vid"><iframe src="${esc(src)}" title="${esc(titre)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
   const vcard = v => { const id = ytId(v.id); if (!id) return '';
     return `<a class="vcard" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" data-yt="${id}"><div class="th"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/cover-videos.svg'"><span></span></div><h3>${esc(v.titre)}</h3>${v.date ? `<p>${fdate(v.date)}</p>` : ''}</a>`; };
+  const plUrl = ch.playlistUrl || ch.url;
   const chaineBloc = () => framed || !ch.playlist
-    ? `<div class="chan"><a href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener"><img src="images/cover-videos.svg" alt="Chaîne YouTube ${esc(ch.nom)}"></a><div><h3 style="font-size:26px">${esc(ch.nom || 'Ma chaîne')}</h3><p style="color:var(--mute)">Tests de smartphones, avis produits et capsules vidéo. Sur le site en ligne, les dernières vidéos de la chaîne s'affichent ici automatiquement.</p><a class="btn" href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener">Voir la chaîne</a></div></div>`
-    : `<div class="chan"><div>${embed('https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(ch.playlist), 'Dernières vidéos de ' + (ch.nom || 'la chaîne'))}</div><div><h3 style="font-size:26px">${esc(ch.nom || 'Ma chaîne')}</h3><p style="color:var(--mute)">Tests de smartphones, avis produits et capsules vidéo. Les dernières vidéos s'ajoutent ici automatiquement.</p><a class="btn" href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener">S'abonner à la chaîne</a></div></div>`;
+    ? `<div class="chan"><a href="${esc(safeUrl(plUrl))}" target="_blank" rel="noopener"><img src="images/cover-videos.svg" alt="Playlist ${esc(ch.playlistNom || '')} de ${esc(ch.nom)}"></a><div><h3 style="font-size:26px">Mes vidéos ${esc(ch.playlistNom || '')}</h3><p style="color:var(--mute)">Tests, prises en main et capsules vidéo sur la marque, extraits de la chaîne ${esc(ch.nom || '')}. Sur le site en ligne, la playlist se lit directement ici.</p><a class="btn" href="${esc(safeUrl(plUrl))}" target="_blank" rel="noopener">Voir la playlist</a></div></div>`
+    : `<div class="chan"><div>${embed('https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(ch.playlist), 'Playlist ' + (ch.playlistNom || '') + ' de ' + (ch.nom || 'la chaîne'))}</div><div><h3 style="font-size:26px">Mes vidéos ${esc(ch.playlistNom || '')}</h3><p style="color:var(--mute)">Tests, prises en main et capsules vidéo sur la marque, extraits de la chaîne ${esc(ch.nom || '')}. Utilise le bouton de liste du lecteur pour parcourir toutes les vidéos.</p><a class="btn" href="${esc(safeUrl(plUrl))}" target="_blank" rel="noopener">Ouvrir la playlist sur YouTube</a> <a class="btn" style="background:var(--soft);color:var(--ink)" href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener">S'abonner</a></div></div>`;
   const card = a => `<a class="card" href="#article-${esc(a.slug)}">${cover(a) ? `<div class="pic"><img src="${esc(cover(a))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${esc(a.couverture || 'images/cover-rumeur.svg')}'"></div>` : ''}
       <div class="meta top-meta">${tag(a.type)}<span>${esc(a.gamme)}</span>${a.type === 'rumeur' ? dots(a.fiabilite) : ''}</div>
       <h3>${esc(a.titre)}</h3><p>${esc(a.chapo)}</p>
@@ -377,8 +378,8 @@ footer strong{color:var(--band-ink)}
       if (a.type === 'test' || a.type === 'comparatif') {
         const vals = (a.notes || []).filter(n => typeof n.note === 'number');
         const m = vals.length ? vals.reduce((s, n) => s + n.note, 0) / vals.length : null;
-        const moy = m === null ? '' : ' · ' + (Number.isInteger(m) ? String(m) : m.toFixed(1).replace('.', ',')) + '/10';
-        const notes = (a.notes || []).length ? `<div class="notes">${a.notes.map(n => `<div class="note"><span>${esc(n.critere)}</span><div class="bar"><i style="width:${typeof n.note === 'number' ? n.note * 10 : 0}%"></i></div><b>${typeof n.note === 'number' ? n.note : '–'}/10</b></div>`).join('')}</div>` : '';
+        const moy = m === null || a.type === 'comparatif' ? '' : ' · ' + (Number.isInteger(m) ? String(m) : m.toFixed(1).replace('.', ',')) + '/10';
+        const notes = (a.notes || []).length ? `<div class="notes">${a.notes.map(n => `<div class="note"><span>${esc(n.critere)}</span><div class="bar"><i style="width:${typeof n.note === 'number' ? n.note * 10 : 0}%"></i></div><b>${typeof n.note === 'number' ? String(n.note).replace('.', ',') : '–'}/10</b></div>`).join('')}</div>` : '';
         const duel = (a.duel || []).length ? `<div class="scroll"><table class="duel"><thead><tr><th>Critère</th><th>Gagnant</th><th>Pourquoi</th></tr></thead><tbody>${a.duel.map(d => `<tr><td>${esc(d.critere)}</td><td>${esc(d.gagnant)}</td><td>${esc(d.detail)}</td></tr>`).join('')}</tbody></table></div>` : '';
         const li = l => (l || []).map(i => `<li>${esc(i)}</li>`).join('');
         extra = `${a.modele ? '<div class="flag">Modèle de mise en page : aucune note réelle</div>' : ''}
@@ -425,7 +426,7 @@ footer strong{color:var(--band-ink)}
     },
     videos() {
       return `<section><div class="wrap"><h1 style="font-size:clamp(32px,4vw,46px)">Vidéos</h1>
-        <p class="chapo">Les tests et capsules vidéo de la chaîne ${esc(ch.nom || '')}.</p>${chaineBloc()}
+        <p class="chapo">Toutes mes vidéos consacrées à HONOR, tirées de la chaîne ${esc(ch.nom || '')}.</p>${chaineBloc()}
         ${(C.videos || []).length ? `<h2 style="margin-top:40px;font-size:24px">Nos vidéos à ne pas manquer</h2><div class="vgrid">${C.videos.map(vcard).join('')}</div>` : ''}</div></section>`;
     },
     recherche() {

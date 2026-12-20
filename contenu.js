@@ -17,7 +17,8 @@
     fiabilite : 1 à 5, uniquement pour les rumeurs
     statut    : "En cours" | "Confirmée" | "Démentie", uniquement pour les rumeurs
     une       : true pour mettre l'article à la une (un seul à la fois)
-    notes     : pour les tests : [{ critere: "Écran", note: 9 }, ...] ; note: null = pas encore noté
+    notes     : pour les tests : [{ critere: "Écran", note: 9 }, ...] (demi-points possibles : 8.5) ;
+                pour les comparatifs : une note globale par téléphone [{ critere: "HONOR 400", note: 8 }, ...]
     verdict, plus, moins : pour les tests et comparatifs
     duel      : pour les comparatifs : [{ critere: "Écran", gagnant: "HONOR 400", detail: "..." }, ...]
     origine   : pour les tests, d'où vient l'exemplaire (acheté, prêté...)
@@ -109,7 +110,7 @@ window.CONTENU = {
       "chapo": "Écran incurvé lumineux, capteur de 200 Mpx et batterie endurante : le HONOR 90 est un milieu de gamme très équilibré, à condition de ne pas compter sur le zoom ni sur le haut-parleur.",
       "origine": "Test réalisé dans le cadre du programme Testeur Sosh. Prix au moment du test : 499 € en 512 Go.",
       "verdict": "Un milieu de gamme très équilibré, idéal si l'on veut de l'autonomie et de belles photos sans zoom. Ceux qui tiennent au son ou au zoom regarderont plus haut en gamme.",
-      "notes": [],
+      "notes": [{"critere": "Design", "note": 8.5}, {"critere": "Écran", "note": 9}, {"critere": "Performances", "note": 8}, {"critere": "Photo", "note": 7.5}, {"critere": "Autonomie", "note": 9.5}, {"critere": "Son", "note": 5}],
       "plus": [
         "Design incurvé élégant",
         "Écran AMOLED 120 Hz lumineux, avec un PWM à 3 840 Hz qui ménage les yeux",
@@ -231,7 +232,7 @@ window.CONTENU = {
       "chapo": "Après un mois d'utilisation, le Magic5 Lite convainc par son écran, sa fluidité et ses deux jours d'autonomie. La photo, elle, déçoit.",
       "origine": "Exemplaire prêté par Sosh (programme Testeur Sosh), utilisé environ un mois. Prix au moment du test : 379 €.",
       "verdict": "Un smartphone fluide et endurant, que je recommande à ceux qui ne placent pas la photo en priorité. Côté photo, il est en retrait par rapport aux HONOR de 2022.",
-      "notes": [],
+      "notes": [{"critere": "Design", "note": 8}, {"critere": "Écran", "note": 8.5}, {"critere": "Performances", "note": 7.5}, {"critere": "Photo", "note": 5}, {"critere": "Autonomie", "note": 9}, {"critere": "Logiciel", "note": 5}],
       "plus": [
         "Écran AMOLED 120 Hz lumineux et fluide",
         "Environ deux jours d'autonomie",
@@ -351,7 +352,7 @@ window.CONTENU = {
       "chapo": "Écran superbe, puissance de pointe, IA utile et sept ans de mises à jour : le Magic7 Pro joue dans la cour des grands, avec quelques compromis sur le téléobjectif et l'autonomie.",
       "origine": "Test réalisé dans le cadre du programme Testeur Sosh, sur plusieurs mois (photos de janvier à mai 2025). Prix de lancement chez Sosh : 1 099 €.",
       "verdict": "Un sérieux concurrent sur le marché premium, que je recommande aux utilisateurs exigeants, en acceptant quelques compromis sur l'autonomie et la régularité du téléobjectif.",
-      "notes": [],
+      "notes": [{"critere": "Design", "note": 8.5}, {"critere": "Écran", "note": 9}, {"critere": "Performances", "note": 9.5}, {"critere": "Photo", "note": 8.5}, {"critere": "Autonomie", "note": 7.5}, {"critere": "Logiciel", "note": 9}, {"critere": "Son", "note": 8.5}],
       "plus": [
         "Écran OLED lumineux et fluide",
         "Performances de très haut niveau",
@@ -493,7 +494,7 @@ window.CONTENU = {
       "chapo": "Capteur de 200 Mpx bluffant, design fin, grosse batterie et filtres portrait réussis : le HONOR 400 est un très bon rapport qualité-prix, tant qu'on ne lui demande pas de jouer en haute performance.",
       "origine": "Test réalisé dans le cadre du programme Testeur Sosh.",
       "verdict": "Un excellent compagnon du quotidien au très bon rapport qualité-prix. Je le recommande pour la photo, la vidéo, les réseaux sociaux et la bureautique légère, pas aux joueurs exigeants.",
-      "notes": [],
+      "notes": [{"critere": "Design", "note": 9}, {"critere": "Écran", "note": 8}, {"critere": "Performances", "note": 6.5}, {"critere": "Photo", "note": 9}, {"critere": "Autonomie", "note": 8.5}, {"critere": "Son", "note": 8.5}],
       "plus": [
         "Écran AMOLED 120 Hz",
         "Design fin et léger",
@@ -611,6 +612,7 @@ window.CONTENU = {
     {
       "slug": "comparatif-honor-400-vs-honor-200-pro",
       "type": "comparatif",
+      "notes": [{"critere": "HONOR 400", "note": 8}, {"critere": "HONOR 200 Pro", "note": 8.5}],
       "couverture": "images/cover-400-vs-200pro.svg",
       "titre": "HONOR 400 ou HONOR 200 Pro : lequel choisir ?",
       "date": "2025-06-13",
@@ -675,6 +677,7 @@ window.CONTENU = {
     {
       "slug": "comparatif-galaxy-s26-ultra-vs-honor-magic8-pro",
       "type": "comparatif",
+      "notes": [{"critere": "Galaxy S26 Ultra", "note": 8.5}, {"critere": "HONOR Magic8 Pro", "note": 9}],
       "couverture": "images/cover-s26u-vs-magic8pro.svg",
       "titre": "Galaxy S26 Ultra ou HONOR Magic8 Pro : mon ressenti de testeur",
       "date": "2026-06-17",
@@ -949,13 +952,15 @@ window.CONTENU = {
     }
   ],
   /*
-    CHAÎNE YOUTUBE : la page Vidéos affiche automatiquement les dernières vidéos
-    de la chaîne (liste "uploads"). Rien à mettre à jour.
+    CHAÎNE YOUTUBE : la rubrique Vidéos affiche automatiquement la playlist HONOR
+    de la chaîne (toutes les vidéos ajoutées à cette playlist). Rien à mettre à jour.
   */
   chaine: {
     nom: "Opinion Tech 4.0",
     url: "https://www.youtube.com/@techavis",
-    playlist: "UUQxY4oQGVk2GnO-A1pZWfnA"
+    playlist: "PLwiE0kZ6Y8WYCtCU-CK23izaWg3mjXqhT",
+    playlistNom: "HONOR",
+    playlistUrl: "https://www.youtube.com/playlist?list=PLwiE0kZ6Y8WYCtCU-CK23izaWg3mjXqhT"
   },
 
   /*
