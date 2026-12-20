@@ -169,13 +169,17 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 .tools{display:flex;gap:6px;align-items:center;margin-left:8px}
 .ibtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 12px;border-radius:10px;border:0;background:#ffffff14;color:var(--band-ink);font:600 14px Inter,sans-serif;cursor:pointer;text-decoration:none}
 .ibtn.ico{padding:0}
+#install{gap:6px}
+@media(max-width:520px){#install span{display:none}#install{padding:0}}
 .ibtn:hover{background:#ffffff26}
 .tabbar{display:none}
 header{padding-top:env(safe-area-inset-top)}
 [hidden]{display:none!important}
 @media(max-width:1024px){
   .top{flex-wrap:nowrap;padding-top:0}
-  .logo{font-size:16px}
+  .logo{font-size:16px;flex:1 1 auto;min-width:0}
+  .logo span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .tools{flex:none;margin-left:8px}
   header #menu{display:none}
   .tools{margin-left:auto}
   .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--band);border-top:1px solid #ffffff1a;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
@@ -230,7 +234,7 @@ footer strong{color:var(--band-ink)}
       <a href="#a-propos">À propos</a>
     </nav>
     <div class="tools">
-      <button class="ibtn" id="install" type="button" hidden>Installer</button>
+      <button class="ibtn" id="install" type="button" hidden aria-label="Installer l'appli"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Installer</span></button>
       <a class="ibtn ico" href="#recherche" aria-label="Rechercher"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
     </div>
   </div>
