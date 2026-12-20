@@ -248,12 +248,12 @@ footer strong{color:var(--band-ink)}
 <div class="news-band">
   <div class="wrap">
     <div>
-      <h2>La semaine HONOR, chaque dimanche</h2>
-      <p>Les news, les rumeurs qui montent et les événements à venir, résumés en cinq minutes.</p>
+      <h2>La quinzaine HONOR, un dimanche sur deux</h2>
+      <p>Les tests, les news, les rumeurs qui montent et les événements à venir, résumés en cinq minutes. <a href="#lettres" style="color:#fff">Voir les anciennes lettres</a></p>
     </div>
     <div>
       <form id="nl" novalidate>
-        <input id="nl-email" type="email" placeholder="ton@adresse.fr" aria-label="Adresse e-mail" autocomplete="email">
+        <input id="nl-email" name="EMAIL" type="email" placeholder="ton@adresse.fr" aria-label="Adresse e-mail" autocomplete="email" required><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <button class="btn" type="submit">S'abonner</button>
       </form>
       <p class="msg" id="nl-msg" aria-live="polite"></p>
@@ -270,11 +270,13 @@ footer strong{color:var(--band-ink)}
       <a href="#contact">Contact</a>
       <a href="#mentions-legales">Mentions légales</a>
       <a href="#guide-indice">Notre indice de fiabilité</a>
+      <a href="#lettres">La quinzaine HONOR</a>
     </nav>
   </div>
 </footer>
 
 <script src="contenu.js"></script>
+<script src="lettres.js"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -427,6 +429,14 @@ footer strong{color:var(--band-ink)}
           <p style="font-size:14px;color:var(--mute);margin:0">Une vérification anti-robot s'affiche après l'envoi. Tu peux aussi écrire directement à <span class="mail"></span>.</p>
         </form></div></div>`;
     },
+    lettres() {
+      const L = window.LETTRES || [];
+      const titreArt = s => { const a = arts.find(x => x.slug === s); return a ? `<li><a href="#article-${esc(a.slug)}" style="color:var(--acc)">${esc(a.titre)}</a></li>` : ''; };
+      return `<div class="page"><div class="wrap"><h1>La quinzaine HONOR</h1>
+        <p class="chapo">La lettre de HONOR Insiders France, un dimanche sur deux : les tests, les news, les rumeurs et l'agenda. Inscription gratuite en bas de page.</p>
+        ${L.map(l => `<div class="box"><h3>${esc(l.titre)} · ${fdate(l.date)}</h3><p>${esc(l.intro)}</p><ul>${l.articles.map(titreArt).join('')}</ul><p style="margin:0"><a class="btn" href="${esc(l.fichier)}" target="_blank" rel="noopener">Lire la lettre</a></p></div>`).join('') || '<p class="empty">La première lettre arrive bientôt.</p>'}
+      </div></div>`;
+    },
     merci() {
       return `<div class="page"><div class="wrap"><h1>Message envoyé</h1><p class="chapo">Merci ! Ton message est bien parti, je te réponds au plus vite.</p><p><a class="btn" href="#accueil">Retour à l'accueil</a></p></div></div>`;
     },
@@ -454,7 +464,7 @@ footer strong{color:var(--band-ink)}
       const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.navigator.standalone;
       return `<div class="page"><div class="wrap"><h1>Plus</h1>
         <div class="plus-list">
-          <a href="#news">News</a><a href="#evenements">Événements</a><a href="#guides">Guides</a>
+          <a href="#news">News</a><a href="#evenements">Événements</a><a href="#guides">Guides</a><a href="#lettres">La quinzaine HONOR</a>
           <a href="#recherche">Rechercher</a><a href="#a-propos">À propos</a><a href="#contact">Contact</a><a href="#mentions-legales">Mentions légales</a>
         </div>
         <div class="hint"><strong>Installer l'appli</strong><br>${ios
@@ -494,6 +504,7 @@ footer strong{color:var(--band-ink)}
     else if (h === 'a-propos') html = views.apropos();
     else if (h === 'contact') html = views.contact();
     else if (h === 'merci') html = views.merci();
+    else if (h === 'lettres') html = views.lettres();
     else if (h === 'mentions-legales') html = views.mentions();
     else if (h === 'guide-indice') { html = views.article('indice-de-fiabilite'); key = ''; }
     else if (h === 'accueil') html = views.accueil();
@@ -533,12 +544,15 @@ footer strong{color:var(--band-ink)}
     setTimeout(() => { const fb = document.querySelector('[data-fallback]'); if (fb && !document.querySelector('.gallery figure')) fb.hidden = false; }, 2500);
   }
 
-  document.getElementById('nl').addEventListener('submit', e => {
+  document.getElementById('nl').addEventListener('submit', async e => {
     e.preventDefault();
-    const v = document.getElementById('nl-email').value.trim(), m = document.getElementById('nl-msg');
-    m.textContent = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)
-      ? "Merci ! Inscription de démonstration : branche ce formulaire à ton outil de newsletter (voir LISEZMOI)."
-      : "Adresse e-mail invalide.";
+    const f = e.target, v = document.getElementById('nl-email').value.trim(), m = document.getElementById('nl-msg'), url = (C.newsletter || {}).brevo || '';
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { m.textContent = 'Adresse e-mail invalide.'; return; }
+    if (f.querySelector('[name=email_address_check]').value) return;
+    if (!url || framed) { m.textContent = framed ? "Aperçu : l'inscription fonctionne sur le site en ligne." : "Les inscriptions ouvrent très bientôt, merci de repasser !"; return; }
+    const d = new FormData(); d.append('EMAIL', v); d.append('email_address_check', ''); d.append('locale', 'fr');
+    try { await fetch(url, { method: 'POST', mode: 'no-cors', body: d }); m.textContent = 'Presque fini : clique sur le lien de confirmation reçu par e-mail.'; f.reset(); }
+    catch (err) { m.textContent = "L'inscription n'a pas abouti, réessaie dans un instant."; }
   });
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

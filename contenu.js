@@ -1261,6 +1261,15 @@ window.CONTENU = {
     formsubmit: ""
   },
 
+  /*
+    NEWSLETTER « La quinzaine HONOR » (Brevo) : colle ici l'adresse d'envoi de ton formulaire Brevo
+    (elle ressemble à https://xxxxxxxx.sibforms.com/serve/MUIF...). Tant qu'elle est vide,
+    le formulaire affiche « Les inscriptions ouvrent très bientôt ».
+  */
+  newsletter: {
+    brevo: ""
+  },
+
   mentions: {
     editeur: "Julien Boisseau",
     ville: "Spicheren (Moselle)"
