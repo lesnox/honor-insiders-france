@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Insiders">
 <link rel="manifest" href="manifest.webmanifest">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>HONOR Insiders France</title>
 <meta name="claude:search" content="Site de fans francophone consacré à la marque HONOR : actualités, rumeurs avec indice de fiabilité, événements avec compte à rebours, tests et guides. Mise en page magazine tech avec bandeau sombre, rubriques et articles. Ressemble à un blog tech ou un site communautaire de fans de smartphones.">
 <meta name="description" content="HONOR Insiders France : l'actu HONOR en français, les rumeurs vérifiées, les événements et des tests indépendants. Site de fans non officiel.">
@@ -310,6 +311,53 @@ footer{padding:48px 0 32px}
 .fcols a:hover{color:#fff}
 .fbot{border-top:1px solid #ffffff1a;margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
 @media(max-width:820px){.fcols{grid-template-columns:1fr 1fr}.fcols>div:first-child{grid-column:1/-1}}
+
+/* ===== Jour / nuit ===== */
+:root{--bg:light-dark(#ffffff,#000000);--soft:light-dark(#f4f5f7,#101217);--ink:light-dark(#0b0d12,#eceef2);--mute:light-dark(#5b6472,#9aa3b0);--line:light-dark(#e4e7ec,#22262f);--card2:light-dark(#0b0d12,#14171e)}
+.ev{background:var(--card2)}
+.band-tests{background:light-dark(#0b0d12,#0e1016);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ev.past{background:var(--soft)}
+#theme svg{width:21px;height:21px}
+#theme .moon{display:none}
+:root[data-theme=dark] #theme .sun{display:none}:root[data-theme=dark] #theme .moon{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #theme .sun{display:none}:root:not([data-theme=light]) #theme .moon{display:block}}
+input,textarea,select{background:var(--bg)}
+/* ===== Tablette ===== */
+@media(min-width:621px) and (max-width:900px){
+  .side{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .side h2{grid-column:1/-1}
+  .mini{grid-template-columns:1fr;gap:10px}
+  .mini .th{aspect-ratio:16/10}
+  .aside{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+}
+@media(min-width:621px) and (max-width:1024px){
+  .lead{padding-top:20px}
+  .feat-main{min-height:420px}
+  .band-tests .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* ===== Mobile ===== */
+@media(max-width:620px){
+  .wrap{padding:0 16px}
+  .lead{padding:16px 0 24px}
+  .head h2{font-size:21px}
+  .cols{gap:30px}
+  .cols .grid{gap:20px}
+  .cols .card,.related .card{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:14px;align-items:start}
+  .cols .card .pic,.related .card .pic{grid-row:1 / span 4;margin:0;aspect-ratio:1;border-radius:12px}
+  .cols .card p{display:none}
+  .cols .card h3,.related .card h3{font-size:16.5px;margin:4px 0 4px}
+  .cols .card .meta{margin-top:4px}
+  .cols .card .score{font-size:12px;padding:3px 7px;top:6px;left:6px}
+  .band-tests .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -16px;padding:0 16px 8px;scrollbar-width:none}
+  .band-tests .card{flex:0 0 80%;scroll-snap-align:start}
+  .band-tests .card p{-webkit-line-clamp:2}
+  .article p,.article li{font-size:17px}
+  .article .chapo{font-size:18px}
+  .tools-row{align-items:flex-start}
+  .by img{display:none}
+  .news-band h2{font-size:24px}
+  .fcols{gap:22px}
+}
 </style>
 </head>
 <body>
@@ -329,6 +377,7 @@ footer{padding:48px 0 32px}
     </nav>
     <div class="tools">
       <button class="ibtn" id="install" type="button" hidden aria-label="Installer l'appli"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Installer</span></button>
+      <button class="ibtn ico" id="theme" type="button" aria-label="Passer en mode jour ou nuit"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
       <a class="ibtn ico" href="#recherche" aria-label="Rechercher"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
     </div>
   </div>
@@ -372,8 +421,8 @@ footer{padding:48px 0 32px}
   </div>
 </footer>
 
-<script src="contenu.js?v=202612202053"></script>
-<script src="lettres.js?v=202612202053"></script>
+<script src="contenu.js?v=202612202056"></script>
+<script src="lettres.js?v=202612202056"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -702,6 +751,9 @@ footer{padding:48px 0 32px}
   const te = document.getElementById('today'); if (te) te.textContent = `${jours[tdy.getDay()]} ${tdy.getDate()} ${mois[tdy.getMonth()]} ${tdy.getFullYear()}`;
   const pb = document.getElementById('progress');
   addEventListener('scroll', () => { const art = document.querySelector('.article'); if (!art) { pb.style.width = 0; return; } const r = art.getBoundingClientRect(); const p = Math.min(1, Math.max(0, -r.top / (r.height - innerHeight))); pb.style.width = (p * 100) + '%'; }, { passive: true });
+  const tb = document.getElementById('theme');
+  const isDark = () => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
+  tb.addEventListener('click', () => { const t = isDark() ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('theme', t); } catch (e) {} tb.setAttribute('aria-label', t === 'dark' ? 'Passer en mode jour' : 'Passer en mode nuit'); });
   addEventListener('hashchange', route);
   route();
 }
