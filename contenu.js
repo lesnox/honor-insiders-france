@@ -175,6 +175,7 @@ window.CONTENU = {
     },
     {
       "slug": "fete-noix-de-cajou-honor-2026",
+      "une": true,
       "type": "news",
       "couverture": "images/cover-fete-cajou.svg",
       "titre": "Fête des noix de cajou : HONOR a célébré sa communauté de fans",
@@ -1244,6 +1245,27 @@ window.CONTENU = {
       lien: "#article-magic9-pro-max-lucky-red"
     }
   ],
+  /*
+    PAGE D'ACCUEIL : la bannière affiche le premier article marqué une: true.
+    S'il y en a plusieurs, ils sont tous mis en avant dans le bloc ci-dessous.
+  */
+  dossier: "Mon reportage à Shenzhen",
+
+  /*
+    CONTACT : l'adresse est écrite en deux morceaux pour compliquer la vie des robots.
+    formsubmit : après le premier message, FormSubmit t'envoie un code (une suite de lettres
+    et de chiffres). Colle-le ici pour que ton adresse n'apparaisse plus dans le formulaire.
+  */
+  contact: {
+    email: ["julien.boisseau", "hotmail.com"].join("@"),
+    formsubmit: ""
+  },
+
+  mentions: {
+    editeur: "Julien Boisseau",
+    ville: "Spicheren (Moselle)"
+  },
+
   /*
     CHAÎNE YOUTUBE : la rubrique Vidéos affiche automatiquement la playlist HONOR
     de la chaîne (toutes les vidéos ajoutées à cette playlist). Rien à mettre à jour.
