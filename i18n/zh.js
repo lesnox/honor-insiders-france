@@ -1,0 +1,771 @@
+/* HONOR Insiders France — 简体中文翻译（由 Claude 翻译，并与法语原文核对）。
+   "ui" 的键为法语界面文字。文章按 slug 编排；缺少的字段保留法语。 */
+window.I18N = {
+lang: "zh",
+ui: {
+"News": "新闻",
+"Rumeur": "爆料",
+"Test": "评测",
+"Comparatif": "对比",
+"Guide": "指南",
+"Fiabilité": "可信度",
+"Mes vidéos": "我的视频",
+"Tests, prises en main et capsules vidéo sur la marque, extraits de la chaîne": "关于品牌的评测、上手体验和短视频，来自频道",
+"Sur le site en ligne, la playlist se lit directement ici.": "在正式网站上，播放列表可直接在此播放。",
+"Voir la playlist": "查看播放列表",
+"Utilise le bouton de liste du lecteur pour parcourir toutes les vidéos.": "使用播放器的列表按钮浏览全部视频。",
+"Ouvrir la playlist sur YouTube": "在 YouTube 上打开播放列表",
+"S'abonner": "订阅",
+"Par": "作者",
+"Passé": "已结束",
+"aujourd'hui": "今天",
+"Illustration d'un smartphone vu de dos": "手机背面示意图",
+"À la une aussi": "其他头条",
+"Dernières publications": "最新发布",
+"Toutes les news": "全部新闻",
+"Rumeurs": "爆料",
+"Tout voir": "查看全部",
+"Aucune rumeur pour le moment.": "暂无爆料。",
+"À venir": "即将到来",
+"Agenda": "日程",
+"Aucun événement annoncé.": "暂无活动公布。",
+"Les tests": "评测",
+"Tous les tests": "全部评测",
+"En vidéo": "视频",
+"Toutes les vidéos": "全部视频",
+"Rechercher": "搜索",
+"Filtrer par gamme": "按系列筛选",
+"Toutes les gammes": "全部系列",
+"Événements": "活动",
+"Lancements, conférences et ouvertures de précommandes, avec le compte à rebours.": "新品发布、发布会和预购开启，附倒计时。",
+"Événements passés": "往期活动",
+"En images": "图集",
+"diaporama": "幻灯片",
+"Diaporama photo": "照片幻灯片",
+"Pause": "暂停",
+"Photo précédente": "上一张",
+"Photo suivante": "下一张",
+"Photo": "照片",
+"Indice de fiabilité": "可信度指数",
+"Comment on attribue cette note": "我们如何评定这一分数",
+"Critère": "项目",
+"Gagnant": "胜者",
+"Pourquoi": "原因",
+"Modèle de mise en page : aucune note réelle": "排版模板：并非真实评分",
+"Verdict": "结论",
+"On aime": "优点",
+"On aime moins": "不足",
+"Cet article n'est disponible qu'en français pour le moment.": "本文暂时只有法语版本。",
+"min de lecture": "分钟阅读",
+"Partager": "分享",
+"Voir le test en vidéo": "观看视频评测",
+"Source": "来源",
+"À lire aussi": "相关阅读",
+"Retour à la rubrique": "返回栏目",
+"À propos": "关于",
+"HONOR Insiders France est un site de fans indépendant, tenu par un passionné de la marque, pour suivre en français tout ce qui touche à HONOR.": "HONOR Insiders France 是一个独立的粉丝网站，由一位荣耀爱好者运营，关注荣耀的一切。网站以法语撰写，并翻译成多种语言。",
+"Ce qu'on publie": "我们发布什么",
+"Les annonces officielles, avec le prix et la disponibilité en France": "官方消息，附法国市场的价格和上市情况",
+"Les rumeurs, triées avec un indice de fiabilité de 1 à 5": "爆料，按 1 到 5 的可信度指数评级",
+"Les événements, avec compte à rebours": "活动，附倒计时",
+"Des tests faits sur plusieurs semaines, et des guides, notamment en photo et astrophoto": "历时数周的评测，以及指南，尤其是摄影和天文摄影",
+"Notre indépendance": "我们的独立性",
+"Ce site n'est pas affilié à HONOR et n'utilise pas son logo. Quand un produit nous est prêté, c'est indiqué en tête du test ; la marque ne relit jamais nos articles avant publication.": "本网站与荣耀无隶属关系，也不使用荣耀标志。如果产品是借测的，会在评测开头注明；品牌方从不在发布前审阅我们的文章。",
+"Nos sources": "我们的信息来源",
+"Chaque info renvoie à sa source d'origine : communiqués officiels, comptes de la marque, leakers reconnus, certifications et presse tech.": "每条信息都链接到原始来源：官方新闻稿、品牌账号、知名爆料人、认证信息和科技媒体。",
+"Contact": "联系",
+"Une info, une fuite, une question sur un produit HONOR ? Écris-moi, je réponds personnellement.": "有线索、爆料，或对荣耀产品有疑问？给我写信，我会亲自回复（法语或英语）。",
+"Nom": "姓名",
+"E-mail": "电子邮箱",
+"Message": "留言",
+"Envoyer": "发送",
+"Une courte vérification anti-robot protège ce formulaire. Tu peux aussi écrire directement à": "本表单有简短的人机验证保护。你也可以直接发邮件至",
+"La quinzaine HONOR": "La quinzaine HONOR（电子简报）",
+"La lettre de HONOR Insiders France, un dimanche sur deux : les tests, les news, les rumeurs et l'agenda. Inscription gratuite en bas de page.": "HONOR Insiders France 的电子简报，每两周的周日发送：评测、新闻、爆料和日程。可在页面底部免费订阅。简报为法语。",
+"Lire la lettre": "阅读简报",
+"La première lettre arrive bientôt.": "第一期简报即将推出。",
+"Message envoyé": "留言已发送",
+"Merci ! Ton message est bien parti, je te réponds au plus vite.": "谢谢！你的留言已发送，我会尽快回复。",
+"Retour à l'accueil": "返回首页",
+"Mentions légales": "法律声明",
+"Éditeur du site": "网站发布者",
+"Nom et prénom :": "姓名：",
+"Qualité : particulier (site personnel non commercial)": "身份：个人（非商业个人网站）",
+"Localité :": "所在地：",
+"E-mail :": "电子邮箱：",
+"Directeur de la publication :": "出版负责人：",
+"Hébergeur": "托管服务商",
+"GitHub Pages, service de GitHub, Inc.": "GitHub Pages，GitHub, Inc. 提供的服务",
+"88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis": "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, 美国",
+"Téléphone : +1 (877) 448-4820": "电话：+1 (877) 448-4820",
+"Marques": "商标",
+"HONOR et les noms de produits cités appartiennent à leurs propriétaires. Ce site de fans n'est ni édité, ni validé, ni sponsorisé par HONOR.": "荣耀（HONOR）及文中提及的产品名称归其所有者所有。本粉丝网站并非由荣耀发布、认可或赞助。",
+"Propriété des contenus": "内容版权",
+"Les textes, tests et photos signés Lesnox sont la propriété de leur auteur. Certaines photos d'événements proviennent des photographes officiels de HONOR et sont reproduites avec mention de leur origine.": "署名 Lesnox 的文字、评测和照片归作者所有。部分活动照片来自荣耀官方摄影师，转载时注明了出处。",
+"Formulaire de contact et données personnelles": "联系表单与个人数据",
+"Les messages envoyés depuis le formulaire de contact transitent par le service Web3Forms, qui les transmet par e-mail à l'éditeur ; une vérification anti-robot (hCaptcha) est effectuée avant l'envoi. Les données (nom, e-mail, message) servent uniquement à répondre et ne sont ni revendues ni utilisées à d'autres fins. Pour les faire supprimer, écris à l'adresse ci-dessus.": "通过联系表单发送的留言经由 Web3Forms 服务以电子邮件转发给发布者；发送前会进行人机验证（hCaptcha）。数据（姓名、邮箱、留言）仅用于回复，不会出售或用于其他目的。如需删除，请发邮件至上述地址。",
+"Cookies": "Cookie",
+"Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. Les vidéos YouTube sont intégrées en mode « confidentialité renforcée » (youtube-nocookie.com).": "本网站不设置任何广告或流量统计 Cookie。YouTube 视频以增强隐私模式嵌入（youtube-nocookie.com）。你的语言选择只保存在你的浏览器中。",
+"Ces mentions sont une traduction : seule la version française fait foi.": "本法律声明为译文，仅以法语版本为准。",
+"Vidéos": "视频",
+"Toutes mes vidéos consacrées à HONOR, tirées de la chaîne": "我关于荣耀的全部视频，来自频道",
+"Nos vidéos à ne pas manquer": "不容错过的视频",
+"Magic9, batterie, Power 3…": "Magic9、电池、Power 3…",
+"Rechercher dans tout le site": "搜索全站",
+"Plus": "更多",
+"Guides": "指南",
+"Installer l'appli": "安装应用",
+"Sur iPhone ou iPad : touche le bouton Partager de Safari, puis « Sur l’écran d’accueil ».": "在 iPhone 或 iPad 上：点按 Safari 的“共享”按钮，再选择“添加到主屏幕”。",
+"Sur Android ou sur PC (Chrome, Edge) : utilise le bouton « Installer l’appli » en haut, ou le menu du navigateur puis « Installer ».": "在 Android 或电脑上（Chrome、Edge）：使用顶部的“安装”按钮，或在浏览器菜单中选择“安装”。",
+"Langue": "语言",
+"Page introuvable": "页面不存在",
+"Les annonces officielles HONOR, avec ce que ça change pour vous en France.": "荣耀官方消息，以及它们对法国用户意味着什么。",
+"Fuites, leakers, certifications : chaque rumeur porte un indice de fiabilité de 1 à 5.": "爆料、爆料人、认证信息：每条爆料都附有 1 到 5 的可信度指数。",
+"Tests": "评测",
+"Mes tests et comparatifs de smartphones, dont ceux réalisés comme Testeur Sosh.": "我的手机评测和对比，包括作为 Sosh 测试员完成的评测。",
+"Astuces MagicOS, photo et astrophoto au smartphone.": "MagicOS 技巧、手机摄影与天文摄影。",
+"Aucun résultat.": "没有结果。",
+"Lien copié": "链接已复制",
+"Copie le lien depuis la barre d’adresse": "请从地址栏复制链接",
+"Merci de remplir les trois champs, avec une adresse e-mail valide.": "请填写全部三项，并使用有效的邮箱地址。",
+"Aperçu : l'envoi réel fonctionne sur le site en ligne.": "预览：真实发送功能仅在正式网站上可用。",
+"Le formulaire est momentanément indisponible : écris-moi directement à": "表单暂时无法使用，请直接发邮件至",
+"Coche d'abord la case anti-robot.": "请先勾选人机验证。",
+"Envoi en cours…": "正在发送…",
+"L'envoi a échoué :": "发送失败：",
+"réessaie dans un instant.": "请稍后再试。",
+"L'envoi a échoué, vérifie ta connexion et réessaie.": "发送失败，请检查网络连接后重试。",
+"Adresse e-mail invalide.": "邮箱地址无效。",
+"Aperçu : l'inscription fonctionne sur le site en ligne.": "预览：订阅功能仅在正式网站上可用。",
+"Les inscriptions ouvrent très bientôt, merci de repasser !": "订阅即将开放，欢迎稍后再来！",
+"Presque fini : clique sur le lien de confirmation reçu par e-mail.": "就差一步：请点击邮件中的确认链接。",
+"L'inscription n'a pas abouti, réessaie dans un instant.": "订阅未成功，请稍后再试。",
+"Lecture": "播放",
+"Photo en grand": "查看大图",
+"Fermer": "关闭",
+"Appli installée": "应用已安装",
+"Vidéo": "视频",
+"Passer en mode jour": "切换到浅色模式",
+"Passer en mode nuit": "切换到深色模式",
+"jours": "天",
+"jour": "天",
+"Le site des fans HONOR, indépendant et non officiel": "荣耀粉丝网站，独立且非官方",
+"Newsletter": "电子简报",
+"Le site des fans, non officiel": "非官方粉丝网站",
+"Installer": "安装",
+"Accueil": "首页",
+"Chargement…": "加载中…",
+"La quinzaine HONOR, un dimanche sur deux": "La quinzaine HONOR，每两周的周日",
+"Les tests, les news, les rumeurs qui montent et les événements à venir, résumés en cinq minutes.": "评测、新闻、热门爆料和即将到来的活动，五分钟读完（法语）。",
+"Voir les anciennes lettres": "查看往期简报",
+"L'actu HONOR en français : tests au long cours, rumeurs vérifiées, événements et reportages. Par Julien « Lesnox » Boisseau.": "来自法国的荣耀资讯：长期评测、核实过的爆料、活动和现场报道。作者 Julien「Lesnox」Boisseau。",
+"Rubriques": "栏目",
+"Le site": "网站",
+"Notre indice de fiabilité": "我们的可信度指数",
+"Suivre": "关注",
+"Chaîne YouTube": "YouTube 频道",
+"Langue : Français": "语言：简体中文",
+"© 2026 HONOR Insiders France · Site de fans indépendant, non affilié à HONOR.": "© 2026 HONOR Insiders France · 独立粉丝网站，与荣耀无隶属关系。",
+"HONOR et les noms de produits cités sont des marques de leurs propriétaires.": "荣耀及文中提及的产品名称均为其所有者的商标。",
+"HONOR Insiders France, accueil": "HONOR Insiders France，首页",
+"Choisir la langue": "选择语言",
+"Passer en mode jour ou nuit": "切换浅色或深色模式",
+"Navigation principale": "主导航",
+"ton@adresse.fr": "you@example.com",
+"Adresse e-mail": "邮箱地址",
+"Magic": "Magic",
+"Général": "综合",
+"Série chiffrée": "数字系列",
+"Power": "Power",
+"En cours": "待证实",
+"Confirmée": "已证实",
+"Démentie": "已辟谣",
+"Magic V": "Magic V",
+"Montres et audio": "手表与音频",
+"PC et tablettes": "电脑与平板",
+"HONOR Choice": "HONOR Choice"
+},
+articles: {
+"kit-photo-500-mm-honor-g500-magic9-pro-max": {
+ titre: "Magic9 Pro Max 500mm 摄影套装：详解荣耀“巨炮”",
+ chapo: "借助 G500 长焦增距镜和手柄，荣耀让 Magic9 Pro Max 达到等效 500mm，这在手机上尚属首次。套装里有什么、如何工作、适合谁，一文看懂。",
+ corps: [
+  { p: "荣耀 G500 长焦增距镜于 9 月 28 日随 Magic9 系列在中国发布，是 Magic9 Pro Max 最吸睛的配件。在中国，它被称为“巨炮”，与被称为“拇指”的 200mm 小巧增距镜 G200 相对。荣耀称其为首款 500mm 手机增距镜：此前竞品都在 400mm 以下。" },
+  { h: "工作原理" },
+  { p: "G500 通过保护壳和转接环安装在手机长焦镜头前。它把 Magic9 Pro Max 原生 85mm 焦距光学放大约 5.9 倍，达到等效 500mm。再往上则由数码变焦接手，最高可达 14000mm，当然裁切越多画质越低。" },
+  { p: "镜头后面是手机的 2 亿像素长焦传感器，配合加强的防抖。防抖必不可少：在 500mm 下，最轻微的抖动都会让构图偏移好几个画幅。" },
+  { h: "包装清单" },
+  { ul: [
+   "G500 长焦增距镜：1 片非球面镜片和 15 片球面镜片，全部为玻璃，带防眩光镀膜",
+   "一个保护壳和一个转接环，用于将其固定到手机上",
+   "一个可充电的摄影手柄，仿皮质表面，带 1/4 英寸三脚架螺口和磁吸配件接口",
+   "前后镜头盖、充电线、收纳包，以及带两个快拆扣的手绳"
+  ] },
+  { h: "支持的拍照和视频模式" },
+  { p: "装上 G500 后，相机会切换到专属模式：带动态照片的超长焦模式、录像、专为演唱会设计的舞台模式，以及可全手动调节的专业模式。" },
+  { h: "能拍什么？" },
+  { ul: [
+   "月亮：荣耀在中秋节发布该套装时，展示了细节丰富的满月照片",
+   "演唱会，坐在后排也能拍",
+   "体育赛事，坐在看台上也能拍",
+   "动物和鸟类，不会打扰到它们"
+  ] },
+  { h: "价格与兼容性" },
+  { p: "G500 仅适用于 Magic9 Pro Max，它是该系列唯一配备合适长焦镜头的机型。其他机型可选择 200mm 的 G200，长 81mm、重 88g，小巧得多，但并非所有机型都能安装：购买前请确认兼容性。在中国，G500 套装连同手柄在京东荣耀官方旗舰店售价略低于 2000 元。目前尚未宣布在法国上市，只能通过进口购买。" },
+  { h: "我的照片" },
+  { p: "本文的照片都是我用 Magic9 Pro Max 和摄影套装在中国和巴黎拍的。长焦可以远距离捕捉画面而不引人注意，还能突出某个细节：一面墙、一种纹理、水面的倒影。长焦段自然的背景虚化则让画面更出彩。" },
+  { h: "我的看法" },
+  { p: "在我的 Magic9 Pro Max 评测中，摄影套装给我留下的印象最深：正是它让这台出色的拍照手机变成了真正的拍摄工具。它无法取代配备真正长焦镜头的无反相机，但拍月亮、演唱会或户外自然时，它能拍出任何手机单独都拍不出的画面。我完整的 Magic9 Pro Max 评测可在本站阅读。" }
+ ],
+ legendes: [
+  "日落时分从香榭丽舍大街望向凯旋门",
+  "G500 长焦增距镜及摄影手柄（荣耀官方图片）",
+  "圣诞装饰外墙上的胡桃夹子士兵",
+  "一条全蕾丝连衣裙，在广场上远距离抓拍",
+  "花岗岩台阶的线条",
+  "“波塞冬”号与水面倒影",
+  "一根生锈的系缆桩，背景虚化很美",
+  "花店里的帚石楠和菊花"
+ ],
+ source: "荣耀（G500 官方产品页，中文）"
+},
+"gala-mondial-createurs-honor-2026": {
+ titre: "我在深圳参加了 2026 荣耀全球创作者盛典",
+ chapo: "Janusz Kamiński、ARRI、Magic9 Pro Max 鸿运红，还有一面签满名字的墙：12 月 16 日，我在深圳参加了荣耀全球创作者盛典。下面是我的图文和视频记录。",
+ corps: [
+  { p: "12 月 16 日，我作为荣耀粉丝来到深圳，参加 2026 荣耀全球创作者盛典。活动在大鹏新区的金沙湾拉开两天庆典的序幕，主题是“敢想，敢不同”。我还在盛典的大签名墙上留下了自己的名字，与嘉宾们的签名并列。" },
+  { h: "一场像电影一样的盛典" },
+  { p: "荣耀这次下足了功夫：下午 3 点开场，与电影频道融媒体中心合作进行直播，整场布置更像电影首映礼，而不是新品发布会。本文所有照片都是我用 Magic9 Pro Max 拍摄的。" },
+  { h: "大师对话" },
+  { p: "下午的高潮是一场关于“电影摄影的转折点”的对谈，嘉宾是两度获得奥斯卡奖的好莱坞摄影指导 Janusz Kamiński，以及北京电影学院教授穆德远。" },
+  { h: "荣耀与 ARRI，更加紧密" },
+  { p: "荣耀展示了借助 ARRI 影像科学打造的全新拍照和视频功能，口号是“让科技释放想象，让创作更自由”。大屏幕上展示了“电影级”枪式麦克风、稳定器般的运镜效果、指导拍摄的 AI 智能体，以及电影质感的动态照片。" },
+  { p: "两个品牌还以象征性的打板仪式启动了联合影像实验室，目标明确：共同探索移动影像的未来。随后，一部用 Magic9 Pro Max 在乌兹别克斯坦拍摄的短片在大银幕上放映。" },
+  { h: "奖项、嘉宾与成绩" },
+  { ul: [
+   "荣耀移动影像计划颁奖，嘉宾包括英国皇家摄影学会主席、评审团成员 Simon Hill",
+   "荣耀公布的销量：Magic9 系列位居 2026 年中国新款安卓旗舰之首，Magic9 Pro Max 位居马来西亚第四季度旗舰之首",
+   "Magic9 Pro Max 的 2026 年奖项，包括“电影质感手机”奖和最佳视频手机奖",
+   "Magic9 Pro Max 红色“鸿运红”版亮相",
+   "确认荣耀 Power 3，即品牌下一款长续航手机"
+  ] }
+ ],
+ legendes: [
+  "我在盛典签名墙上的签名：“Julien aka Lesnox”",
+  "与另一位荣耀粉丝在签名墙前合影",
+  "主持人宣布盛典开幕",
+  "舞台上的发言",
+  "关于电影摄影转折点的大师对话",
+  "两度奥斯卡得主 Janusz Kamiński 在台上",
+  "Janusz Kamiński 在发言",
+  "借助 ARRI 影像科学打造的拍照和视频新功能",
+  "枪式麦克风、稳定器效果和拍照 AI 智能体",
+  "荣耀与 ARRI 联合影像实验室启动",
+  "放映用 Magic9 Pro Max 拍摄的短片",
+  "荣耀移动影像计划的嘉宾",
+  "Magic9 系列公布的销售成绩",
+  "据荣耀称，Magic9 和 Magic9 Pro Max 销量第一",
+  "台上展示的 Magic9 Pro Max 2026 年奖项",
+  "台上展示的 Magic9 Pro Max 鸿运红",
+  "盛典期间的舞台",
+  "盛典期间的舞台"
+ ],
+ videos: [
+  "荣耀与 ARRI 影像实验室的介绍",
+  "盛典现场的氛围"
+ ],
+ source: "新浪 / 荣耀（盛典议程）"
+},
+"fete-noix-de-cajou-honor-2026": {
+ titre: "腰果节：荣耀为粉丝社区庆祝",
+ chapo: "创作者交流、与荣耀 CMO 和 CEO 见面、来自世界各地的粉丝同台：12 月 17 日，荣耀为社区举办庆典。我也在现场，用照片和视频讲给你听。",
+ corps: [
+  { p: "12 月 17 日，深圳活动的第二天献给了社区。在中国，荣耀粉丝自称“腰果”，品牌专门为他们举办节日，感谢他们的忠诚。我作为荣耀社区的一员，和来自世界各地的粉丝一起参加了活动。" },
+  { h: "我的收获" },
+  { p: "最重要的是创作者之间真正的交流。这两天里，来自世界各地的爱好者围绕品牌、产品和未来展开了热烈的讨论。" },
+  { p: "高潮时刻：我们见到了荣耀的首席营销官，并代表社区向他赠送了礼物，随后又见到了 CEO。最后，全场一起拍了一张大合照，完美收官。" },
+  { h: "舞台上" },
+  { p: "晚会在主会场开场，荣耀 CEO 李健登场，随后发表了以热爱为主题的讲话。对我们来说的重要时刻：所有海外粉丝被邀请一起登台，口号是“敢想，敢不同”。" },
+  { h: "属于社区的节日" },
+  { ul: [
+   "草坪上的户外舞台，有现场乐队、巨型“开火车”舞和灯光装置",
+   "一场关爱动物的公益活动，为“小毛孩”们捐赠了食物",
+   "一面签名墙，庆祝社区成立 6 周年",
+   "来自各国的粉丝手拿荣耀手机，自拍拍个不停"
+  ] },
+  { h: "互动体验" },
+  { p: "在室内区域，可以骑上荣耀配色的赛车摩托，在电影片场布景中摆拍，或在 DJ 表演旁遇见机器人角色。Magic9 Pro Max 鸿运红与一支真正的 ARRI 电影镜头并排展出，呼应前一天发布的合作。" },
+  { h: "摄影方面" },
+  { p: "同一天还举办了荣耀与 ARRI 影像学院的首场大师课。本文部分照片由我用 Magic9 Pro Max 拍摄，其余由活动摄影师拍摄。" }
+ ],
+ legendes: [
+  "腰果节上，来自世界各地的粉丝同台",
+  "户外舞台前的巨型“开火车”舞",
+  "与来自世界各地的粉丝合影自拍",
+  "灯光装置下的自拍",
+  "海外粉丝拿出荣耀手机",
+  "粉丝节主会场",
+  "舞台上：“热爱在心”",
+  "以热爱为主题的讲话",
+  "红毯上的会面",
+  "与其他嘉宾在会场自拍",
+  "和另一位粉丝坐在导演椅上",
+  "电影布景中的组织团队",
+  "骑上荣耀配色的摩托",
+  "被机器人角色围绕的 DJ 表演",
+  "手拿红色 Magic9 Pro Max 的机器人角色",
+  "手拿 Magic9 与机器人角色合影",
+  "Magic9 对 Magic9",
+  "展出的 Magic9 Pro Max 鸿运红",
+  "Magic9 Pro Max 旁的 ARRI 电影镜头"
+ ],
+ videos: [ "荣耀 CEO 登台" ],
+ source: "新浪 / 荣耀（粉丝节）"
+},
+"test-honor-magic9-pro-max-version-chinoise": {
+ titre: "荣耀 Magic9 Pro Max 评测（国行版，1TB）：从不卡顿的拍照旗舰",
+ chapo: "日常使用国行 16GB + 1TB 苔原绿版一个多月：始终流畅，续航一天半，照片出色，配合摄影套装更是如此。",
+ verdict: "Magic9 Pro Max 面面俱到：始终流畅，续航一天半，是当下最好的拍照手机之一。ARRI 模式和摄影套装让它成为真正的创作工具。国行版只需自行安装谷歌服务。",
+ origine: "由我们自费进口购买（国行版），日常使用一个多月。",
+ plus: [
+  "时时刻刻都很流畅",
+  "照片非常漂亮，配合摄影套装更出色",
+  "ARRI 模式一键改变画面色调氛围",
+  "一天半续航"
+ ],
+ moins: [
+  "国行版：需自行安装谷歌服务",
+  "国行版：Wear OS 手表可能不兼容"
+ ],
+ corps: [
+  { h: "评测版本" },
+  { ul: [
+   "国行版，16GB 内存 + 1TB 存储，苔原绿配色",
+   "6.8 英寸 LTPO AMOLED 屏幕，120Hz",
+   "骁龙 8 Elite Extreme Gen 6",
+   "两颗 2 亿像素传感器（主摄和长焦），ARRI 影像处理",
+   "国行版 8800mAh 硅碳电池，100W 有线和 80W 无线充电",
+   "MagicOS 11，国行版"
+  ] },
+  { h: "性能：毫无等待" },
+  { p: "用了一个多月，结论很简单：这台手机从不卡顿。应用、相机、修图：一切都秒开、流畅衔接，没有任何停顿。骁龙 8 Elite Extreme Gen 6 在日常使用中名副其实。" },
+  { h: "拍照：Magic9 Pro Max 的核心" },
+  { p: "照片简直太漂亮了。两颗 2 亿像素传感器带来丰富的细节，配上摄影套装后更是上了一个台阶，让手机变成真正的拍摄工具。" },
+  { p: "ARRI 模式是最让人开心的功能之一。它可以轻松改变画面色彩，营造不同氛围：暖调、冷调、电影感。玩起来就停不下来。" },
+  { h: "续航：一天半" },
+  { p: "凭借大容量硅碳电池，Magic9 Pro Max 在实际使用中能撑一天半，包括拍照在内。需要充电时，100W 快充也大大缩短了等待时间。" },
+  { h: "购买国行版：需要知道的事" },
+  { p: "国行版比欧版便宜，欧版要到 2027 年 1 月才上市。10 月时，一家专业经销商的 16GB + 1TB 版售价约 1387 欧元。入手前有几点需要了解。" },
+  { ul: [
+   "没有预装谷歌服务，但可以安装 Play 商店",
+   "国行 MagicOS 11 除中文和英文外还支持多种语言",
+   "据经销商称，支持法国使用的 4G 频段 20",
+   "Quick Share 以及把 Gemini 设为默认助手需要变通方法",
+   "Wear OS 手表可能无法使用",
+   "保修由进口经销商提供，而非荣耀法国"
+  ] },
+  { h: "结论" },
+  { p: "流畅、耐用、拍照强悍，Magic9 Pro Max 让我彻底爱上了。只要愿意自己配置谷歌服务，国行版就能让你在欧洲上市前抢先体验这台拍照手机。" }
+ ],
+ notes: ["设计", "屏幕", "拍照", "续航", "性能", "软件"],
+ source: "Notebookcheck（国行版进口）"
+},
+"test-honor-90": {
+ titre: "荣耀 90 评测：2 亿像素，续航持久",
+ chapo: "明亮的曲面屏、2 亿像素传感器和耐用的电池：荣耀 90 是一款非常均衡的中端机，只要你不指望变焦和扬声器。",
+ verdict: "一款非常均衡的中端机，适合想要长续航和无变焦好照片的人。看重音质或变焦的用户应考虑更高端的机型。",
+ origine: "评测为 Sosh 测试员计划的一部分。评测时价格：512GB 版 499 欧元。",
+ plus: [
+  "优雅的曲面设计",
+  "明亮的 120Hz AMOLED 屏幕，3840Hz PWM 护眼",
+  "流畅，内存充足",
+  "续航出色",
+  "白天拍照和自拍都很好",
+  "性价比高"
+ ],
+ moins: [
+  "单扬声器",
+  "2 倍以上数码变焦较弱",
+  "没有光学防抖也没有电子防抖",
+  "黑色版容易留指纹"
+ ],
+ corps: [
+  { h: "设计" },
+  { p: "荣耀 90 优雅的曲线一眼就让人喜欢。我测试的绿色版背面略带颗粒感，有闪粉效果。亮面黑色版则更容易留下指纹。" },
+  { h: "屏幕" },
+  { p: "6.7 英寸 AMOLED 曲面屏（2664 × 1200 像素，120Hz）色彩漂亮、对比度好。3840Hz PWM 减少闪烁，眼睛不易疲劳。" },
+  { h: "性能" },
+  { p: "搭载骁龙 7 Gen 1、12GB 内存和 512GB 存储，即使同时打开多个应用，手机依然流畅、反应迅速。Magic OS 7.1 简单易上手。" },
+  { h: "续航：最大亮点" },
+  { p: "在完整的一天里，从早上 9 点到晚上 7 点，使用 GPS、邮件、拍照、视频，再玩一个半小时 Pokémon Go，电量还剩 63%。" },
+  { h: "拍照" },
+  { ul: [
+   "2 亿像素主摄：白天照片细节丰富、色彩鲜艳、清晰锐利；高像素模式可以裁切而不损失太多",
+   "超广角：表现尚可，色彩比较真实",
+   "夜景模式：弱光下表现不错，但在完全黑暗中有限",
+   "5000 万像素自拍：非常好，带美颜和滤镜"
+  ] },
+  { p: "变焦是短板：超过 2 倍画质明显下降。缺少长焦镜头和防抖是部分原因，在这个价位也合乎情理。" },
+  { h: "音质" },
+  { p: "单扬声器是我最大的失望，尤其是看视频和听音乐时。" }
+ ],
+ legendes: [
+  "绿色版荣耀 90",
+  "绿色背面，略带颗粒感和闪粉",
+  "6.7 英寸曲面屏",
+  "2 亿像素主摄拍摄",
+  "荣耀 90 拍摄",
+  "夜景照片",
+  "荣耀 90 拍摄",
+  "荣耀 90 拍摄",
+  "5000 万像素前置摄像头自拍",
+  "5 倍数码变焦",
+  "10 倍数码变焦：画质明显下降"
+ ],
+ notes: ["设计", "屏幕", "性能", "拍照", "续航", "音质"],
+ source: "最初发布于 Sosh 社区"
+},
+"test-honor-magic5-lite": {
+ titre: "荣耀 Magic5 Lite 评测：流畅耐用，拍照却令人困惑",
+ chapo: "使用一个月后，Magic5 Lite 凭借屏幕、流畅度和两天续航令人信服。拍照却让人失望。",
+ verdict: "一款流畅耐用的手机，推荐给不把拍照放在首位的用户。拍照方面，它不如 2022 年的荣耀机型。",
+ origine: "Sosh 借测机（Sosh 测试员计划），使用约一个月。评测时价格：379 欧元。",
+ plus: [
+  "明亮流畅的 120Hz AMOLED 屏幕",
+  "约两天续航",
+  "骁龙 695 日常使用流畅",
+  "荣耀互联，可与荣耀电脑或平板共享"
+ ],
+ moins: [
+  "照片色彩过饱和，与现实差距大",
+  "黑色版容易脏",
+  "包装内无充电器",
+  "软件支持周期短，出厂为 Android 12",
+  "5GB 内存扩展无法关闭"
+ ],
+ corps: [
+  { h: "开箱" },
+  { p: "经典白色包装盒，USB-C 数据线，但没有充电器，这正逐渐成为常态。Device Clone（手机克隆）应用让从旧手机迁移数据变得很简单。" },
+  { h: "参数" },
+  { ul: [
+   "6.67 英寸 AMOLED 曲面屏，Full HD+，120Hz",
+   "骁龙 695，6GB 内存，128GB 存储，5G",
+   "5100mAh 电池，40W 充电",
+   "Android 12，Magic UI 6.1"
+  ] },
+  { h: "设计与手感" },
+  { p: "175 克的机身很轻，尽管是曲面屏，握持依然舒适。黑色版容易留指纹，哑光绿色版则好得多。防误触效果很好，比我的 Magic4 Pro 还好。" },
+  { h: "日常使用" },
+  { p: "屏幕很亮，无论室内还是阳光下，指纹识别也很快。底部的单扬声器在横屏时很容易被手挡住。荣耀互联用来共享文件或把屏幕投到荣耀电脑或平板上效果很好。" },
+  { h: "拍照和视频：我的失望" },
+  { p: "色彩过于饱和，偏离真实。最高 8 倍数码变焦画质下降很快，弱光下尤甚，因为没有长焦镜头和光学防抖。视频很流畅，但色彩仍然过饱和。" },
+  { h: "性能与续航" },
+  { p: "没有明显发热：Pokémon GO 和《原神》运行不卡顿。内存扩展从存储中占用 5GB 作为虚拟内存，且无法关闭。中度使用下续航约两天。" },
+  { h: "系统更新" },
+  { p: "一年大版本更新和三年安全补丁：很短，尤其对于一台出厂就是 Android 12 的手机。" }
+ ],
+ legendes: [
+  "荣耀 Magic5 Lite",
+  "开箱",
+  "包装内容",
+  "Magic5 Lite 拍摄",
+  "Magic5 Lite 拍摄",
+  "Magic5 Lite 拍摄",
+  "Magic5 Lite 拍摄",
+  "Magic5 Lite 拍摄",
+  "Magic5 Lite 拍摄",
+  "Magic5 Lite 拍摄"
+ ],
+ notes: ["设计", "屏幕", "性能", "拍照", "续航", "软件"],
+ source: "最初发布于 Sosh 社区"
+},
+"test-honor-magic7-pro": {
+ titre: "荣耀 Magic7 Pro 评测：顶级旗舰的真正对手",
+ chapo: "出色的屏幕、顶级性能、实用的 AI 和七年更新：Magic7 Pro 跻身第一梯队，只是在长焦和续航上有些妥协。",
+ verdict: "高端市场的有力竞争者，推荐给要求高的用户，前提是能接受续航和长焦稳定性上的一些妥协。",
+ origine: "评测为 Sosh 测试员计划的一部分，历时数月（照片拍摄于 2025 年 1 月至 5 月）。Sosh 首发价：1099 欧元。",
+ plus: [
+  "明亮流畅的 OLED 屏幕",
+  "顶级性能",
+  "全能拍照和强大的 AI",
+  "100W 超级快充",
+  "高端设计，IP68 和 IP69",
+  "立体声效果好",
+  "先进的安全功能（超声波指纹、3D 人脸识别）",
+  "七年系统更新"
+ ],
+ moins: [
+  "长焦虽有 2 亿像素但表现不稳定",
+  "续航不错，但作为旗舰并不突出",
+  "这个价位的预装应用令人失望",
+  "镜头模组的镀铬圈会产生反光",
+  "没有防眩光玻璃"
+ ],
+ corps: [
+  { h: "设计与手感" },
+  { p: "Magic7 Pro 优雅、手感舒适、质感十足，拥有 IP68 和 IP69 防水防尘认证。唯一的遗憾：镜头模组的镀铬圈在阳光下或隔着玻璃拍照时会产生反光。" },
+  { h: "屏幕" },
+  { p: "6.8 英寸 OLED 屏幕最高 120Hz，峰值亮度 5000 尼特，是市面上最好的屏幕之一。可惜没有用于户外的防眩光玻璃。" },
+  { h: "性能" },
+  { p: "骁龙 8 Elite 和 12GB 内存轻松应对一切：应用、3D 游戏、多任务。MagicOS 很流畅，但预装应用（Booking、LinkedIn、Amazon、TikTok、WPS Office）不该出现在旗舰机上。" },
+  { h: "拍照" },
+  { ul: [
+   "5000 万像素可变光圈主摄",
+   "5000 万像素超广角",
+   "2 亿像素长焦（3 倍变焦）"
+  ] },
+  { p: "白天和夜晚的照片都很出色。长焦是短板：色彩不稳定，细节过度平滑，镜头之间切换不够连贯。" },
+  { h: "AI 功能" },
+  { ul: [
+   "任意门：用指关节手势把文字或图片从一个应用拖到另一个应用，类似谷歌的“圈选即搜”",
+   "13 种语言实时翻译，支持对话或同传模式，并可在笔记中转写",
+   "最高 100 倍 AI 超级变焦、AI 扩图和雅顾光影影棚人像",
+   "自动总结笔记和录音，并区分发言人",
+   "视频通话中的 AI 换脸检测，宣布将通过更新推出"
+  ] },
+  { h: "系统更新" },
+  { p: "七年 Android 和安全更新：荣耀首次做到，与最新的 Google Pixel 和三星 Galaxy S 看齐。" },
+  { h: "续航与充电" },
+  { p: "5270mAh 电池在常规使用下可撑一天半，略逊于部分直接竞品。100W 快充 30 分钟出头即可从 0 充到 100%，无线充电可达 80W。" },
+  { h: "音质与安全" },
+  { p: "立体声扬声器均衡，低音尚可，音量充足。超声波指纹识别很快，3D 人脸识别足够可靠，可用于银行应用。" }
+ ],
+ legendes: [
+  "荣耀 Magic7 Pro",
+  "Magic7 Pro 的设计",
+  "镜头模组和镀铬圈",
+  "Magic7 Pro 拍摄",
+  "Magic7 Pro 拍摄",
+  "Magic7 Pro 拍摄",
+  "Magic7 Pro 拍摄",
+  "100 倍 AI 变焦的拍摄对象",
+  "AI 优化后的照片",
+  "AI 扩图之前",
+  "AI 扩图之后"
+ ],
+ notes: ["设计", "屏幕", "性能", "拍照", "续航", "软件", "音质"],
+ source: "最初发布于 Sosh 社区"
+},
+"test-honor-400": {
+ titre: "荣耀 400 日常体验：出色的伙伴，但不是游戏手机",
+ chapo: "惊艳的 2 亿像素传感器、轻薄设计、大电池和出色的人像滤镜：荣耀 400 性价比很高，只要你不要求它以高性能玩游戏。",
+ verdict: "出色的日常伙伴，性价比很高。我推荐它用于拍照、视频、社交网络和轻度办公，但不适合重度游戏玩家。",
+ origine: "评测为 Sosh 测试员计划的一部分。",
+ plus: [
+  "120Hz AMOLED 屏幕",
+  "轻薄设计",
+  "高水准拍照：2 亿像素、变焦、AI 人像",
+  "AI 图片生成视频",
+  "5300mAh 电池和 66W 充电",
+  "音量大"
+ ],
+ moins: [
+  "不支持无线充电",
+  "没有 IP68 认证",
+  "芯片应对重度游戏有限"
+ ],
+ corps: [
+  { h: "惊艳的 2 亿像素相机" },
+  { p: "2 亿像素主摄让我惊艳：清晰度令人印象深刻，即使在弱光下动态范围也不错。1200 万像素超广角够用，5000 万像素自拍镜头的肤色很自然。" },
+  { h: "AI 图片生成视频" },
+  { p: "这个功能可以把一张照片变成 5 秒的短动画视频。很好玩，非常适合发社交网络。" },
+  { h: "出色的人像滤镜" },
+  { p: "继承自荣耀 200 的胶片滤镜和雅顾光影（Harcourt）模式既优雅又非常容易使用。" },
+  { h: "设计" },
+  { p: "荣耀 400 厚 7.3 毫米、重 184 克，轻薄，长时间使用也很舒适。" },
+  { h: "音质与存储" },
+  { p: "声音响亮清晰，即使在高音量下也是如此。出厂 512GB 存储真是一种奢侈。" },
+  { h: "续航与充电" },
+  { p: "5300mAh 电池可撑一天以上。66W 有线充电大约三十分钟就能充到接近满电。" },
+  { h: "性能" },
+  { p: "骁龙 7 Gen 3 配 8GB 内存和 8GB 内存扩展，日常使用足够。在大型游戏和高强度多任务中会显出局限，处理照片或玩游戏时会发热。" },
+  { h: "屏幕与耐用性" },
+  { p: "120Hz AMOLED 直屏流畅、对比度好，但我希望在强烈阳光下能再亮一点。IP66 认证让日常使用更安心，但还达不到 IP68。" }
+ ],
+ legendes: [
+  "荣耀 400",
+  "荣耀 400",
+  "2 亿像素传感器拍摄",
+  "荣耀 400 拍摄",
+  "荣耀 400 拍摄",
+  "荣耀 400 拍摄",
+  "雅顾光影人像滤镜：鲜艳",
+  "雅顾光影人像滤镜：彩色",
+  "雅顾光影人像滤镜：经典",
+  "CC200 滤镜",
+  "轻薄设计"
+ ],
+ notes: ["设计", "屏幕", "性能", "拍照", "续航", "音质"],
+ source: "最初发布于 Sosh 社区"
+},
+"comparatif-honor-400-vs-honor-200-pro": {
+ titre: "荣耀 400 还是荣耀 200 Pro：怎么选？",
+ chapo: "荣耀 400 主打性价比，200 Pro 主打高端。逐项对比，看看哪款适合哪种用途。",
+ verdict: "荣耀 400 适合约 80% 的用户：均衡、实惠、支持周期长。200 Pro 仍是对拍照、游戏和视频有高要求，或追求高端质感用户的真正标杆。",
+ origine: "对比为 Sosh 测试员计划的一部分。参考价格：荣耀 400 约 449 欧元，荣耀 200 Pro 约 799 欧元。",
+ corps: [
+  { h: "适合谁？" },
+  { ul: [
+   "荣耀 400：想要一台均衡、实惠、耐用且支持周期长的手机；一个惊喜，尤其是白天拍照",
+   "荣耀 200 Pro：适合夜景拍照、变焦、游戏和视频，或追求高端做工"
+  ] }
+ ],
+ legendes: [ "荣耀 400 与荣耀 200 Pro" ],
+ duel: [
+  { critere: "设计", gagnant: "各有千秋", detail: "400 更轻，背面有优雅的大理石纹效果；200 Pro（199 克，曲面屏）做工更显奢华。" },
+  { critere: "屏幕", gagnant: "各有千秋", detail: "400（6.7 英寸直屏，最高 6000 尼特）户外更易看清；200 Pro（6.78 英寸 1.5K 曲面屏，HDR 4000 尼特）色彩更漂亮。" },
+  { critere: "拍照", gagnant: "各有千秋", detail: "400 的 2 亿像素在白天表现出色；200 Pro 在夜景、2.5 倍光学变焦和雅顾光影人像上胜出。" },
+  { critere: "性能", gagnant: "荣耀 200 Pro", detail: "它的骁龙 8s Gen 3 加载更快，重度使用时比 400 的骁龙 7 Gen 3 更流畅。" },
+  { critere: "系统更新", gagnant: "荣耀 400", detail: "六年大版本和安全更新，直到 2030 年；200 Pro 为四年大版本更新和五年安全更新。" },
+  { critere: "电池与充电", gagnant: "荣耀 200 Pro", detail: "容量相近（5300 对 5200mAh），但 200 Pro 支持 100W 有线和 66W 无线，400 只有 66W 有线。" }
+ ],
+ source: "最初发布于 Sosh 社区"
+},
+"comparatif-galaxy-s26-ultra-vs-honor-magic8-pro": {
+ titre: "Galaxy S26 Ultra 还是荣耀 Magic8 Pro：我作为测试员的感受",
+ chapo: "两款旗舰，同一颗芯片，两种理念：三星的“瑞士军刀”对阵荣耀的续航和性价比。",
+ verdict: "S26 Ultra 适合想要 S Pen、三星生态、防窥屏和最全能拍照的用户。Magic8 Pro 是看重性价比、续航、快充和超亮屏幕的正确选择。",
+ origine: "对比为 Sosh 测试员计划的一部分。2026 年 6 月 Sosh 价格：S26 Ultra 1469 欧元起；Magic8 Pro 12GB + 512GB 售价 1299.90 欧元，对比时促销价 929 欧元。",
+ corps: [
+  { h: "续航：差距最明显" },
+  { p: "到了晚上，Magic8 Pro 总是给我留有更多余量，而且充电非常快。S26 Ultra 用一天毫无压力，但重度使用下撑不了两天。" },
+  { h: "拍照" },
+  { ul: [
+   "S26 Ultra：2 亿像素主摄、5000 万像素超广角、5000 万像素 5 倍长焦和一颗 1000 万像素传感器；视频最高 8K",
+   "Magic8 Pro：5000 万像素主摄、5000 万像素超广角、2 亿像素“超夜景”长焦；4K 120 帧视频"
+  ] }
+ ],
+ legendes: [
+  "Galaxy S26 Ultra 与荣耀 Magic8 Pro",
+  "Magic8 Pro 拍摄",
+  "Magic8 Pro 拍摄",
+  "Magic8 Pro 拍摄",
+  "Magic8 Pro 拍摄",
+  "Galaxy S26 Ultra 拍摄",
+  "Galaxy S26 Ultra 拍摄",
+  "Galaxy S26 Ultra 100 倍变焦"
+ ],
+ duel: [
+  { critere: "设计", gagnant: "荣耀 Magic8 Pro", detail: "更紧凑，长时间单手使用更舒适；S26 Ultra 厚重但高端，大多需要双手使用。" },
+  { critere: "屏幕", gagnant: "各有千秋", detail: "三星凭借防窥屏在隐私上胜出；荣耀胜在极致亮度（官方宣称 6000 尼特）和长时间使用的舒适度。" },
+  { critere: "性能与软件", gagnant: "平局", detail: "同为骁龙 8 Elite Gen 5，两者都没有显露短板；双方都提供最多 7 年更新。" },
+  { critere: "拍照与视频", gagnant: "各有千秋", detail: "S26 Ultra 在各焦段更全能，并支持 8K 录像；Magic8 Pro 的 2 亿像素长焦在夜景和变焦时表现出色。" },
+  { critere: "电池与充电", gagnant: "荣耀 Magic8 Pro", detail: "差距最明显：6270mAh 硅碳电池、100W 有线和 80W 无线，对比 5000mAh、60W 和 25W。" },
+  { critere: "价格", gagnant: "荣耀 Magic8 Pro", detail: "便宜得多，促销时尤其如此。" }
+ ],
+ source: "最初发布于 Sosh 社区"
+},
+"test-video-honor-magic8-lite": {
+ titre: "我的荣耀 Magic8 Lite 视频评测：耐用又安心的手机",
+ chapo: "Magic8 Lite 旨在消除电量焦虑和摔坏手机的担忧。我为它做了视频评测：真实看法、使用体验和小技巧。",
+ origine: "评测为 Sosh 测试员计划的一部分。",
+ corps: [
+  { p: "荣耀把 Magic8 Lite 定位为解决两大日常烦恼的答案：电量耗尽和手机损坏。在我的视频里，我分享了坦诚的看法、使用体验和一些用好它的小技巧。" },
+  { p: "完整评测视频可在 Sosh 社区观看。" }
+ ],
+ source: "最初发布于 Sosh 社区"
+},
+"magic9-pro-max-fiche-technique": {
+ titre: "荣耀 Magic9 Pro Max：关于新旗舰你需要知道的",
+ chapo: "6.8 英寸大屏、两颗 2 亿像素传感器和硅碳电池：荣耀详细介绍了新旗舰的主要亮点。",
+ corps: [
+  { p: "Magic9 Pro Max 于 9 月在中国发布，11 月在国际市场推出，现已在法国上市。荣耀刚刚强调了它认为这款机型最重要的几点。" },
+  { h: "屏幕与芯片" },
+  { p: "6.8 英寸 LTPO AMOLED 屏幕分辨率为 2868 × 1320 像素，刷新率 120Hz。HDR 下局部亮度可达 10000 尼特，并带防眩光处理。内部搭载高通骁龙 8 Elite Extreme Gen 6。" },
+  { h: "拍照" },
+  { p: "影像模组由主摄和长焦组成，均为 2 亿像素，按 CIPA 标准宣称 8 档防抖。ARRI CINEMA 视频模式可拍摄 4K 60 帧视频。可选的长焦增距镜（G200 和 G500）可安装在镜头前。" },
+  { h: "续航与耐用性" },
+  { ul: [
+   "8000mAh 硅碳电池（国际版）",
+   "100W 有线和 80W 无线充电",
+   "IP68、IP69 和 IP69K 认证",
+   "基于 Android 17 的 MagicOS 11，带来新的 AI 功能"
+  ] },
+  { h: "对你意味着什么" },
+  { p: "这是荣耀迄今最全面的手机，尤其适合长焦拍摄。我们的完整评测将在使用几周后推出。" }
+ ],
+ source: "World Is Small"
+},
+"power-3-deux-flashs-14000-mah": {
+ titre: "荣耀 Power 3：14000mAh，还有两个像车灯一样的闪光灯？",
+ chapo: "荣耀已确认其下一款长续航手机。爆料人数码闲聊站在微博上的爆料已经透露了外观和参数。",
+ corps: [
+  { p: "Power 3 已官宣：荣耀在 12 月 16 日的活动上确认了它，预购将于 2027 年 1 月 14 日开启。其余信息只能依靠爆料。" },
+  { h: "目前流传的信息" },
+  { ul: [
+   "约 14000mAh 电池（两位爆料人信息一致）",
+   "7 英寸 1.5K 屏幕",
+   "90W 快充",
+   "天玑 8500 系列芯片，可能是天玑 8550 的特别版",
+   "两个大型环形 LED 闪光灯，酷似车灯，另加一个常规闪光灯",
+   "代号“Krupp”，酒红配色，背部三颗镜头"
+  ] },
+  { h: "我们的看法" },
+  { p: "指数 4/5：手机已官宣，信息来自数码闲聊站——中国市场最可靠的爆料人之一，并得到定焦数码的印证。价格、重量和上市国家仍然未知，包括法国。" }
+ ],
+ source: "Notebookcheck"
+},
+"magic9-pro-max-lucky-red": {
+ titre: "Magic9 Pro Max 推出红色限量版“鸿运红”",
+ chapo: "荣耀将于 12 月 24 日在中国推出旗舰机的红色版本。目前尚未宣布在法国上市。",
+ corps: [
+  { p: "年末之际，荣耀推出了名为“鸿运红”的红色 Magic9 Pro Max。这款限量版将于 12 月 24 日发售，仅限中国。" },
+  { p: "16GB 内存 + 1TB 存储版售价 8499 元（约 1270 美元）。参数不变：骁龙 8 Elite Extreme Gen 6、6.8 英寸屏幕和双 2 亿像素传感器。" },
+  { h: "法国呢？" },
+  { p: "暂无官方消息。中国专属的配色版很少来到欧洲，但如果荣耀法国宣布，我们会第一时间告诉你。" }
+ ],
+ source: "Gagadget"
+},
+"batterie-15000-mah-en-test": {
+ titre: "荣耀据称正在测试 15000mAh 电池，续航可达一周",
+ chapo: "据微博上的一条爆料，荣耀正在研发一款搭载 14000 至 15000mAh 电池的手机。",
+ corps: [
+  { p: "11 月 3 日，爆料人数码闲聊站在微博表示，荣耀正在测试一块 14000 至 15000mAh 的电池。目标是打造一台单次充电可用约一周的手机。" },
+  { h: "我们的看法" },
+  { p: "指数 3/5：消息来源可信，但没有提到具体机型，也还没有认证信息佐证。宣称约 14000mAh 的 Power 3 可能是第一步。" }
+ ],
+ source: "Clubic"
+},
+"indice-de-fiabilite": {
+ titre: "如何解读我们的爆料可信度指数",
+ chapo: "这里发布的每条爆料都有 1 到 5 的评分。下面说明它的含义以及我们如何评分。",
+ corps: [
+  { p: "荣耀的爆料常常起源于微博，然后被到处转载，缺乏甄别。我们的指数用来区分噪音和可靠信息。" },
+  { ul: [
+   "1：孤立的传言，来源不明",
+   "2：单一爆料，来源关注度低",
+   "3：多个来源信息一致",
+   "4：知名爆料人或认证文件（TENAA、3C、FCC）",
+   "5：几乎确定：官方预热或经销商页面"
+  ] },
+  { p: "当爆料被证实或辟谣时，文章会保留并更新状态。我们不会删除任何内容：这也是我们判断爆料人可信度的方式。" }
+ ]
+},
+"astrophoto-smartphone-debuter": {
+ titre: "手机天文摄影：入门指南",
+ chapo: "银河、月亮、行星合月：只要遵守几条规则，一台新款手机就能拍出漂亮的星空照片。",
+ corps: [
+  { h: "器材" },
+  { ul: [
+   "三脚架和手机夹：必不可少",
+   "遥控快门或 3 秒延时自拍",
+   "充电宝，因为寒冷会让电量迅速耗尽"
+  ] },
+  { h: "设置" },
+  { ul: [
+   "专业模式：手动对焦到无穷远，ISO 设在 800 到 3200 之间",
+   "拍深空曝光 10 到 30 秒，拍月亮则用很短的曝光",
+   "如果手机支持，使用 RAW 格式，方便后期处理"
+  ] },
+  { h: "进阶" },
+  { p: "多张叠加（堆栈）可以减少数码噪点。我们会专门写一篇完整指南，并对比不同的荣耀机型。" }
+ ]
+}
+},
+evenements: {
+"Fête des noix de cajou, la fête des fans HONOR": { titre: "腰果节：荣耀粉丝节", lieu: "中国深圳", description: "献给社区的一天：交流分享、公益活动和社区 6 周年。" },
+"Gala mondial des créateurs HONOR 2026": { titre: "2026 荣耀全球创作者盛典", lieu: "中国深圳金沙湾", description: "像电影一样拍摄的盛典、移动影像奖项、ARRI 合作和 Magic9 Pro Max 鸿运红。" },
+"Précommandes du HONOR Power 3": { titre: "荣耀 Power 3 开启预购", lieu: "中国（国际市场未公布）", description: "荣耀长续航手机开启预购，预计配备约 14000mAh 电池。" },
+"Sortie du Magic9 Pro Max Lucky Red": { titre: "Magic9 Pro Max 鸿运红发售", lieu: "仅限中国", description: "Magic9 Pro Max 红色限量版，16GB + 1TB。" }
+}
+};

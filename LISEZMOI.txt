@@ -46,3 +46,10 @@ Plus tard
 ---------
 Si tu publies beaucoup, le même design peut être transformé en thème WordPress
 pour écrire tes articles depuis une interface en ligne.
+
+LANGUES
+- Le site s'affiche en français, anglais, allemand, espagnol ou chinois simplifié.
+  Le visiteur choisit avec le bouton globe en haut (ou dans « Plus »). Par défaut, le site suit la langue de son navigateur.
+- Lien direct vers une langue : ajouter ?lang=en (ou de, es, zh) à l'adresse.
+- Les traductions sont dans le dossier i18n/. La veille quotidienne traduit chaque nouvelle rumeur.
+- Pour voir ce qui reste à traduire : node outils/traductions.mjs

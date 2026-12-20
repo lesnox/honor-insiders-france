@@ -35,6 +35,11 @@
 */
 
 window.CONTENU = {
+  /* TRADUCTIONS
+     Le site existe en français (langue d'origine), anglais, allemand, espagnol et chinois simplifié.
+     Les traductions sont dans le dossier i18n (en.js, de.js, es.js, zh.js), rangées par "slug" d'article.
+     Un article sans traduction s'affiche en français, avec une petite mention pour les lecteurs étrangers.
+     Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
       slug: "kit-photo-500-mm-honor-g500-magic9-pro-max",

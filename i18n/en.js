@@ -1,0 +1,771 @@
+/* HONOR Insiders France — English translation (written by Claude, reviewed against the French original).
+   Keys of "ui" are the French interface strings. Articles are keyed by slug; any field left out stays in French. */
+window.I18N = {
+lang: "en",
+ui: {
+"News": "News",
+"Rumeur": "Rumour",
+"Test": "Review",
+"Comparatif": "Comparison",
+"Guide": "Guide",
+"Fiabilité": "Reliability",
+"Mes vidéos": "My videos",
+"Tests, prises en main et capsules vidéo sur la marque, extraits de la chaîne": "Reviews, hands-ons and short videos about the brand, from the channel",
+"Sur le site en ligne, la playlist se lit directement ici.": "On the live site, the playlist plays right here.",
+"Voir la playlist": "See the playlist",
+"Utilise le bouton de liste du lecteur pour parcourir toutes les vidéos.": "Use the player's list button to browse all the videos.",
+"Ouvrir la playlist sur YouTube": "Open the playlist on YouTube",
+"S'abonner": "Subscribe",
+"Par": "By",
+"Passé": "Past",
+"aujourd'hui": "today",
+"Illustration d'un smartphone vu de dos": "Illustration of a smartphone seen from the back",
+"À la une aussi": "Also featured",
+"Dernières publications": "Latest stories",
+"Toutes les news": "All news",
+"Rumeurs": "Rumours",
+"Tout voir": "See all",
+"Aucune rumeur pour le moment.": "No rumours for now.",
+"À venir": "Coming up",
+"Agenda": "Calendar",
+"Aucun événement annoncé.": "No events announced.",
+"Les tests": "Reviews",
+"Tous les tests": "All reviews",
+"En vidéo": "On video",
+"Toutes les vidéos": "All videos",
+"Rechercher": "Search",
+"Filtrer par gamme": "Filter by range",
+"Toutes les gammes": "All ranges",
+"Événements": "Events",
+"Lancements, conférences et ouvertures de précommandes, avec le compte à rebours.": "Launches, keynotes and pre-order openings, with a countdown.",
+"Événements passés": "Past events",
+"En images": "In pictures",
+"diaporama": "slideshow",
+"Diaporama photo": "Photo slideshow",
+"Pause": "Pause",
+"Photo précédente": "Previous photo",
+"Photo suivante": "Next photo",
+"Photo": "Photo",
+"Indice de fiabilité": "Reliability score",
+"Comment on attribue cette note": "How we assign this score",
+"Critère": "Criterion",
+"Gagnant": "Winner",
+"Pourquoi": "Why",
+"Modèle de mise en page : aucune note réelle": "Layout template: no real scores",
+"Verdict": "Verdict",
+"On aime": "We like",
+"On aime moins": "We like less",
+"Cet article n'est disponible qu'en français pour le moment.": "This article is only available in French for now.",
+"min de lecture": "min read",
+"Partager": "Share",
+"Voir le test en vidéo": "Watch the video review",
+"Source": "Source",
+"À lire aussi": "Read also",
+"Retour à la rubrique": "Back to the section",
+"À propos": "About",
+"HONOR Insiders France est un site de fans indépendant, tenu par un passionné de la marque, pour suivre en français tout ce qui touche à HONOR.": "HONOR Insiders France is an independent fan site, run by a brand enthusiast, to follow everything about HONOR — written in French and translated into several languages.",
+"Ce qu'on publie": "What we publish",
+"Les annonces officielles, avec le prix et la disponibilité en France": "Official announcements, with prices and availability in France",
+"Les rumeurs, triées avec un indice de fiabilité de 1 à 5": "Rumours, rated with a reliability score from 1 to 5",
+"Les événements, avec compte à rebours": "Events, with a countdown",
+"Des tests faits sur plusieurs semaines, et des guides, notamment en photo et astrophoto": "Reviews done over several weeks, and guides, especially on photography and astrophotography",
+"Notre indépendance": "Our independence",
+"Ce site n'est pas affilié à HONOR et n'utilise pas son logo. Quand un produit nous est prêté, c'est indiqué en tête du test ; la marque ne relit jamais nos articles avant publication.": "This site is not affiliated with HONOR and does not use its logo. When a product is lent to us, it is stated at the top of the review; the brand never reads our articles before publication.",
+"Nos sources": "Our sources",
+"Chaque info renvoie à sa source d'origine : communiqués officiels, comptes de la marque, leakers reconnus, certifications et presse tech.": "Every piece of news links to its original source: official press releases, brand accounts, well-known leakers, certifications and the tech press.",
+"Contact": "Contact",
+"Une info, une fuite, une question sur un produit HONOR ? Écris-moi, je réponds personnellement.": "A tip, a leak, a question about an HONOR product? Write to me, I reply personally (French or English).",
+"Nom": "Name",
+"E-mail": "Email",
+"Message": "Message",
+"Envoyer": "Send",
+"Une courte vérification anti-robot protège ce formulaire. Tu peux aussi écrire directement à": "A short anti-bot check protects this form. You can also write directly to",
+"La quinzaine HONOR": "La quinzaine HONOR (newsletter)",
+"La lettre de HONOR Insiders France, un dimanche sur deux : les tests, les news, les rumeurs et l'agenda. Inscription gratuite en bas de page.": "The HONOR Insiders France newsletter, every other Sunday: reviews, news, rumours and the calendar. Free sign-up at the bottom of the page. The newsletter is written in French.",
+"Lire la lettre": "Read the newsletter",
+"La première lettre arrive bientôt.": "The first newsletter is coming soon.",
+"Message envoyé": "Message sent",
+"Merci ! Ton message est bien parti, je te réponds au plus vite.": "Thank you! Your message has been sent, I'll reply as soon as I can.",
+"Retour à l'accueil": "Back to home",
+"Mentions légales": "Legal notice",
+"Éditeur du site": "Site publisher",
+"Nom et prénom :": "Full name:",
+"Qualité : particulier (site personnel non commercial)": "Status: private individual (personal, non-commercial site)",
+"Localité :": "Location:",
+"E-mail :": "Email:",
+"Directeur de la publication :": "Publication director:",
+"Hébergeur": "Host",
+"GitHub Pages, service de GitHub, Inc.": "GitHub Pages, a service of GitHub, Inc.",
+"88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis": "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States",
+"Téléphone : +1 (877) 448-4820": "Phone: +1 (877) 448-4820",
+"Marques": "Trademarks",
+"HONOR et les noms de produits cités appartiennent à leurs propriétaires. Ce site de fans n'est ni édité, ni validé, ni sponsorisé par HONOR.": "HONOR and the product names mentioned belong to their owners. This fan site is not published, approved or sponsored by HONOR.",
+"Propriété des contenus": "Content ownership",
+"Les textes, tests et photos signés Lesnox sont la propriété de leur auteur. Certaines photos d'événements proviennent des photographes officiels de HONOR et sont reproduites avec mention de leur origine.": "Texts, reviews and photos signed Lesnox are the property of their author. Some event photos come from HONOR's official photographers and are reproduced with their origin stated.",
+"Formulaire de contact et données personnelles": "Contact form and personal data",
+"Les messages envoyés depuis le formulaire de contact transitent par le service Web3Forms, qui les transmet par e-mail à l'éditeur ; une vérification anti-robot (hCaptcha) est effectuée avant l'envoi. Les données (nom, e-mail, message) servent uniquement à répondre et ne sont ni revendues ni utilisées à d'autres fins. Pour les faire supprimer, écris à l'adresse ci-dessus.": "Messages sent through the contact form go through the Web3Forms service, which forwards them by email to the publisher; an anti-bot check (hCaptcha) is performed before sending. The data (name, email, message) is only used to reply and is never sold or used for any other purpose. To have it deleted, write to the address above.",
+"Cookies": "Cookies",
+"Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. Les vidéos YouTube sont intégrées en mode « confidentialité renforcée » (youtube-nocookie.com).": "This site sets no advertising or analytics cookies. YouTube videos are embedded in privacy-enhanced mode (youtube-nocookie.com). Your language choice is only stored in your browser.",
+"Ces mentions sont une traduction : seule la version française fait foi.": "This legal notice is a translation: only the French version is legally binding.",
+"Vidéos": "Videos",
+"Toutes mes vidéos consacrées à HONOR, tirées de la chaîne": "All my videos about HONOR, from the channel",
+"Nos vidéos à ne pas manquer": "Videos not to miss",
+"Magic9, batterie, Power 3…": "Magic9, battery, Power 3…",
+"Rechercher dans tout le site": "Search the whole site",
+"Plus": "More",
+"Guides": "Guides",
+"Installer l'appli": "Install the app",
+"Sur iPhone ou iPad : touche le bouton Partager de Safari, puis « Sur l’écran d’accueil ».": "On iPhone or iPad: tap Safari's Share button, then “Add to Home Screen”.",
+"Sur Android ou sur PC (Chrome, Edge) : utilise le bouton « Installer l’appli » en haut, ou le menu du navigateur puis « Installer ».": "On Android or PC (Chrome, Edge): use the “Install” button at the top, or the browser menu then “Install”.",
+"Langue": "Language",
+"Page introuvable": "Page not found",
+"Les annonces officielles HONOR, avec ce que ça change pour vous en France.": "Official HONOR announcements, and what they mean for buyers in France.",
+"Fuites, leakers, certifications : chaque rumeur porte un indice de fiabilité de 1 à 5.": "Leaks, leakers, certifications: every rumour carries a reliability score from 1 to 5.",
+"Tests": "Reviews",
+"Mes tests et comparatifs de smartphones, dont ceux réalisés comme Testeur Sosh.": "My smartphone reviews and comparisons, including those done as a Sosh Tester.",
+"Astuces MagicOS, photo et astrophoto au smartphone.": "MagicOS tips, smartphone photography and astrophotography.",
+"Aucun résultat.": "No results.",
+"Lien copié": "Link copied",
+"Copie le lien depuis la barre d’adresse": "Copy the link from the address bar",
+"Merci de remplir les trois champs, avec une adresse e-mail valide.": "Please fill in all three fields, with a valid email address.",
+"Aperçu : l'envoi réel fonctionne sur le site en ligne.": "Preview: real sending works on the live site.",
+"Le formulaire est momentanément indisponible : écris-moi directement à": "The form is temporarily unavailable: write to me directly at",
+"Coche d'abord la case anti-robot.": "Please tick the anti-bot box first.",
+"Envoi en cours…": "Sending…",
+"L'envoi a échoué :": "Sending failed:",
+"réessaie dans un instant.": "please try again in a moment.",
+"L'envoi a échoué, vérifie ta connexion et réessaie.": "Sending failed, check your connection and try again.",
+"Adresse e-mail invalide.": "Invalid email address.",
+"Aperçu : l'inscription fonctionne sur le site en ligne.": "Preview: sign-up works on the live site.",
+"Les inscriptions ouvrent très bientôt, merci de repasser !": "Sign-ups open very soon, please come back!",
+"Presque fini : clique sur le lien de confirmation reçu par e-mail.": "Almost done: click the confirmation link sent to your inbox.",
+"L'inscription n'a pas abouti, réessaie dans un instant.": "Sign-up failed, please try again in a moment.",
+"Lecture": "Play",
+"Photo en grand": "Full-size photo",
+"Fermer": "Close",
+"Appli installée": "App installed",
+"Vidéo": "Video",
+"Passer en mode jour": "Switch to light mode",
+"Passer en mode nuit": "Switch to dark mode",
+"jours": "days",
+"jour": "day",
+"Le site des fans HONOR, indépendant et non officiel": "The HONOR fan site, independent and unofficial",
+"Newsletter": "Newsletter",
+"Le site des fans, non officiel": "Unofficial fan site",
+"Installer": "Install",
+"Accueil": "Home",
+"Chargement…": "Loading…",
+"La quinzaine HONOR, un dimanche sur deux": "La quinzaine HONOR, every other Sunday",
+"Les tests, les news, les rumeurs qui montent et les événements à venir, résumés en cinq minutes.": "Reviews, news, rising rumours and upcoming events, summed up in five minutes (in French).",
+"Voir les anciennes lettres": "See past issues",
+"L'actu HONOR en français : tests au long cours, rumeurs vérifiées, événements et reportages. Par Julien « Lesnox » Boisseau.": "HONOR news from France: long-term reviews, checked rumours, events and reports. By Julien “Lesnox” Boisseau.",
+"Rubriques": "Sections",
+"Le site": "The site",
+"Notre indice de fiabilité": "Our reliability score",
+"Suivre": "Follow",
+"Chaîne YouTube": "YouTube channel",
+"Langue : Français": "Language: English",
+"© 2026 HONOR Insiders France · Site de fans indépendant, non affilié à HONOR.": "© 2026 HONOR Insiders France · Independent fan site, not affiliated with HONOR.",
+"HONOR et les noms de produits cités sont des marques de leurs propriétaires.": "HONOR and the product names mentioned are trademarks of their owners.",
+"HONOR Insiders France, accueil": "HONOR Insiders France, home",
+"Choisir la langue": "Choose language",
+"Passer en mode jour ou nuit": "Switch between light and dark mode",
+"Navigation principale": "Main navigation",
+"ton@adresse.fr": "you@example.com",
+"Adresse e-mail": "Email address",
+"Magic": "Magic",
+"Général": "General",
+"Série chiffrée": "Number series",
+"Power": "Power",
+"En cours": "Ongoing",
+"Confirmée": "Confirmed",
+"Démentie": "Denied",
+"Magic V": "Magic V",
+"Montres et audio": "Watches & audio",
+"PC et tablettes": "PCs & tablets",
+"HONOR Choice": "HONOR Choice"
+},
+articles: {
+"kit-photo-500-mm-honor-g500-magic9-pro-max": {
+ titre: "Magic9 Pro Max 500 mm photo kit: HONOR's “giant cannon” in detail",
+ chapo: "With the G500 teleconverter and its grip, HONOR takes the Magic9 Pro Max all the way to a 500 mm equivalent, a first for a smartphone. What's in the kit, how it works and who it's for.",
+ corps: [
+  { p: "Unveiled with the Magic9 series on 28 September in China, the HONOR G500 teleconverter is the Magic9 Pro Max's most spectacular accessory. In China it is nicknamed the “giant cannon” (巨炮), as opposed to the small 200 mm G200, known as the “thumb”. HONOR presents it as the first 500 mm teleconverter for a smartphone: rival models had so far stayed below 400 mm." },
+  { h: "How it works" },
+  { p: "The G500 attaches in front of the phone's telephoto lens, using a case and an adapter ring. It optically multiplies the Magic9 Pro Max's native 85 mm focal length by about 5.9, reaching a 500 mm equivalent. Beyond that, digital zoom takes over up to 14,000 mm, with quality of course dropping the more you crop." },
+  { p: "Behind the lens, it's the phone's 200 MP telephoto sensor doing the work, with its enhanced stabilisation. That stabilisation is essential: at 500 mm, the slightest shake shifts the framing by several times the size of the picture." },
+  { h: "What's in the box" },
+  { ul: [
+   "The G500 teleconverter: 1 aspherical and 15 spherical lens elements, all glass, with an anti-flare coating",
+   "A protective case and an adapter ring to attach it to the phone",
+   "A rechargeable photo grip with a leather-style finish, a 1/4-inch tripod thread and magnetic accessory mount",
+   "Front and rear caps, a charging cable, a storage case and a wrist strap with two quick-release clips"
+  ] },
+  { h: "Compatible photo and video modes" },
+  { p: "Once the G500 is in place, the camera switches to dedicated modes: a super-telephoto mode with moving photos, video, a stage mode designed for concerts and Pro mode to set everything by hand." },
+  { h: "What is it for?" },
+  { ul: [
+   "The Moon: HONOR revealed the kit at the Mid-Autumn Festival with highly detailed full-moon shots",
+   "Concerts, from the back of the hall",
+   "Sport, from the stands",
+   "Animals and birds, without disturbing them"
+  ] },
+  { h: "Price and compatibility" },
+  { p: "The G500 is reserved for the Magic9 Pro Max, the only model in the series with the right telephoto lens. For the others, HONOR offers the 200 mm G200, far more discreet at 81 mm and 88 g, but it doesn't fit every model: check compatibility before buying. In China, the G500 kit with its grip sells for just under 2,000 yuan on HONOR's official JD.com store. No release in France has been announced so far: you'll have to import it." },
+  { h: "My photos" },
+  { p: "The photos in this article are mine, taken with the Magic9 Pro Max and its photo kit, in China and in Paris. The telephoto lens lets you capture a scene from afar, without being noticed, and isolate a detail: a facade, a texture, a reflection on the water. The background blur, natural at long focal lengths, does the rest." },
+  { h: "My take" },
+  { p: "In my Magic9 Pro Max review, the photo kit is what impressed me most: it's what turns the phone from an excellent camera phone into a real shooting tool. It won't replace a mirrorless camera with a true telephoto lens, but for the Moon, a concert or a nature outing, it delivers images no smartphone can manage on its own. My full Magic9 Pro Max review is on the site." }
+ ],
+ legendes: [
+  "The Arc de Triomphe from the Champs-Élysées at sunset",
+  "The G500 teleconverter and its photo grip (official HONOR visual)",
+  "A nutcracker soldier on a facade decorated for Christmas",
+  "A dress made entirely of lace, captured from afar on a square",
+  "The lines of a granite staircase",
+  "The Poseidon and the reflections on the water",
+  "A rusty mooring bollard, with lovely background blur",
+  "Heather and chrysanthemums at a florist's"
+ ],
+ source: "HONOR (official G500 product page, in Chinese)"
+},
+"gala-mondial-createurs-honor-2026": {
+ titre: "I was at the HONOR 2026 Global Creators Gala in Shenzhen",
+ chapo: "Janusz Kamiński, ARRI, the Magic9 Pro Max Lucky Red and a wall covered in signatures: I attended the HONOR Global Creators Gala on 16 December in Shenzhen. My story in photos and video.",
+ corps: [
+  { p: "On 16 December I was in Shenzhen for the HONOR 2026 Global Creators Gala, as a fan of the brand. The event opened two days of celebrations on Jinsha Bay, in Dapeng district, under the theme “Dare to think, dare to be different”. I even left my signature on the gala's big wall, among those of the guests." },
+  { h: "A gala staged like a film" },
+  { p: "HONOR had pulled out all the stops: kick-off at 3 pm, a live broadcast produced with the multimedia centre of China's Movie Channel, and staging that felt more like a film premiere than a product launch. All the photos in this article were taken with my Magic9 Pro Max." },
+  { h: "A conversation between masters" },
+  { p: "The highlight of the afternoon: a talk on “the turning point of cinematography” with Janusz Kamiński, the two-time Oscar-winning Hollywood cinematographer, and Mu Deyuan, a professor at the Beijing Film Academy." },
+  { h: "HONOR and ARRI, closer than ever" },
+  { p: "HONOR presented its new photo and video features developed with ARRI's image science, under the slogan “Let technology free the imagination, make creation freer”. On screen: a “cinema-grade” shotgun microphone, gimbal-style camera moves, an AI agent that guides your shooting and Live photos with a cinematic look." },
+  { p: "The two brands also launched their joint imaging lab with a symbolic clapperboard, with a clear goal: to explore the future of mobile imaging together. A short film shot in Uzbekistan on the Magic9 Pro Max was then screened on the big screen." },
+  { h: "Awards, guests and results" },
+  { ul: [
+   "The HONOR mobile imaging programme awards, with guests including Simon Hill, president of the Royal Photographic Society and member of the jury",
+   "Sales figures announced by HONOR: the Magic9 series topping new 2026 Android flagships in China, and the Magic9 Pro Max leading fourth-quarter flagships in Malaysia",
+   "The Magic9 Pro Max's 2026 awards, including a “cinematic smartphone” award and a best video smartphone award",
+   "The reveal of the red “Lucky Red” edition of the Magic9 Pro Max",
+   "Confirmation of the HONOR Power 3, the brand's next long-battery smartphone"
+  ] }
+ ],
+ legendes: [
+  "My signature on the gala wall: “Julien aka Lesnox”",
+  "With another HONOR fan in front of the signature wall",
+  "The host opening the gala",
+  "A speech on stage",
+  "The masters' conversation on the turning point of cinematography",
+  "Two-time Oscar winner Janusz Kamiński on stage",
+  "Janusz Kamiński at the microphone",
+  "New photo and video features, with ARRI image science",
+  "Shotgun mic, gimbal effects and an AI photo agent",
+  "Launch of the joint HONOR and ARRI imaging lab",
+  "Screening of a short film shot on the Magic9 Pro Max",
+  "Guests of the HONOR mobile imaging programme",
+  "Sales results announced for the Magic9 series",
+  "Magic9 and Magic9 Pro Max, sales leaders according to HONOR",
+  "The Magic9 Pro Max's 2026 awards presented on stage",
+  "The Magic9 Pro Max Lucky Red presented on stage",
+  "On stage during the gala",
+  "On stage during the gala"
+ ],
+ videos: [
+  "The presentation of the HONOR and ARRI imaging lab",
+  "The atmosphere in the gala hall"
+ ],
+ source: "Sina / HONOR (gala programme)"
+},
+"fete-noix-de-cajou-honor-2026": {
+ titre: "Cashew Festival: HONOR celebrated its fan community",
+ chapo: "Creators swapping ideas, meeting HONOR's marketing director and CEO, fans from all over the world on stage: on 17 December, HONOR celebrated its community. I was there, and here's my story in photos and video.",
+ corps: [
+  { p: "On 17 December, the second day of the Shenzhen event was devoted to the community. In China, HONOR fans call themselves “cashews”, and the brand holds a festival to thank them for their loyalty. I was there as a member of the HONOR community, alongside fans from all over the world." },
+  { h: "What I'll remember" },
+  { p: "Above all, a real moment of exchange between creators. These two days were a chance for intense discussions about the brand, its products and its future, with enthusiasts from the four corners of the globe." },
+  { p: "The high point: meeting HONOR's marketing director, to whom we gave a gift on behalf of the community, and then the CEO. And to end in style, a big group photo with the whole hall." },
+  { h: "On stage" },
+  { p: "The evening opened in the main hall with the entrance of HONOR CEO Li Jian, followed by a speech all about passion. A big moment for us: all the international fans were invited on stage together, under the slogan “Dare to think, dare to be different”." },
+  { h: "A party for the community" },
+  { ul: [
+   "An open-air stage on the lawn, with a live band, a giant conga line and a light installation",
+   "A charity drive for animals, which provided food for some “little furballs”",
+   "A signature wall celebrating the community's 6th anniversary",
+   "Endless selfies between fans from every country, HONOR phones in hand"
+  ] },
+  { h: "Activities" },
+  { p: "Indoors, you could hop on a racing motorbike in HONOR colours, pose on a film-set backdrop, or meet robot characters around a DJ set. The Magic9 Pro Max Lucky Red was on display next to a real ARRI cinema lens, a nod to the partnership presented the day before." },
+  { h: "And for photography" },
+  { p: "The same day saw the very first masterclass of the HONOR and ARRI imaging academy. Some of the photos in this article were taken with my Magic9 Pro Max, the others by the event's photographers." }
+ ],
+ legendes: [
+  "Fans from around the world together on stage for the Cashew Festival",
+  "A giant conga line in front of the open-air stage",
+  "A group selfie with fans from all over the world",
+  "A selfie under the light installation",
+  "International fans bring out their HONOR phones",
+  "The main hall of the fan festival",
+  "On stage: “Keep passion at heart”",
+  "A speech all about passion",
+  "A meeting on the red carpet",
+  "A selfie in the hall with other guests",
+  "In the director's chairs with another fan",
+  "The organising team on the film set",
+  "In the saddle on the HONOR-coloured motorbike",
+  "A DJ set surrounded by robot characters",
+  "A robot character holding a red Magic9 Pro Max",
+  "Posing with a robot character, Magic9 in hand",
+  "Magic9 against Magic9",
+  "The Magic9 Pro Max Lucky Red on display",
+  "An ARRI cinema lens next to the Magic9 Pro Max"
+ ],
+ videos: [ "HONOR's CEO walking on stage" ],
+ source: "Sina / HONOR (fan festival)"
+},
+"test-honor-magic9-pro-max-version-chinoise": {
+ titre: "HONOR Magic9 Pro Max review (Chinese version, 1 TB): the camera phone that never slows down",
+ chapo: "Over a month of daily use with the Chinese 16 GB / 1 TB version in Green Moss: consistently fast, a day and a half of battery life and superb photos, especially with the photo kit.",
+ verdict: "The Magic9 Pro Max ticks every box: it's consistently fast, lasts a day and a half and is one of the best camera phones around. ARRI mode and the photo kit make it a real creative tool. With the Chinese version, just plan to install Google services yourself.",
+ origine: "Unit bought by us as an import (Chinese version), used daily for over a month.",
+ plus: [
+  "Fast at every moment",
+  "Gorgeous photos, even better with the photo kit",
+  "ARRI mode to change a scene's colour mood in one gesture",
+  "A day and a half of battery life"
+ ],
+ moins: [
+  "Chinese version: Google services must be installed yourself",
+  "Chinese version: Wear OS watches probably incompatible"
+ ],
+ corps: [
+  { h: "The version tested" },
+  { ul: [
+   "Chinese version, 16 GB of RAM and 1 TB of storage, Green Moss colour",
+   "6.8-inch LTPO AMOLED display, 120 Hz",
+   "Snapdragon 8 Elite Extreme Gen 6",
+   "Two 200 MP sensors (main and telephoto), ARRI image processing",
+   "8,800 mAh silicon-carbon battery on the Chinese version, 100 W wired and 80 W wireless charging",
+   "MagicOS 11, Chinese version"
+  ] },
+  { h: "Performance: no waiting" },
+  { p: "After more than a month, the verdict is simple: the phone never slows down. Apps, camera, editing: everything opens and flows without the slightest lag. The Snapdragon 8 Elite Extreme Gen 6 delivers day after day." },
+  { h: "Photography: the heart of the Magic9 Pro Max" },
+  { p: "The photos are simply gorgeous. The pair of 200 MP sensors delivers detailed images, and the whole thing reaches another level with the photo kit, which turns the phone into a real shooting tool." },
+  { p: "ARRI mode is one of the most enjoyable features. It makes it easy to change a scene's colours to give it a different mood: warm, cool, cinematic. You play with it, and you keep coming back to it." },
+  { h: "Battery life: a day and a half" },
+  { p: "With its big silicon-carbon battery, the Magic9 Pro Max lasts a day and a half in real use, camera included. And when it's time to recharge, 100 W fast charging keeps the wait short." },
+  { h: "Buying the Chinese version: what you need to know" },
+  { p: "The Chinese version costs less than the European one, which isn't expected until January 2027. In October, a specialist retailer listed it at around €1,387 in 16 GB / 1 TB. A few things are worth knowing before taking the plunge." },
+  { ul: [
+   "Google services aren't preinstalled, but the Play Store can be installed",
+   "Chinese MagicOS 11 offers many languages besides Chinese and English",
+   "According to the retailer, 4G band 20 used in France is supported",
+   "Quick Share and Gemini as the default assistant require workarounds",
+   "Wear OS watches may not work",
+   "The warranty is the import retailer's, not HONOR France's"
+  ] },
+  { h: "Conclusion" },
+  { p: "Fast, long-lasting and formidable for photos, the Magic9 Pro Max is a total favourite. If you're happy to set up Google services yourself, the Chinese version lets you enjoy this camera phone before its European release." }
+ ],
+ notes: ["Design", "Display", "Camera", "Battery", "Performance", "Software"],
+ source: "Notebookcheck (importing the Chinese version)"
+},
+"test-honor-90": {
+ titre: "HONOR 90 review: 200 MP and battery life that never fades",
+ chapo: "Bright curved display, 200 MP sensor and long-lasting battery: the HONOR 90 is a very well-balanced mid-ranger, as long as you don't count on the zoom or the speaker.",
+ verdict: "A very well-balanced mid-ranger, ideal if you want battery life and nice photos without zoom. Those who care about sound or zoom should look higher up the range.",
+ origine: "Review done as part of the Sosh Tester programme. Price at the time of review: €499 for 512 GB.",
+ plus: [
+  "Elegant curved design",
+  "Bright 120 Hz AMOLED display, with 3,840 Hz PWM that's easy on the eyes",
+  "Smooth, with plenty of memory",
+  "Excellent battery life",
+  "Very good daytime photos and selfies",
+  "Good value for money"
+ ],
+ moins: [
+  "Mono speaker",
+  "Weak digital zoom beyond 2x",
+  "Neither optical nor electronic stabilisation",
+  "The black version shows fingerprints"
+ ],
+ corps: [
+  { h: "Design" },
+  { p: "The HONOR 90 wins you over straight away with its elegant curves. The green version I tested has a slightly grainy back with a glitter effect. The glossy black version shows fingerprints much more." },
+  { h: "Display" },
+  { p: "The 6.7-inch curved AMOLED panel (2,664 × 1,200 pixels, 120 Hz) offers nice colours and good contrast. Its 3,840 Hz PWM limits flicker and is less tiring on the eyes." },
+  { h: "Performance" },
+  { p: "With the Snapdragon 7 Gen 1, 12 GB of RAM and 512 GB of storage, the phone stays smooth and responsive, even with several apps open. Magic OS 7.1 is easy to get to grips with." },
+  { h: "Battery life: its strong point" },
+  { p: "Over a full day, from 9 am to 7 pm, with GPS, email, photos, videos and an hour and a half of Pokémon Go, I still had 63% battery left." },
+  { h: "Camera" },
+  { ul: [
+   "200 MP main sensor: detailed, vivid and sharp photos in daylight; high-resolution mode lets you crop without losing too much",
+   "Ultra-wide: decent, with fairly realistic colours",
+   "Night mode: good in low light, but limited in complete darkness",
+   "50 MP selfie: very good, with retouching and filters"
+  ] },
+  { p: "The zoom is the weak point: beyond 2x, quality drops noticeably. The lack of a telephoto lens and stabilisation partly explains it, which is logical at this price." },
+  { h: "Sound" },
+  { p: "The mono speaker is my biggest disappointment, especially for videos and music." }
+ ],
+ legendes: [
+  "The HONOR 90 in green",
+  "The green back, slightly grainy with glitter",
+  "The 6.7-inch curved display",
+  "Photo taken with the 200 MP main sensor",
+  "Photo taken with the HONOR 90",
+  "Night photo",
+  "Photo taken with the HONOR 90",
+  "Photo taken with the HONOR 90",
+  "Selfie with the 50 MP front camera",
+  "5x digital zoom",
+  "10x digital zoom: quality drops sharply"
+ ],
+ notes: ["Design", "Display", "Performance", "Camera", "Battery", "Sound"],
+ source: "Originally published on the Sosh community"
+},
+"test-honor-magic5-lite": {
+ titre: "HONOR Magic5 Lite review: smooth and long-lasting, but puzzling for photos",
+ chapo: "After a month of use, the Magic5 Lite wins you over with its display, smoothness and two days of battery life. The camera, however, disappoints.",
+ verdict: "A smooth, long-lasting smartphone that I recommend to those who don't put photography first. On the camera side, it falls behind HONOR's 2022 models.",
+ origine: "Unit lent by Sosh (Sosh Tester programme), used for about a month. Price at the time of review: €379.",
+ plus: [
+  "Bright, smooth 120 Hz AMOLED display",
+  "About two days of battery life",
+  "Snapdragon 695 smooth in daily use",
+  "HONOR Connect for sharing with an HONOR PC or tablet"
+ ],
+ moins: [
+  "Oversaturated photo colours, far from reality",
+  "Black version attracts smudges",
+  "No charger in the box",
+  "Short software support, launched on Android 12",
+  "5 GB RAM Turbo can't be turned off"
+ ],
+ corps: [
+  { h: "Unboxing" },
+  { p: "Classic white box, USB-C cable, but no charger, which is becoming the norm. The Device Clone app makes it easy to transfer data from your old phone." },
+  { h: "Specifications" },
+  { ul: [
+   "6.67-inch curved AMOLED display, Full HD+, 120 Hz",
+   "Snapdragon 695, 6 GB of RAM, 128 GB of storage, 5G",
+   "5,100 mAh battery, 40 W charging",
+   "Android 12 with Magic UI 6.1"
+  ] },
+  { h: "Design and handling" },
+  { p: "At 175 g, it's light and pleasant to hold despite the curved screen. The black version shows fingerprints; the matte green one much less so. Palm rejection works well, better than on my Magic4 Pro." },
+  { h: "Day to day" },
+  { p: "The screen is bright, indoors and in the sun, and the fingerprint reader is fast. The mono speaker at the bottom is easily covered by your hand in landscape mode. HONOR Connect works very well for sharing files or mirroring the screen on an HONOR PC or tablet." },
+  { h: "Photo and video: my disappointment" },
+  { p: "Colours are too saturated and stray from reality. Digital zoom up to 8x quickly degrades the image, especially in low light, with no telephoto lens or optical stabilisation. Video is smooth, but colours remain oversaturated." },
+  { h: "Performance and battery life" },
+  { p: "No noticeable heating: Pokémon GO and Genshin Impact run without slowdowns. RAM Turbo adds 5 GB of virtual memory taken from storage, with no way to turn it off. Battery life reaches about two days with moderate use." },
+  { h: "Updates" },
+  { p: "One year of major updates and three years of security patches: that's short, especially for a phone launched on Android 12." }
+ ],
+ legendes: [
+  "The HONOR Magic5 Lite",
+  "Unboxing",
+  "What's in the box",
+  "Photo taken with the Magic5 Lite",
+  "Photo taken with the Magic5 Lite",
+  "Photo taken with the Magic5 Lite",
+  "Photo taken with the Magic5 Lite",
+  "Photo taken with the Magic5 Lite",
+  "Photo taken with the Magic5 Lite",
+  "Photo taken with the Magic5 Lite"
+ ],
+ notes: ["Design", "Display", "Performance", "Camera", "Battery", "Software"],
+ source: "Originally published on the Sosh community"
+},
+"test-honor-magic7-pro": {
+ titre: "HONOR Magic7 Pro review: a real rival at the very high end",
+ chapo: "Superb display, top-tier power, useful AI and seven years of updates: the Magic7 Pro plays in the big league, with a few compromises on the telephoto lens and battery life.",
+ verdict: "A serious contender in the premium market, which I recommend to demanding users, as long as they accept a few compromises on battery life and telephoto consistency.",
+ origine: "Review done as part of the Sosh Tester programme, over several months (photos from January to May 2025). Launch price at Sosh: €1,099.",
+ plus: [
+  "Bright, smooth OLED display",
+  "Top-level performance",
+  "Versatile camera and powerful AI",
+  "Ultra-fast 100 W charging",
+  "Premium design, IP68 and IP69",
+  "Good stereo sound",
+  "Advanced security (ultrasonic fingerprint, 3D face unlock)",
+  "Seven years of updates"
+ ],
+ moins: [
+  "Inconsistent telephoto despite its 200 MP",
+  "Good but not exceptional battery life for a flagship",
+  "Disappointing preinstalled apps at this price",
+  "Reflections on the camera module's chrome ring",
+  "No anti-reflective glass"
+ ],
+ corps: [
+  { h: "Design and handling" },
+  { p: "Elegant, pleasant to hold and decidedly premium, the Magic7 Pro is IP68 and IP69 certified against water and dust. The only drawback: the chrome ring around the camera module creates reflections in the sun or when shooting through glass." },
+  { h: "Display" },
+  { p: "Its 6.8-inch OLED panel, up to 120 Hz and 5,000 nits peak, is one of the best on the market. A shame it lacks anti-reflective glass for outdoor use." },
+  { h: "Performance" },
+  { p: "The Snapdragon 8 Elite and its 12 GB of RAM handle everything: apps, 3D games, multitasking. MagicOS is smooth, but the preinstalled apps (Booking, LinkedIn, Amazon, TikTok, WPS Office) have no place on a flagship." },
+  { h: "Camera" },
+  { ul: [
+   "50 MP main sensor with variable aperture",
+   "50 MP ultra-wide",
+   "200 MP telephoto (3x zoom)"
+  ] },
+  { p: "Day and night photos are excellent. The telephoto is the weak point: inconsistent colours, over-smoothed details and uneven transitions between lenses." },
+  { h: "AI features" },
+  { ul: [
+   "Magic Portal: drag text or an image from one app to another with a knuckle gesture, in the spirit of Google's Circle to Search",
+   "Real-time translation in 13 languages, in conversation or interpreter mode, with transcription in Notes",
+   "AI super zoom up to 100x, image expansion and Harcourt studio portraits",
+   "Automatic summaries of notes and recordings, with speaker identification",
+   "Deepfake detection in video calls, announced for an update"
+  ] },
+  { h: "Updates" },
+  { p: "Seven years of Android and security updates: a first for HONOR, on a par with recent Google Pixel and Samsung Galaxy S phones." },
+  { h: "Battery and charging" },
+  { p: "The 5,270 mAh battery lasts a day and a half with typical use, a little less than some direct rivals. 100 W charging goes from 0 to 100% in just over 30 minutes, and wireless charging reaches 80 W." },
+  { h: "Sound and security" },
+  { p: "The stereo speakers are balanced, with decent bass and volume. The ultrasonic fingerprint reader is fast and 3D face recognition is reliable enough for banking apps." }
+ ],
+ legendes: [
+  "The HONOR Magic7 Pro",
+  "The Magic7 Pro's design",
+  "The camera module and its chrome ring",
+  "Photo taken with the Magic7 Pro",
+  "Photo taken with the Magic7 Pro",
+  "Photo taken with the Magic7 Pro",
+  "Photo taken with the Magic7 Pro",
+  "The target of the 100x AI zoom",
+  "After AI photo enhancement",
+  "Before AI image expansion",
+  "After AI image expansion"
+ ],
+ notes: ["Design", "Display", "Performance", "Camera", "Battery", "Software", "Sound"],
+ source: "Originally published on the Sosh community"
+},
+"test-honor-400": {
+ titre: "HONOR 400 day to day: an excellent companion, not a gaming phone",
+ chapo: "Stunning 200 MP sensor, slim design, big battery and great portrait filters: the HONOR 400 is great value for money, as long as you don't ask it for high-performance gaming.",
+ verdict: "An excellent everyday companion with great value for money. I recommend it for photos, video, social media and light office work, not for demanding gamers.",
+ origine: "Review done as part of the Sosh Tester programme.",
+ plus: [
+  "120 Hz AMOLED display",
+  "Slim, light design",
+  "Top-level camera: 200 MP, zoom, AI portraits",
+  "AI Image to Video",
+  "5,300 mAh battery and 66 W charging",
+  "Powerful sound"
+ ],
+ moins: [
+  "No wireless charging",
+  "No IP68 certification",
+  "Chip limited for demanding games"
+ ],
+ corps: [
+  { h: "A stunning 200 MP camera" },
+  { p: "The 200 MP main sensor blew me away: impressive sharpness and decent dynamic range even in low light. The 12 MP ultra-wide does the job, and the 50 MP selfie camera renders natural skin tones." },
+  { h: "AI Image to Video" },
+  { p: "This feature turns a photo into a short 5-second animated video. It's fun and perfect for social media." },
+  { h: "Great portrait filters" },
+  { p: "The film-style filters, inherited from the HONOR 200, and the Harcourt modes are elegant and very easy to use." },
+  { h: "Design" },
+  { p: "At 7.3 mm thick and 184 g, the HONOR 400 is slim and light, comfortable during long sessions." },
+  { h: "Sound and storage" },
+  { p: "The sound is loud and clear, even at high volume. The 512 GB of built-in storage is a real luxury." },
+  { h: "Battery and charging" },
+  { p: "The 5,300 mAh battery lasts a day and more. 66 W wired charging fills it almost completely in about thirty minutes." },
+  { h: "Performance" },
+  { p: "The Snapdragon 7 Gen 3, with 8 GB of RAM and 8 GB of RAM Turbo, is enough for everyday use. It shows its limits in heavy games and intensive multitasking, and heats up while processing photos or gaming." },
+  { h: "Display and durability" },
+  { p: "The flat 120 Hz AMOLED display is smooth and has good contrast, but I'd have liked a bit more brightness in direct sunlight. IP66 certification is reassuring day to day, without reaching IP68." }
+ ],
+ legendes: [
+  "The HONOR 400",
+  "The HONOR 400",
+  "Photo taken with the 200 MP sensor",
+  "Photo taken with the HONOR 400",
+  "Photo taken with the HONOR 400",
+  "Photo taken with the HONOR 400",
+  "Harcourt Vibrant portrait filter",
+  "Harcourt Colour portrait filter",
+  "Harcourt Classic portrait filter",
+  "CC200 filter",
+  "A slim, light design"
+ ],
+ notes: ["Design", "Display", "Performance", "Camera", "Battery", "Sound"],
+ source: "Originally published on the Sosh community"
+},
+"comparatif-honor-400-vs-honor-200-pro": {
+ titre: "HONOR 400 or HONOR 200 Pro: which one to choose?",
+ chapo: "The HONOR 400 bets on value for money, the 200 Pro on the high end. Criterion by criterion, here's which one suits which use.",
+ verdict: "The HONOR 400 will suit about 80% of users: balanced, affordable and supported for a long time. The 200 Pro remains a real benchmark for those demanding on photos, gaming and video, or wanting a premium finish.",
+ origine: "Comparison done as part of the Sosh Tester programme. Indicative prices: about €449 for the HONOR 400, €799 for the HONOR 200 Pro.",
+ corps: [
+  { h: "Who is it for?" },
+  { ul: [
+   "HONOR 400: for a balanced, affordable, long-lasting phone supported for a long time; a nice surprise, especially in daylight",
+   "HONOR 200 Pro: for night photography, zoom, gaming and video, or for a high-end finish"
+  ] }
+ ],
+ legendes: [ "HONOR 400 and HONOR 200 Pro" ],
+ duel: [
+  { critere: "Design", gagnant: "Both", detail: "The 400 is lighter, with an elegant marble-effect back; the 200 Pro (199 g, curved screen) has a more luxurious finish." },
+  { critere: "Display", gagnant: "Both", detail: "The 400 (6.7-inch flat, up to 6,000 nits) is easier to read outdoors; the 200 Pro (6.78-inch curved 1.5K, HDR 4,000 nits) has nicer colours." },
+  { critere: "Camera", gagnant: "Both", detail: "The 400 and its 200 MP shine by day; the 200 Pro wins at night, at 2.5x optical zoom and in Harcourt portraits." },
+  { critere: "Performance", gagnant: "HONOR 200 Pro", detail: "Its Snapdragon 8s Gen 3 loads faster and stays smoother under heavy use than the 400's Snapdragon 7 Gen 3." },
+  { critere: "Updates", gagnant: "HONOR 400", detail: "Six years of major and security updates, until 2030, versus four years of major updates and five of security for the 200 Pro." },
+  { critere: "Battery and charging", gagnant: "HONOR 200 Pro", detail: "Similar capacities (5,300 vs 5,200 mAh), but the 200 Pro charges at 100 W wired and 66 W wireless, versus 66 W wired only for the 400." }
+ ],
+ source: "Originally published on the Sosh community"
+},
+"comparatif-galaxy-s26-ultra-vs-honor-magic8-pro": {
+ titre: "Galaxy S26 Ultra or HONOR Magic8 Pro: my take as a tester",
+ chapo: "Two flagships, the same chip, two philosophies: Samsung's Swiss army knife versus HONOR's endurance and value for money.",
+ verdict: "The S26 Ultra is for those who want the S Pen, the Samsung ecosystem, the privacy screen and the most versatile camera. The Magic8 Pro is the right choice for value, battery life, fast charging and a very bright screen.",
+ origine: "Comparison done as part of the Sosh Tester programme. Sosh prices noted in June 2026: S26 Ultra from €1,469; Magic8 Pro 12 + 512 GB at €1,299.90, on sale at €929 at the time of the comparison.",
+ corps: [
+  { h: "Battery life: the clearest gap" },
+  { p: "At the end of the day, the Magic8 Pro always left me more headroom, and it recharges very quickly. The S26 Ultra gets through the day without stress, but wouldn't last two days with heavy use." },
+  { h: "Camera" },
+  { ul: [
+   "S26 Ultra: 200 MP main, 50 MP ultra-wide, 50 MP 5x telephoto and a 10 MP sensor; video up to 8K",
+   "Magic8 Pro: 50 MP main, 50 MP ultra-wide, 200 MP “Ultra Night” telephoto; 4K video at 120 fps"
+  ] }
+ ],
+ legendes: [
+  "Galaxy S26 Ultra and HONOR Magic8 Pro",
+  "Photo taken with the Magic8 Pro",
+  "Photo taken with the Magic8 Pro",
+  "Photo taken with the Magic8 Pro",
+  "Photo taken with the Magic8 Pro",
+  "Photo taken with the Galaxy S26 Ultra",
+  "Photo taken with the Galaxy S26 Ultra",
+  "Galaxy S26 Ultra at 100x zoom"
+ ],
+ duel: [
+  { critere: "Design", gagnant: "HONOR Magic8 Pro", detail: "More compact and more comfortable one-handed over time; the S26 Ultra, massive but premium, is mostly a two-handed phone." },
+  { critere: "Display", gagnant: "Both", detail: "Samsung wins on privacy with its Privacy Display; HONOR on extreme brightness (6,000 cd/m² claimed) and comfort during long use." },
+  { critere: "Performance and software", gagnant: "Tie", detail: "Same Snapdragon 8 Elite Gen 5, neither showed any sign of weakness; up to 7 years of updates on both sides." },
+  { critere: "Photo and video", gagnant: "Both", detail: "The S26 Ultra is more versatile across focal lengths and films in 8K; the Magic8 Pro's 200 MP telephoto excels at night and when zooming." },
+  { critere: "Battery and charging", gagnant: "HONOR Magic8 Pro", detail: "The clearest difference: 6,270 mAh silicon-carbon, 100 W wired and 80 W wireless, versus 5,000 mAh, 60 W and 25 W." },
+  { critere: "Price", gagnant: "HONOR Magic8 Pro", detail: "Much cheaper, especially on sale." }
+ ],
+ source: "Originally published on the Sosh community"
+},
+"test-video-honor-magic8-lite": {
+ titre: "My video review of the HONOR Magic8 Lite, the reassuring long-battery smartphone",
+ chapo: "Designed to end the anxiety of a dead battery and the fear of breakage, the Magic8 Lite got my video review: an unfiltered opinion, real-world feedback and tips.",
+ origine: "Review done as part of the Sosh Tester programme.",
+ corps: [
+  { p: "HONOR presents the Magic8 Lite as the answer to two everyday worries: running out of battery and damaging your phone. In my video, I give my honest opinion, my experience and a few tips to get the most out of it." },
+  { p: "The full review is available as a video on the Sosh community." }
+ ],
+ source: "Originally published on the Sosh community"
+},
+"magic9-pro-max-fiche-technique": {
+ titre: "HONOR Magic9 Pro Max: what you need to know about the new flagship",
+ chapo: "Large 6.8-inch display, two 200 MP sensors and a silicon-carbon battery: HONOR details the main strengths of its new flagship.",
+ corps: [
+  { p: "Unveiled in China in September and launched internationally in November, the Magic9 Pro Max is now on sale in France. HONOR has just highlighted what it sees as the key points of this model." },
+  { h: "Display and chip" },
+  { p: "The 6.8-inch LTPO AMOLED panel has a resolution of 2,868 × 1,320 pixels at 120 Hz. In HDR, it can locally reach 10,000 nits, with an anti-reflective treatment. Inside is Qualcomm's Snapdragon 8 Elite Extreme Gen 6." },
+  { h: "Camera" },
+  { p: "The camera module pairs a main sensor and a telephoto, both 200 MP, with stabilisation rated at 8 stops under the CIPA standard. An ARRI CINEMA video mode films in 4K at 60 frames per second. Optional teleconverters (G200 and G500) attach in front of the lens." },
+  { h: "Battery and durability" },
+  { ul: [
+   "8,000 mAh silicon-carbon battery (international version)",
+   "100 W wired and 80 W wireless charging",
+   "IP68, IP69 and IP69K certifications",
+   "MagicOS 11, based on Android 17, with new AI features"
+  ] },
+  { h: "What it means for you" },
+  { p: "It's HONOR's most complete smartphone to date, especially for telephoto photography. Our full review will follow after several weeks of use." }
+ ],
+ source: "World Is Small"
+},
+"power-3-deux-flashs-14000-mah": {
+ titre: "HONOR Power 3: 14,000 mAh and two flashes that look like car headlights?",
+ chapo: "HONOR has confirmed its next long-battery smartphone. Leaks from leaker Digital Chat Station on Weibo already reveal its look and specs.",
+ corps: [
+  { p: "The Power 3 is official: HONOR confirmed it at an event on 16 December, with pre-orders opening from 14 January 2027. For everything else, we have to rely on leaks." },
+  { h: "What's circulating" },
+  { ul: [
+   "Battery of about 14,000 mAh (two leakers in agreement)",
+   "7-inch 1.5K display",
+   "90 W fast charging",
+   "Dimensity 8500-series chip, possibly a special edition of the Dimensity 8550",
+   "Two large ring-shaped LED flashes that look like headlights, plus a regular flash",
+   "Codename “Krupp”, burgundy colour and three rear lenses"
+  ] },
+  { h: "Our take" },
+  { p: "Score 4 out of 5: the phone is confirmed and the information comes from Digital Chat Station, one of the most reliable leakers in the Chinese market, corroborated by Fixed Focus Digital. Price, weight and launch countries remain unknown, including for France." }
+ ],
+ source: "Notebookcheck"
+},
+"magic9-pro-max-lucky-red": {
+ titre: "The Magic9 Pro Max goes red with the Lucky Red limited edition",
+ chapo: "HONOR launches a red version of its flagship in China on 24 December. No release in France has been announced so far.",
+ corps: [
+  { p: "For the end of the year, HONOR is offering its Magic9 Pro Max in a red shade called Lucky Red. This limited edition goes on sale on 24 December, in China only." },
+  { p: "It costs 8,499 yuan (about $1,270) with 16 GB of RAM and 1 TB of storage. The specs don't change: Snapdragon 8 Elite Extreme Gen 6, 6.8-inch display and dual 200 MP sensors." },
+  { h: "And in France?" },
+  { p: "Nothing official. China-only colour editions rarely reach Europe, but we'll let you know if HONOR France announces it." }
+ ],
+ source: "Gagadget"
+},
+"batterie-15000-mah-en-test": {
+ titre: "HONOR is reportedly testing a 15,000 mAh battery for a week of battery life",
+ chapo: "According to a leak posted on Weibo, HONOR is working on a smartphone with a 14,000 to 15,000 mAh battery.",
+ corps: [
+  { p: "On 3 November, leaker Digital Chat Station said on Weibo that a 14,000 to 15,000 mAh battery was being tested at HONOR. The goal would be a phone able to last about a week on a single charge." },
+  { h: "Our take" },
+  { p: "Score 3 out of 5: the source is well regarded, but no model is named and no certification backs it up yet. The Power 3, announced with about 14,000 mAh, could be a first step." }
+ ],
+ source: "Clubic"
+},
+"indice-de-fiabilite": {
+ titre: "How to read our rumour reliability score",
+ chapo: "Every rumour published here carries a score from 1 to 5. Here's what it means and how we assign it.",
+ corps: [
+  { p: "HONOR leaks often start on Weibo, then get picked up everywhere without a second look. Our score helps tell noise from solid information." },
+  { ul: [
+   "1: isolated noise, unknown source",
+   "2: single leak, little-followed source",
+   "3: several sources in agreement",
+   "4: well-known leaker or certification document (TENAA, 3C, FCC)",
+   "5: almost confirmed: official teaser or a retailer's listing"
+  ] },
+  { p: "When a rumour is confirmed or denied, the article stays online with an updated status. We never delete anything: that's also how we judge leakers' reliability." }
+ ]
+},
+"astrophoto-smartphone-debuter": {
+ titre: "Smartphone astrophotography: getting started",
+ chapo: "Milky Way, Moon, conjunctions: a recent smartphone can already take beautiful pictures of the sky, as long as you follow a few rules.",
+ corps: [
+  { h: "Gear" },
+  { ul: [
+   "A tripod and a smartphone clamp: essential",
+   "A remote shutter or the 3-second timer",
+   "A power bank, as the cold drains the battery fast"
+  ] },
+  { h: "Settings" },
+  { ul: [
+   "Pro mode: manual focus at infinity, ISO between 800 and 3200",
+   "10 to 30-second exposures for deep sky, very short for the Moon",
+   "RAW format if your phone offers it, to edit the image afterwards"
+  ] },
+  { h: "Going further" },
+  { p: "Stacking several exposures reduces digital noise. We'll devote a full guide to it, with comparisons between HONOR models." }
+ ]
+}
+},
+evenements: {
+"Fête des noix de cajou, la fête des fans HONOR": { titre: "Cashew Festival, the HONOR fan festival", lieu: "Shenzhen, China", description: "A day devoted to the community: sharing, a charity drive and the community's 6th anniversary." },
+"Gala mondial des créateurs HONOR 2026": { titre: "HONOR 2026 Global Creators Gala", lieu: "Jinsha Bay, Shenzhen, China", description: "A gala filmed like a movie, mobile imaging awards, the ARRI partnership and the Magic9 Pro Max Lucky Red." },
+"Précommandes du HONOR Power 3": { titre: "HONOR Power 3 pre-orders", lieu: "China (international markets not announced)", description: "Pre-orders open for HONOR's long-battery smartphone, expected with a battery of about 14,000 mAh." },
+"Sortie du Magic9 Pro Max Lucky Red": { titre: "Magic9 Pro Max Lucky Red release", lieu: "China only", description: "Red limited edition of the Magic9 Pro Max, 16 GB / 1 TB." }
+}
+};
