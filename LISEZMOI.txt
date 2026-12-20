@@ -1,0 +1,48 @@
+HONOR INSIDERS FRANCE - MODE D'EMPLOI
+=====================================
+
+Contenu du dossier
+------------------
+- index.html  : le site (mise en page, rubriques, navigation). Pas besoin d'y toucher.
+- contenu.js  : TOUS les articles et événements. C'est le seul fichier à modifier.
+- LISEZMOI.txt : ce fichier.
+
+Mettre le site en ligne (exemple o2switch, OVH ou tout hébergeur)
+----------------------------------------------------------------
+1. Commande un hébergement et un nom de domaine (ex. honor-insiders.fr).
+2. Ouvre le gestionnaire de fichiers de ton hébergeur (cPanel > Gestionnaire de fichiers)
+   ou un logiciel FTP (FileZilla).
+3. Dépose index.html et contenu.js dans le dossier public_html (ou www).
+4. C'est en ligne : ouvre ton nom de domaine dans le navigateur.
+
+Publier un nouvel article
+-------------------------
+1. Ouvre contenu.js avec un éditeur de texte (Bloc-notes, ou mieux VS Code).
+2. Copie un article existant du même type (news, rumeur, test, guide).
+3. Colle-le en haut de la liste "articles", juste après "articles: [".
+4. Change le slug (unique !), le titre, la date, le chapô, le corps, la source.
+5. Enregistre et renvoie contenu.js sur l'hébergement à la place de l'ancien.
+Attention : chaque bloc { ... } se termine par une virgule, sauf le dernier.
+
+Mettre un article à la une : mets  une: true  sur cet article, et retire-le de l'ancien.
+
+Ajouter un événement : même principe dans la liste "evenements" en bas de contenu.js.
+Le compte à rebours se calcule tout seul.
+
+Newsletter et formulaire de contact
+-----------------------------------
+Ils sont pour l'instant en démonstration (aucun envoi).
+- Newsletter : crée un compte gratuit chez Brevo ou MailerLite, récupère leur
+  formulaire d'inscription et remplace le formulaire "nl" dans index.html.
+- Contact : utilise un service comme Formspree, ou affiche simplement ton adresse e-mail.
+
+À compléter avant le lancement
+------------------------------
+- La page Mentions légales (éditeur, hébergeur) : section "mentions" dans index.html.
+- Ajouter tes photos : dépose-les dans un dossier "images" à côté de index.html,
+  puis indique-les dans le champ "images" de l'article (voir l'en-tête de contenu.js).
+
+Plus tard
+---------
+Si tu publies beaucoup, le même design peut être transformé en thème WordPress
+pour écrire tes articles depuis une interface en ligne.
