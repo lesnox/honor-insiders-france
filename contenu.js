@@ -36,6 +36,45 @@
 window.CONTENU = {
   articles: [
     {
+      slug: "kit-photo-500-mm-honor-g500-magic9-pro-max",
+      couverture: "images/cover-g500.svg",
+      type: "guide",
+      titre: "Kit photo 500 mm du Magic9 Pro Max : le « canon géant » de HONOR en détail",
+      date: "2026-12-20",
+      gamme: "Magic",
+      chapo: "Avec le téléconvertisseur G500 et sa poignée, HONOR pousse le Magic9 Pro Max jusqu'à 500 mm en équivalent, une première sur smartphone. Ce que contient le kit, comment il fonctionne et à qui il s'adresse.",
+      images: [
+        { src: "https://www-file.honor.com/content/dam/honor/cn/product/accessories/honor-m9-g500/assets/imgs/section-kv/sec1-product-pc.svg", legende: "Le téléconvertisseur G500 et sa poignée photo (visuel officiel HONOR)" }
+      ],
+      corps: [
+        { p: "Présenté avec la série Magic9 le 28 septembre en Chine, le téléconvertisseur HONOR G500 est l'accessoire le plus spectaculaire du Magic9 Pro Max. En Chine, on le surnomme le « canon géant » (巨炮), par opposition au petit G200 de 200 mm, dit « pouce ». HONOR le présente comme le premier téléconvertisseur de 500 mm pour smartphone : les modèles concurrents restaient jusqu'ici sous les 400 mm." },
+        { h: "Comment ça marche" },
+        { p: "Le G500 se fixe devant le téléobjectif du téléphone, grâce à une coque et une bague d'adaptation. Il multiplie optiquement par environ 5,9 la focale native de 85 mm du Magic9 Pro Max, pour atteindre 500 mm en équivalent. Au-delà, le zoom numérique prend le relais jusqu'à 14 000 mm, avec bien sûr une qualité qui baisse à mesure qu'on recadre." },
+        { p: "Derrière la lentille, c'est le capteur téléobjectif de 200 Mpx du téléphone qui travaille, avec sa stabilisation renforcée. Elle est indispensable : à 500 mm, le moindre tremblement décale le cadrage de plusieurs fois la taille de l'image." },
+        { h: "Ce qu'il y a dans la boîte" },
+        { ul: [
+          "Le téléconvertisseur G500 : 1 lentille asphérique et 15 lentilles sphériques, toutes en verre, avec un traitement contre les reflets parasites",
+          "Une coque de protection et une bague d'adaptation pour le fixer au téléphone",
+          "Une poignée photo rechargeable, gainée façon cuir, avec filetage 1/4 de pouce pour trépied et fixation magnétique d'accessoires",
+          "Les bouchons avant et arrière, un câble de charge, un étui de rangement et une dragonne avec deux attaches rapides"
+        ] },
+        { h: "Les modes photo et vidéo compatibles" },
+        { p: "Une fois le G500 en place, l'appareil photo bascule sur des modes dédiés : un mode super-téléobjectif avec photo animée, la vidéo, un mode scène pensé pour les concerts et le mode Pro pour tout régler à la main." },
+        { h: "Pour quoi faire ?" },
+        { ul: [
+          "La Lune : HONOR a dévoilé le kit à la Fête de la mi-automne avec des photos de pleine lune très détaillées",
+          "Les concerts, depuis le fond de la salle",
+          "Le sport, depuis les tribunes",
+          "Les animaux et les oiseaux, sans les déranger"
+        ] },
+        { h: "Prix et compatibilité" },
+        { p: "Le G500 est réservé au Magic9 Pro Max, seul modèle de la série à avoir le téléobjectif adapté. Pour les autres, HONOR propose le G200 de 200 mm, bien plus discret avec ses 81 mm pour 88 g, mais il ne se monte pas sur tous les modèles : vérifiez la compatibilité avant d'acheter. En Chine, le kit G500 avec sa poignée est vendu un peu moins de 2 000 yuans sur la boutique officielle HONOR de JD.com. Aucune sortie en France n'est annoncée pour l'instant : il faut passer par l'import." },
+        { h: "Mon avis" },
+        { p: "Dans mon test du Magic9 Pro Max, le kit photo est ce qui m'a le plus marqué : c'est lui qui fait passer le téléphone d'excellent photophone à véritable outil de prise de vue. Il ne remplacera pas un appareil photo hybride avec un vrai téléobjectif, mais pour la Lune, un concert ou une sortie nature, il permet des images qu'aucun smartphone seul ne peut faire. Mon test complet du Magic9 Pro Max est à lire sur le site." }
+      ],
+      source: { nom: "HONOR (fiche officielle du G500, en chinois)", url: "https://www.honor.com/cn/accessories/honor-teleconverter-g500/" }
+    },
+    {
       "slug": "gala-mondial-createurs-honor-2026",
       "type": "news",
       "une": true,
