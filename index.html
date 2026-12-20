@@ -428,9 +428,11 @@ footer strong{color:var(--band-ink)}
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_next" id="ct-next" value="">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <div><button class="btn" type="submit">Envoyer</button></div>
+          <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
+          <div id="ct-captcha"></div>
+          <div><button class="btn" type="submit" id="ct-btn">Envoyer</button></div>
           <p class="msg" id="ct-out" aria-live="polite"></p>
-          <p style="font-size:14px;color:var(--mute);margin:0">Une vérification anti-robot s'affiche après l'envoi. Tu peux aussi écrire directement à <span class="mail"></span>.</p>
+          <p style="font-size:14px;color:var(--mute);margin:0">Une courte vérification anti-robot protège ce formulaire. Tu peux aussi écrire directement à <span class="mail"></span>.</p>
         </form></div></div>`;
     },
     lettres() {
@@ -451,7 +453,7 @@ footer strong{color:var(--band-ink)}
         <h2>Hébergeur</h2><p>GitHub Pages, service de GitHub, Inc.<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>Téléphone : +1 (877) 448-4820</p>
         <h2>Marques</h2><p>HONOR et les noms de produits cités appartiennent à leurs propriétaires. Ce site de fans n'est ni édité, ni validé, ni sponsorisé par HONOR.</p>
         <h2>Propriété des contenus</h2><p>Les textes, tests et photos signés Lesnox sont la propriété de leur auteur. Certaines photos d'événements proviennent des photographes officiels de HONOR et sont reproduites avec mention de leur origine.</p>
-        <h2>Formulaire de contact et données personnelles</h2><p>Les messages envoyés depuis le formulaire de contact transitent par le service FormSubmit, qui les transmet par e-mail à l'éditeur ; une vérification anti-robot (Google reCAPTCHA) est effectuée à l'envoi. Les données (nom, e-mail, message) servent uniquement à répondre et ne sont ni revendues ni utilisées à d'autres fins. Pour les faire supprimer, écris à l'adresse ci-dessus.</p>
+        <h2>Formulaire de contact et données personnelles</h2><p>Les messages envoyés depuis le formulaire de contact transitent par le service Web3Forms, qui les transmet par e-mail à l'éditeur ; une vérification anti-robot (hCaptcha) est effectuée avant l'envoi. Les données (nom, e-mail, message) servent uniquement à répondre et ne sont ni revendues ni utilisées à d'autres fins. Pour les faire supprimer, écris à l'adresse ci-dessus.</p>
         <h2>Cookies</h2><p>Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. Les vidéos YouTube sont intégrées en mode « confidentialité renforcée » (youtube-nocookie.com).</p></div></div>`;
     },
     videos() {
@@ -533,13 +535,30 @@ footer strong{color:var(--band-ink)}
     const mail = (C.contact || {}).email || '';
     document.querySelectorAll('.mail').forEach(s => { const a = document.createElement('a'); a.href = 'mailto:' + mail; a.textContent = mail; a.style.color = 'var(--acc)'; s.replaceWith(a); });
     if (h === 'contact') {
-      const f = document.getElementById('ct'), cfg = C.contact || {};
-      f.addEventListener('submit', e => {
-        const out = document.getElementById('ct-out');
+      const f = document.getElementById('ct'), cfg = C.contact || {}, out = document.getElementById('ct-out'), btn = document.getElementById('ct-btn');
+      const w3 = cfg.web3forms && !framed;
+      let wid = null;
+      if (w3) {
+        const draw = () => { try { wid = window.hcaptcha.render('ct-captcha', { sitekey: '50b2fe65-b00b-4b9e-ad62-3ba471098be2', hl: 'fr' }); } catch (e) {} };
+        if (window.hcaptcha) draw();
+        else { window.hcOnload = draw; if (!document.getElementById('hc-js')) { const s = document.createElement('script'); s.id = 'hc-js'; s.src = 'https://js.hcaptcha.com/1/api.js?render=explicit&onload=hcOnload&hl=fr'; s.async = true; document.head.appendChild(s); } }
+      }
+      f.addEventListener('submit', async e => {
         if (!f.checkValidity()) { e.preventDefault(); out.textContent = 'Merci de remplir les trois champs, avec une adresse e-mail valide.'; return; }
         if (framed) { e.preventDefault(); out.textContent = "Aperçu : l'envoi réel fonctionne sur le site en ligne."; return; }
-        f.action = 'https://formsubmit.co/' + (cfg.formsubmit || mail);
-        document.getElementById('ct-next').value = location.origin + location.pathname + '#merci';
+        if (!w3) { f.action = 'https://formsubmit.co/' + (cfg.formsubmit || mail); document.getElementById('ct-next').value = location.origin + location.pathname + '#merci'; return; }
+        e.preventDefault();
+        const d = new FormData(f);
+        if (!d.get('h-captcha-response')) { out.textContent = 'Coche d\'abord la case anti-robot.'; return; }
+        d.append('access_key', cfg.web3forms); d.append('subject', 'Nouveau message depuis HONOR Insiders France'); d.append('from_name', 'HONOR Insiders France');
+        btn.disabled = true; out.textContent = 'Envoi en cours…';
+        try {
+          const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: d, headers: { Accept: 'application/json' } });
+          const j = await r.json();
+          if (j.success) { location.hash = 'merci'; return; }
+          out.textContent = "L'envoi a échoué : " + (j.message || 'réessaie dans un instant.');
+        } catch (err) { out.textContent = "L'envoi a échoué, vérifie ta connexion et réessaie."; }
+        btn.disabled = false; try { window.hcaptcha && window.hcaptcha.reset(wid); } catch (e) {}
       });
     }
     const a = h.startsWith('article-') ? arts.find(x => x.slug === h.slice(8)) : null;

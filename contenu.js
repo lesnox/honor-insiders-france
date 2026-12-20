@@ -1258,7 +1258,8 @@ window.CONTENU = {
   */
   contact: {
     email: ["julien.boisseau", "hotmail.com"].join("@"),
-    formsubmit: ""
+    web3forms: "",   // clé d'accès Web3Forms (reçue par e-mail après inscription sur web3forms.com)
+    formsubmit: ""   // ancien service, utilisé seulement si la clé Web3Forms est vide
   },
 
   /*
