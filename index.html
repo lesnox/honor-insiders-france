@@ -433,8 +433,7 @@ footer strong{color:var(--band-ink)}
     mentions() {
       const m = C.mentions || {};
       return `<div class="page"><div class="wrap"><h1>Mentions légales</h1>
-        <h2>Éditeur du site</h2><p>${esc(m.editeur || '')}, particulier, ${esc(m.ville || '')}<br>Contact : <span class="mail"></span><br>Directeur de la publication : ${esc(m.editeur || '')}</p>
-        <p style="font-size:14px;color:var(--mute)">Site personnel et non commercial, édité à titre non professionnel.</p>
+        <h2>Éditeur du site</h2><p>Nom et prénom : <strong>${esc(m.editeur || '')}</strong><br>Qualité : particulier (site personnel non commercial)<br>Localité : ${esc(m.ville || '')}<br>E-mail : <span class="mail"></span><br>Directeur de la publication : <strong>${esc(m.editeur || '')}</strong></p>
         <h2>Hébergeur</h2><p>GitHub Pages, service de GitHub, Inc.<br>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis<br>Téléphone : +1 (877) 448-4820</p>
         <h2>Marques</h2><p>HONOR et les noms de produits cités appartiennent à leurs propriétaires. Ce site de fans n'est ni édité, ni validé, ni sponsorisé par HONOR.</p>
         <h2>Propriété des contenus</h2><p>Les textes, tests et photos signés Lesnox sont la propriété de leur auteur. Certaines photos d'événements proviennent des photographes officiels de HONOR et sont reproduites avec mention de leur origine.</p>
