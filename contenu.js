@@ -1267,7 +1267,7 @@ window.CONTENU = {
     le formulaire affiche « Les inscriptions ouvrent très bientôt ».
   */
   newsletter: {
-    brevo: ""
+    brevo: "https://48e52303.sibforms.com/serve/MUIFAE1r1cKIcJhgiJ8T6GYYguzTvRLmoNuCGcVpzVzygnXjqasKa0R8mJzEMZzVvWdInZSkgVX2EDeq1K2B9Ne-cnwhgGG5sNMHaG9n7gnkccw87CHF17DgUc_a5Vpy0_ysMfMAifu_eOyLeWquWFI6HCR3QrBJmebg1T2XNfh7UDak4-j5cbx3RVR1mjOjhptAp8HlfaM23JAOkg=="
   },
 
   mentions: {
