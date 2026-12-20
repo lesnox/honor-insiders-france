@@ -279,8 +279,8 @@ footer strong{color:var(--band-ink)}
   </div>
 </footer>
 
-<script src="contenu.js"></script>
-<script src="lettres.js"></script>
+<script src="contenu.js?v=202612202044"></script>
+<script src="lettres.js?v=202612202044"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -546,7 +546,7 @@ footer strong{color:var(--band-ink)}
       f.addEventListener('submit', async e => {
         if (!f.checkValidity()) { e.preventDefault(); out.textContent = 'Merci de remplir les trois champs, avec une adresse e-mail valide.'; return; }
         if (framed) { e.preventDefault(); out.textContent = "Aperçu : l'envoi réel fonctionne sur le site en ligne."; return; }
-        if (!w3) { f.action = 'https://formsubmit.co/' + (cfg.formsubmit || mail); document.getElementById('ct-next').value = location.origin + location.pathname + '#merci'; return; }
+        if (!w3) { e.preventDefault(); out.textContent = "Le formulaire est momentanément indisponible : écris-moi directement à " + mail + '.'; return; }
         e.preventDefault();
         const d = new FormData(f);
         if (!d.get('h-captcha-response')) { out.textContent = 'Coche d\'abord la case anti-robot.'; return; }
