@@ -58,6 +58,11 @@ nav a.on{color:var(--band-ink);background:#ffffff1f}
 .tag.news{background:var(--acc);color:#fff}
 .tag.rumeur{background:#ffb020;color:#1a1200}
 .tag.test{background:#13a36b;color:#fff}
+.tag.comparatif{background:#7a3cf0;color:#fff}
+.duel{width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:15px}
+.duel th,.duel td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.duel td:nth-child(2){font-weight:700;white-space:nowrap}
+.via{font-size:14px;color:var(--mute);margin:-12px 0 20px}
 .tag.guide{background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
 .hero .tag.guide{background:#ffffff1f;color:var(--band-ink);box-shadow:none}
 
@@ -73,7 +78,7 @@ section.soft{background:var(--soft)}
 .card h3{font-size:21px}
 .card p{color:var(--mute);margin:0 0 12px;font-size:15px}
 .card .meta{margin-top:auto;margin-bottom:0}
-.card .top-meta{margin-bottom:12px}
+.card .top-meta{margin-bottom:12px;margin-top:0}
 .dots{display:inline-flex;gap:4px;vertical-align:middle}
 .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
 .dots i.f{background:#ffb020}
@@ -142,7 +147,8 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 .card .pic{margin:-20px -20px 16px;aspect-ratio:16/10;overflow:hidden;border-radius:14px 14px 0 0;background:var(--soft)}
 .card .pic img,.hero .photo{width:100%;height:100%;object-fit:cover;display:block}
 .hero .photo{aspect-ratio:4/5;max-height:460px;border-radius:18px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:24px 0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px;margin:24px 0}
+.gallery:empty{display:none}.gallery img{aspect-ratio:1;object-fit:cover}.gallery figure:first-child img{aspect-ratio:auto;max-height:520px}
 .gallery figure{margin:0}.gallery img{width:100%;border-radius:12px;display:block}
 .gallery figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 .gallery figure:first-child{grid-column:1/-1}
@@ -279,9 +285,9 @@ footer strong{color:var(--band-ink)}
   const fdate = d => { const x = parse(d); return `${x.getDate()} ${mois[x.getMonth()]} ${x.getFullYear()}`; };
   const today = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
   const daysTo = d => Math.round((parse(d) - today()) / 864e5);
-  const labels = { news: 'News', rumeur: 'Rumeur', test: 'Test', guide: 'Guide' };
+  const labels = { news: 'News', rumeur: 'Rumeur', test: 'Test', comparatif: 'Comparatif', guide: 'Guide' };
   const arts = [...C.articles].sort((a, b) => parse(b.date) - parse(a.date));
-  const byType = t => arts.filter(a => a.type === t);
+  const byType = t => arts.filter(a => a.type === t || (t === 'test' && a.type === 'comparatif'));
   const dots = n => `<span class="dots" aria-label="Fiabilité ${n} sur 5">${[1,2,3,4,5].map(i => `<i class="${i <= n ? 'f' : ''}"></i>`).join('')}</span>`;
   const tag = t => `<span class="tag ${t}">${labels[t] || esc(t)}</span>`;
 
@@ -296,7 +302,7 @@ footer strong{color:var(--band-ink)}
   const chaineBloc = () => framed || !ch.playlist
     ? `<div class="chan"><a href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener"><img src="images/cover-videos.svg" alt="Chaîne YouTube ${esc(ch.nom)}"></a><div><h3 style="font-size:26px">${esc(ch.nom || 'Ma chaîne')}</h3><p style="color:var(--mute)">Tests de smartphones, avis produits et capsules vidéo. Sur le site en ligne, les dernières vidéos de la chaîne s'affichent ici automatiquement.</p><a class="btn" href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener">Voir la chaîne</a></div></div>`
     : `<div class="chan"><div>${embed('https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(ch.playlist), 'Dernières vidéos de ' + (ch.nom || 'la chaîne'))}</div><div><h3 style="font-size:26px">${esc(ch.nom || 'Ma chaîne')}</h3><p style="color:var(--mute)">Tests de smartphones, avis produits et capsules vidéo. Les dernières vidéos s'ajoutent ici automatiquement.</p><a class="btn" href="${esc(safeUrl(ch.url))}" target="_blank" rel="noopener">S'abonner à la chaîne</a></div></div>`;
-  const card = a => `<a class="card" href="#article-${esc(a.slug)}">${cover(a) ? `<div class="pic"><img src="${esc(cover(a))}" alt="" loading="lazy"></div>` : ''}
+  const card = a => `<a class="card" href="#article-${esc(a.slug)}">${cover(a) ? `<div class="pic"><img src="${esc(cover(a))}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${esc(a.couverture || 'images/cover-rumeur.svg')}'"></div>` : ''}
       <div class="meta top-meta">${tag(a.type)}<span>${esc(a.gamme)}</span>${a.type === 'rumeur' ? dots(a.fiabilite) : ''}</div>
       <h3>${esc(a.titre)}</h3><p>${esc(a.chapo)}</p>
       <div class="meta"><span>${fdate(a.date)}</span>${a.statut && a.statut !== 'En cours' ? `<span class="statut ${esc(a.statut)}">${esc(a.statut)}</span>` : ''}</div></a>`;
@@ -335,7 +341,7 @@ footer strong{color:var(--band-ink)}
           <div><div class="meta">${une ? tag(une.type) + `<span>${esc(une.gamme)}</span><span>${fdate(une.date)}</span>` : ''}</div>
           <h1>${une ? esc(une.titre) : 'Bienvenue'}</h1><p>${une ? esc(une.chapo) : ''}</p>
           ${une ? `<a class="btn" href="#article-${esc(une.slug)}">Lire l'article</a>` : ''}</div>
-          <div class="art">${une && img0(une) ? `<img class="photo" src="${esc(img0(une).src)}" alt="${esc(img0(une).legende || une.titre)}">` : une && une.couverture ? `<img class="photo" style="aspect-ratio:16/10" src="${esc(une.couverture)}" alt="">` : phone}</div></div></div>
+          <div class="art">${une && img0(une) ? `<img class="photo" src="${esc(img0(une).src)}" alt="${esc(img0(une).legende || une.titre)}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${esc(une.couverture || '')}'">` : une && une.couverture ? `<img class="photo" style="aspect-ratio:16/10" src="${esc(une.couverture)}" alt="">` : phone}</div></div></div>
         <section><div class="wrap"><div class="head"><h2>Rumeurs en cours</h2><a href="#rumeurs">Toutes les rumeurs</a></div>
           <div class="rlist">${rum.map(rrow).join('') || '<p class="empty">Aucune rumeur pour le moment.</p>'}</div></div></section>
         <section class="soft"><div class="wrap"><div class="head"><h2>À venir</h2><a href="#evenements">Tous les événements</a></div>
@@ -365,24 +371,26 @@ footer strong{color:var(--band-ink)}
       if (!a) return views.introuvable();
       const corps = (a.corps || []).map(b => b.h ? `<h2>${esc(b.h)}</h2>` : b.ul ? `<ul>${b.ul.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p>${esc(b.p)}</p>`).join('');
       const imgs = (a.images || []).filter(i => i && i.src);
-      const gal = imgs.length ? `<div class="gallery">${imgs.map(i => `<figure><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" loading="lazy">${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`).join('')}</div>` : '';
+      const gal = imgs.length ? `<div class="gallery">${imgs.map(i => `<figure><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`).join('')}</div>` : '';
       let extra = '';
       if (a.type === 'rumeur') extra = `<div class="box"><h3>Indice de fiabilité : ${a.fiabilite}/5</h3>${dots(a.fiabilite)} <span class="statut ${esc(a.statut || '')}">· ${esc(a.statut || 'En cours')}</span><p style="margin:8px 0 0;font-size:15px"><a href="#guide-indice" style="color:var(--acc)">Comment on attribue cette note</a></p></div>`;
-      if (a.type === 'test') {
+      if (a.type === 'test' || a.type === 'comparatif') {
         const vals = (a.notes || []).filter(n => typeof n.note === 'number');
         const m = vals.length ? vals.reduce((s, n) => s + n.note, 0) / vals.length : null;
-        const moy = m === null ? '–' : Number.isInteger(m) ? String(m) : m.toFixed(1).replace('.', ',');
+        const moy = m === null ? '' : ' · ' + (Number.isInteger(m) ? String(m) : m.toFixed(1).replace('.', ',')) + '/10';
+        const notes = (a.notes || []).length ? `<div class="notes">${a.notes.map(n => `<div class="note"><span>${esc(n.critere)}</span><div class="bar"><i style="width:${typeof n.note === 'number' ? n.note * 10 : 0}%"></i></div><b>${typeof n.note === 'number' ? n.note : '–'}/10</b></div>`).join('')}</div>` : '';
+        const duel = (a.duel || []).length ? `<div class="scroll"><table class="duel"><thead><tr><th>Critère</th><th>Gagnant</th><th>Pourquoi</th></tr></thead><tbody>${a.duel.map(d => `<tr><td>${esc(d.critere)}</td><td>${esc(d.gagnant)}</td><td>${esc(d.detail)}</td></tr>`).join('')}</tbody></table></div>` : '';
+        const li = l => (l || []).map(i => `<li>${esc(i)}</li>`).join('');
         extra = `${a.modele ? '<div class="flag">Modèle de mise en page : aucune note réelle</div>' : ''}
-          <div class="box"><h3>Verdict · ${moy}/10</h3><p>${esc(a.verdict)}</p>
-          <div class="notes">${(a.notes || []).map(n => `<div class="note"><span>${esc(n.critere)}</span><div class="bar"><i style="width:${typeof n.note === 'number' ? n.note * 10 : 0}%"></i></div><b>${typeof n.note === 'number' ? n.note : '–'}/10</b></div>`).join('')}</div></div>
-          <div class="pm"><div><h3>On aime</h3><ul>${(a.plus || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul></div><div><h3>On aime moins</h3><ul>${(a.moins || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul></div></div>
+          ${a.verdict || notes || duel ? `<div class="box"><h3>Verdict${moy}</h3>${a.verdict ? `<p>${esc(a.verdict)}</p>` : ''}${notes}${duel}</div>` : ''}
+          ${(a.plus || []).length || (a.moins || []).length ? `<div class="pm"><div><h3>On aime</h3><ul>${li(a.plus)}</ul></div><div><h3>On aime moins</h3><ul>${li(a.moins)}</ul></div></div>` : ''}
           <p style="color:var(--mute);font-size:15px">${esc(a.origine || '')}</p>`;
       }
       return `<article class="article"><div class="wrap">
         <div class="meta">${tag(a.type)}<span>${esc(a.gamme)}</span><span>${fdate(a.date)}</span></div>
-        <h1>${esc(a.titre)}</h1><p class="chapo">${esc(a.chapo)}</p><button class="btn share" id="share" type="button">Partager</button>${gal || (a.couverture ? `<figure class="cover"><img src="${esc(a.couverture)}" alt=""></figure>` : '')}${extra}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: 'Voir le test en vidéo' }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}
+        <h1>${esc(a.titre)}</h1><p class="chapo">${esc(a.chapo)}</p><button class="btn share" id="share" type="button">Partager</button>${a.couverture ? `<figure class="cover"><img src="${esc(a.couverture)}" alt=""></figure>` : ''}${extra}${gal}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: 'Voir le test en vidéo' }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}
         ${a.source ? `<p class="source">Source : <a href="${esc(safeUrl(a.source.url))}" target="_blank" rel="noopener">${esc(a.source.nom)}</a></p>` : ''}
-        <p style="margin-top:32px"><a href="#${a.type === 'rumeur' ? 'rumeurs' : a.type === 'test' ? 'tests' : a.type === 'guide' ? 'guides' : 'news'}" style="color:var(--acc);font-weight:600">← Retour à la rubrique</a></p>
+        <p style="margin-top:32px"><a href="#${a.type === 'rumeur' ? 'rumeurs' : (a.type === 'test' || a.type === 'comparatif') ? 'tests' : a.type === 'guide' ? 'guides' : 'news'}" style="color:var(--acc);font-weight:600">← Retour à la rubrique</a></p>
       </div></article>`;
     },
     apropos() {
@@ -443,7 +451,7 @@ footer strong{color:var(--band-ink)}
   const rubriques = {
     news: ['news', 'News', 'Les annonces officielles HONOR, avec ce que ça change pour vous en France.'],
     rumeurs: ['rumeur', 'Rumeurs', 'Fuites, leakers, certifications : chaque rumeur porte un indice de fiabilité de 1 à 5.'],
-    tests: ['test', 'Tests', 'Smartphones, montres, PC : testés plusieurs semaines, notés critère par critère.'],
+    tests: ['test', 'Tests', 'Mes tests et comparatifs de smartphones, dont ceux réalisés comme Testeur Sosh.'],
     guides: ['guide', 'Guides', 'Astuces MagicOS, photo et astrophoto au smartphone.']
   };
 

@@ -7,7 +7,7 @@
 
   Champs d'un article :
     slug      : identifiant unique, lettres minuscules, chiffres et tirets (ex. "magic9-pro-max-test")
-    type      : "news" | "rumeur" | "test" | "guide"
+    type      : "news" | "rumeur" | "test" | "comparatif" | "guide"
     titre     : le titre
     date      : "AAAA-MM-JJ"
     gamme     : "Magic" | "Série chiffrée" | "Power" | "Magic V" | "Montres et audio" | "PC et tablettes" | "HONOR Choice" | "Général"
@@ -18,7 +18,8 @@
     statut    : "En cours" | "Confirmée" | "Démentie", uniquement pour les rumeurs
     une       : true pour mettre l'article à la une (un seul à la fois)
     notes     : pour les tests : [{ critere: "Écran", note: 9 }, ...] ; note: null = pas encore noté
-    verdict, plus, moins : pour les tests
+    verdict, plus, moins : pour les tests et comparatifs
+    duel      : pour les comparatifs : [{ critere: "Écran", gagnant: "HONOR 400", detail: "..." }, ...]
     origine   : pour les tests, d'où vient l'exemplaire (acheté, prêté...)
     images    : [{ src: "images/nom-du-fichier.jpg", legende: "Texte sous la photo" }, ...]
                 (facultatif ; mets les photos dans un dossier "images" à côté de index.html.
@@ -97,6 +98,703 @@ window.CONTENU = {
         { p: "Rapide, endurant et redoutable en photo, le Magic9 Pro Max est un coup de cœur total. Pour qui accepte de configurer lui-même les services Google, la version chinoise permet de profiter de ce photophone avant sa sortie en Europe." }
       ],
       source: { nom: "Notebookcheck (import de la version chinoise)", url: "https://www.notebookcheck.net/Arri-camera-flagships-with-eSIM-at-the-lowest-possible-price-Importing-the-Honor-Magic-9-Pro-Max.1415313.0.html" }
+    },
+    {
+      "slug": "test-honor-90",
+      "type": "test",
+      "couverture": "images/cover-honor-90.svg",
+      "titre": "Test du HONOR 90 : 200 Mpx et une autonomie qui ne faiblit pas",
+      "date": "2023-08-22",
+      "gamme": "Série chiffrée",
+      "chapo": "Écran incurvé lumineux, capteur de 200 Mpx et batterie endurante : le HONOR 90 est un milieu de gamme très équilibré, à condition de ne pas compter sur le zoom ni sur le haut-parleur.",
+      "origine": "Test réalisé dans le cadre du programme Testeur Sosh. Prix au moment du test : 499 € en 512 Go.",
+      "verdict": "Un milieu de gamme très équilibré, idéal si l'on veut de l'autonomie et de belles photos sans zoom. Ceux qui tiennent au son ou au zoom regarderont plus haut en gamme.",
+      "notes": [],
+      "plus": [
+        "Design incurvé élégant",
+        "Écran AMOLED 120 Hz lumineux, avec un PWM à 3 840 Hz qui ménage les yeux",
+        "Fluide, avec beaucoup de mémoire",
+        "Excellente autonomie",
+        "Très bonnes photos de jour et selfies",
+        "Bon rapport qualité-prix"
+      ],
+      "moins": [
+        "Haut-parleur mono",
+        "Zoom numérique faible au-delà de x2",
+        "Ni stabilisation optique ni électronique",
+        "La version noire marque les traces de doigts"
+      ],
+      "images": [
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjY5aTQ0MDE5OUFBQTU2NDZENzA?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le HONOR 90 en version verte"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjUzaTBGMTY2RjRBQUMwOEI3MjE?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le dos vert, légèrement granuleux et pailleté"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjEwaTkxM0QzQjIwRDJEMTFEREE?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "L'écran incurvé de 6,7 pouces"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjUxaUNFRkUwQzk5RkFDODc3NTU?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le capteur principal de 200 Mpx"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjE4aTFDQTYxOTc4QkZERTA5OEY?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le HONOR 90"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjE3aTZCNjc5Qjk2RjYxMDFCNDI?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo de nuit"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjIwaUQ4RUU2RDU0NUZDQTI4MjI?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le HONOR 90"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjIyaTIzMEFGQ0U1MzE1MzgzRjU?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le HONOR 90"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjI4aUU3MkIyNkUxNkJCN0M5ODU?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Selfie avec le capteur frontal de 50 Mpx"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjMyaTU0MkU5NUZFQkYyOTRCQjQ?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Zoom numérique x5"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjc0NDcyLTUzMjMxaUQ1M0JBREVDRTdDNzg0Mzc?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Zoom numérique x10 : la qualité chute nettement"
+        }
+      ],
+      "corps": [
+        {
+          "h": "Design"
+        },
+        {
+          "p": "Le HONOR 90 séduit d'emblée avec ses courbes élégantes. La version verte que j'ai testée a un dos légèrement granuleux, avec un effet pailleté. La version noire, brillante, marque beaucoup plus les traces de doigts."
+        },
+        {
+          "h": "Écran"
+        },
+        {
+          "p": "La dalle AMOLED incurvée de 6,7 pouces (2 664 × 1 200 pixels, 120 Hz) offre de belles couleurs et un bon contraste. Son PWM à 3 840 Hz limite le scintillement et fatigue moins les yeux."
+        },
+        {
+          "h": "Performances"
+        },
+        {
+          "p": "Avec le Snapdragon 7 Gen 1, 12 Go de RAM et 512 Go de stockage, le téléphone reste fluide et réactif, même avec plusieurs applications ouvertes. Magic OS 7.1 est simple à prendre en main."
+        },
+        {
+          "h": "Autonomie : le point fort"
+        },
+        {
+          "p": "Sur une journée complète, de 9 h à 19 h, avec GPS, mails, photos, vidéos et 1 h 30 de Pokémon Go, il me restait encore 63 % de batterie."
+        },
+        {
+          "h": "Photo"
+        },
+        {
+          "ul": [
+            "Capteur principal de 200 Mpx : des photos détaillées, vives et nettes en plein jour ; le mode haute résolution permet de recadrer sans trop perdre",
+            "Ultra grand-angle : correct, avec des couleurs plutôt réalistes",
+            "Mode nuit : bon en basse lumière, mais limité dans le noir complet",
+            "Selfie 50 Mpx : très bon, avec retouches et filtres"
+          ]
+        },
+        {
+          "p": "Le zoom est le point faible : au-delà de x2, la qualité baisse nettement. L'absence de téléobjectif et de stabilisation l'explique en partie, ce qui reste logique à ce prix."
+        },
+        {
+          "h": "Son"
+        },
+        {
+          "p": "Le haut-parleur mono est ma plus grosse déception, surtout pour les vidéos et la musique."
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/blog/bienvenue/testeursosh-test-du-honor-90-par-lesnox/2674472"
+      }
+    },
+    {
+      "slug": "test-honor-magic5-lite",
+      "type": "test",
+      "couverture": "images/cover-magic5-lite.svg",
+      "titre": "Test du HONOR Magic5 Lite : fluide et endurant, mais déroutant en photo",
+      "date": "2023-03-07",
+      "gamme": "Magic",
+      "chapo": "Après un mois d'utilisation, le Magic5 Lite convainc par son écran, sa fluidité et ses deux jours d'autonomie. La photo, elle, déçoit.",
+      "origine": "Exemplaire prêté par Sosh (programme Testeur Sosh), utilisé environ un mois. Prix au moment du test : 379 €.",
+      "verdict": "Un smartphone fluide et endurant, que je recommande à ceux qui ne placent pas la photo en priorité. Côté photo, il est en retrait par rapport aux HONOR de 2022.",
+      "notes": [],
+      "plus": [
+        "Écran AMOLED 120 Hz lumineux et fluide",
+        "Environ deux jours d'autonomie",
+        "Snapdragon 695 fluide au quotidien",
+        "HONOR Connect pour partager avec un PC ou une tablette HONOR"
+      ],
+      "moins": [
+        "Couleurs photo sursaturées, loin de la réalité",
+        "Version noire salissante",
+        "Pas de chargeur dans la boîte",
+        "Suivi logiciel court, lancé sous Android 12",
+        "RAM Turbo de 5 Go impossible à désactiver"
+      ],
+      "images": [
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMzQ3aTczMzFFRkEyNzlBMjk0ODg?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le HONOR Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMjg2aTk2QUMwOUQ5NDMyNTkzOTc?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le déballage"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMjg1aUNEQjgwMkRBRjI2RDRGOTc?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le contenu de la boîte"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMjg5aUM1NENDMEYzQzA4MEREODU?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMjg4aUNEMEYyMDUyQkM2NDBBRjk?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMjkxaTIzRDE2OUYwNTg4MzIwRTI?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMjk0aUIwNDEyRkQ1MDRDOTAyOEM?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMzA3aUY1RUE3NEQ5QzdFOTU0MkI?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMzA4aUY5NzdEQTlFODU2NUUzNzY?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNjYyMzM2LTUyMzEyaTBGMkRCREJGRERDRjJEMDQ?revision=20&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic5 Lite"
+        }
+      ],
+      "corps": [
+        {
+          "h": "Déballage"
+        },
+        {
+          "p": "Boîte blanche classique, câble USB-C, mais pas de chargeur, ce qui devient la norme. L'application Device Clone facilite le transfert des données depuis l'ancien téléphone."
+        },
+        {
+          "h": "Fiche technique"
+        },
+        {
+          "ul": [
+            "Écran AMOLED incurvé de 6,67 pouces, Full HD+, 120 Hz",
+            "Snapdragon 695, 6 Go de RAM, 128 Go de stockage, 5G",
+            "Batterie de 5 100 mAh, charge 40 W",
+            "Android 12 avec Magic UI 6.1"
+          ]
+        },
+        {
+          "h": "Design et prise en main"
+        },
+        {
+          "p": "Avec 175 g, il est léger et agréable en main malgré l'écran incurvé. La version noire marque les traces de doigts, la verte, mate, beaucoup moins. Le rejet de la paume fonctionne bien, mieux que sur mon Magic4 Pro."
+        },
+        {
+          "h": "Au quotidien"
+        },
+        {
+          "p": "L'écran est lumineux, en intérieur comme au soleil, et le lecteur d'empreintes est rapide. Le haut-parleur mono, placé en bas, se masque facilement avec la main en mode paysage. HONOR Connect fonctionne très bien pour partager des fichiers ou dupliquer l'écran sur un PC ou une tablette HONOR."
+        },
+        {
+          "h": "Photo et vidéo : ma déception"
+        },
+        {
+          "p": "Les couleurs sont trop saturées et s'éloignent de la réalité. Le zoom numérique jusqu'à x8 dégrade vite l'image, surtout en basse lumière, sans téléobjectif ni stabilisation optique. En vidéo, c'est fluide, mais les couleurs restent sursaturées."
+        },
+        {
+          "h": "Performances et autonomie"
+        },
+        {
+          "p": "Aucune chauffe notable : Pokémon GO et Genshin Impact tournent sans ralentissement. La RAM Turbo ajoute 5 Go de mémoire virtuelle prise sur le stockage, sans possibilité de la désactiver. L'autonomie atteint environ deux jours en usage modéré."
+        },
+        {
+          "h": "Mises à jour"
+        },
+        {
+          "p": "Un an de mises à jour majeures et trois ans de correctifs de sécurité : c'est court, surtout pour un téléphone lancé sous Android 12."
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/blog/bienvenue/testeursosh-test-du-honor-magic-5-lite-par-lesnox/2662336"
+      }
+    },
+    {
+      "slug": "test-honor-magic7-pro",
+      "type": "test",
+      "couverture": "images/cover-magic7-pro.svg",
+      "titre": "Test du HONOR Magic7 Pro : un vrai rival pour le très haut de gamme",
+      "date": "2025-05-16",
+      "gamme": "Magic",
+      "chapo": "Écran superbe, puissance de pointe, IA utile et sept ans de mises à jour : le Magic7 Pro joue dans la cour des grands, avec quelques compromis sur le téléobjectif et l'autonomie.",
+      "origine": "Test réalisé dans le cadre du programme Testeur Sosh, sur plusieurs mois (photos de janvier à mai 2025). Prix de lancement chez Sosh : 1 099 €.",
+      "verdict": "Un sérieux concurrent sur le marché premium, que je recommande aux utilisateurs exigeants, en acceptant quelques compromis sur l'autonomie et la régularité du téléobjectif.",
+      "notes": [],
+      "plus": [
+        "Écran OLED lumineux et fluide",
+        "Performances de très haut niveau",
+        "Photo polyvalente et IA puissante",
+        "Charge ultra-rapide 100 W",
+        "Design premium, IP68 et IP69",
+        "Bon son stéréo",
+        "Sécurité avancée (empreinte ultrasonique, visage 3D)",
+        "Sept ans de mises à jour"
+      ],
+      "moins": [
+        "Téléobjectif irrégulier malgré ses 200 Mpx",
+        "Autonomie bonne mais pas exceptionnelle pour un haut de gamme",
+        "Applications préinstallées décevantes à ce prix",
+        "Reflets sur l'anneau chromé du module photo",
+        "Pas de verre antireflet"
+      ],
+      "images": [
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3Mjg3aTRERDkyQjUzM0VCNUE5MUY?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le HONOR Magic7 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3Mjg2aTRFMjhGRjQ4MTREOUIzMEU?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le design du Magic7 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3Mjg1aUQ4NjlDRUM4ODRFRjg4NjM?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le module photo et son anneau chromé"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjM2aUIxRjlBNEY3QTVERjk5QzE?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic7 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjM1aTBBOThBMDA0REQzQzA4NzI?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic7 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjM0aURGRkZDQkE5QUNGNzlGMDc?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic7 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjM5aUI2RDQyQzc3QjY5MEFBMjM?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic7 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjIyaTQxQ0RDODMxODc4OUM0MUI?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "La cible du zoom IA x100"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjI2aUMyRDVDODZDODAyMTVGNDM?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Après l'amélioration de la photo par l'IA"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjI4aUQ1MzMwOTdBODg5NEE1QTE?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Avant l'extension d'image par IA"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4NjM1LTU3MjI3aTY2OTkwQTVDM0NEM0M3OTY?revision=14&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Après l'extension d'image par IA"
+        }
+      ],
+      "corps": [
+        {
+          "h": "Design et prise en main"
+        },
+        {
+          "p": "Élégant, agréable en main et résolument premium, le Magic7 Pro est certifié IP68 et IP69 contre l'eau et la poussière. Seul bémol : l'anneau chromé du module photo crée des reflets au soleil ou quand on photographie à travers une vitre."
+        },
+        {
+          "h": "Écran"
+        },
+        {
+          "p": "Sa dalle OLED de 6,8 pouces, jusqu'à 120 Hz et 5 000 nits en pointe, est l'une des meilleures du marché. Dommage qu'il n'ait pas de verre antireflet pour l'usage en extérieur."
+        },
+        {
+          "h": "Performances"
+        },
+        {
+          "p": "Le Snapdragon 8 Elite et ses 12 Go de RAM avalent tout : applications, jeux 3D, multitâche. MagicOS est fluide, mais les applications préinstallées (Booking, LinkedIn, Amazon, TikTok, WPS Office) n'ont pas leur place sur un haut de gamme."
+        },
+        {
+          "h": "Photo"
+        },
+        {
+          "ul": [
+            "Capteur principal de 50 Mpx à ouverture variable",
+            "Ultra grand-angle de 50 Mpx",
+            "Téléobjectif de 200 Mpx (zoom x3)"
+          ]
+        },
+        {
+          "p": "Les photos de jour comme de nuit sont excellentes. Le téléobjectif est le point faible : couleurs irrégulières, détails trop lissés et transitions inégales entre les objectifs."
+        },
+        {
+          "h": "Les fonctions d'IA"
+        },
+        {
+          "ul": [
+            "Portail magique : glisser un texte ou une image d'une appli à l'autre d'un geste de l'articulation, dans l'esprit d'Entourer pour chercher de Google",
+            "Traduction en temps réel dans 13 langues, en mode conversation ou interprète, avec transcription dans Notes",
+            "Super zoom IA jusqu'à x100, extension d'image et portrait studio Harcourt",
+            "Résumés automatiques des notes et enregistrements, avec identification des intervenants",
+            "Détection des deepfakes en appel vidéo, annoncée pour une mise à jour"
+          ]
+        },
+        {
+          "h": "Mises à jour"
+        },
+        {
+          "p": "Sept ans de mises à jour Android et de sécurité : une première pour HONOR, au niveau des Google Pixel et Samsung Galaxy S récents."
+        },
+        {
+          "h": "Autonomie et charge"
+        },
+        {
+          "p": "La batterie de 5 270 mAh tient un jour et demi en usage classique, un peu moins que certains concurrents directs. La charge 100 W fait 0 à 100 % en un peu plus de 30 minutes, et la charge sans fil monte à 80 W."
+        },
+        {
+          "h": "Son et sécurité"
+        },
+        {
+          "p": "Les haut-parleurs stéréo sont équilibrés, avec des basses correctes et du volume. Le lecteur d'empreintes ultrasonique est rapide et la reconnaissance faciale 3D est assez fiable pour les applications bancaires."
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/blog/bienvenue/honor-magic7-pro--testeursosh/2738635"
+      }
+    },
+    {
+      "slug": "test-honor-400",
+      "type": "test",
+      "couverture": "images/cover-honor-400.svg",
+      "titre": "HONOR 400 au quotidien : un excellent compagnon, pas un téléphone de gamer",
+      "date": "2025-05-21",
+      "gamme": "Série chiffrée",
+      "chapo": "Capteur de 200 Mpx bluffant, design fin, grosse batterie et filtres portrait réussis : le HONOR 400 est un très bon rapport qualité-prix, tant qu'on ne lui demande pas de jouer en haute performance.",
+      "origine": "Test réalisé dans le cadre du programme Testeur Sosh.",
+      "verdict": "Un excellent compagnon du quotidien au très bon rapport qualité-prix. Je le recommande pour la photo, la vidéo, les réseaux sociaux et la bureautique légère, pas aux joueurs exigeants.",
+      "notes": [],
+      "plus": [
+        "Écran AMOLED 120 Hz",
+        "Design fin et léger",
+        "Photo de haut niveau : 200 Mpx, zoom, portraits IA",
+        "AI Image to Video",
+        "Batterie de 5 300 mAh et charge 66 W",
+        "Son puissant"
+      ],
+      "moins": [
+        "Pas de charge sans fil",
+        "Pas de certification IP68",
+        "Puce limitée pour les jeux exigeants"
+      ],
+      "images": [
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3NDE2aUZDMkE2QzNFMjgyNjg5QTE?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le HONOR 400"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MzI0aTZEQTFBRTFDN0I0MDRDMkY?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Le HONOR 400"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MjkzaTUwQzI3M0ZEQUZBNDVEOEI?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le capteur de 200 Mpx"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MjkyaTQzNTEwMjMyMzM3Q0M4QkE?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le HONOR 400"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3Mjk0aUFFNEZFNUUwRUY1NzZENkU?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le HONOR 400"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3NDEzaUZEMDUyQjZENDdCQjg3NjI?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le HONOR 400"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MzExaUE3NjkyRTdCQzcyNDUyNTc?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Filtre portrait Harcourt éclatant"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MzEyaUVCQjZCNkYzOUI1OTlENjE?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Filtre portrait Harcourt couleur"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MzEzaTRFMjExREU0MzUyREFEQUI?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Filtre portrait Harcourt classique"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MzE0aTZBOEJDMEJERUNEQ0I4MUQ?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Filtre CC200"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzM4OTYxLTU3MzIxaTJGNDg1QTNEQ0Y5OEM3Qjg?revision=16&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Un design fin et léger"
+        }
+      ],
+      "corps": [
+        {
+          "h": "Une caméra de 200 Mpx bluffante"
+        },
+        {
+          "p": "Le capteur principal de 200 Mpx m'a bluffé : une netteté impressionnante et une dynamique correcte même en basse lumière. L'ultra grand-angle de 12 Mpx fait le travail, et la caméra selfie de 50 Mpx rend des tons de peau naturels."
+        },
+        {
+          "h": "AI Image to Video"
+        },
+        {
+          "p": "Cette fonction transforme une photo en courte vidéo animée de 5 secondes. C'est ludique et parfait pour les réseaux sociaux."
+        },
+        {
+          "h": "Des filtres portrait réussis"
+        },
+        {
+          "p": "Les filtres façon pellicule, hérités du HONOR 200, et les modes Harcourt sont élégants et très simples à utiliser."
+        },
+        {
+          "h": "Design"
+        },
+        {
+          "p": "Avec 7,3 mm d'épaisseur et 184 g, le HONOR 400 est fin et léger, agréable lors des longues utilisations."
+        },
+        {
+          "h": "Son et stockage"
+        },
+        {
+          "p": "Le son est fort et clair, même à volume élevé. Les 512 Go de stockage d'origine sont un vrai luxe."
+        },
+        {
+          "h": "Autonomie et charge"
+        },
+        {
+          "p": "La batterie de 5 300 mAh tient une journée et plus. La charge filaire de 66 W la remplit presque en une trentaine de minutes."
+        },
+        {
+          "h": "Performances"
+        },
+        {
+          "p": "Le Snapdragon 7 Gen 3, avec 8 Go de RAM et 8 Go de RAM Turbo, suffit au quotidien. Il montre ses limites dans les jeux lourds et le multitâche intensif, et chauffe pendant le traitement des photos ou en jeu."
+        },
+        {
+          "h": "Écran et résistance"
+        },
+        {
+          "p": "L'écran AMOLED plat à 120 Hz est fluide et bien contrasté, mais j'aurais aimé un peu plus de luminosité en plein soleil. La certification IP66 rassure au quotidien, sans atteindre l'IP68."
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/blog/bienvenue/honor-400--mon-retour-dexp%C3%A9rience-au-quotidien-sur-un-smartphone-pas-comme-les-a/2738961"
+      }
+    },
+    {
+      "slug": "comparatif-honor-400-vs-honor-200-pro",
+      "type": "comparatif",
+      "couverture": "images/cover-400-vs-200pro.svg",
+      "titre": "HONOR 400 ou HONOR 200 Pro : lequel choisir ?",
+      "date": "2025-06-13",
+      "gamme": "Série chiffrée",
+      "chapo": "Le HONOR 400 mise sur le rapport qualité-prix, le 200 Pro sur le haut de gamme. Critère par critère, voici lequel convient à quel usage.",
+      "origine": "Comparatif réalisé dans le cadre du programme Testeur Sosh. Prix indicatifs : environ 449 € pour le HONOR 400, 799 € pour le HONOR 200 Pro.",
+      "verdict": "Le HONOR 400 conviendra à environ 80 % des utilisateurs : équilibré, abordable et suivi longtemps. Le 200 Pro reste une vraie référence pour les exigeants en photo, jeu et vidéo, ou pour une finition premium.",
+      "duel": [
+        {
+          "critere": "Design",
+          "gagnant": "Les deux",
+          "detail": "Le 400 est plus léger, avec un dos effet marbre élégant ; le 200 Pro (199 g, écran incurvé) a une finition plus luxueuse."
+        },
+        {
+          "critere": "Écran",
+          "gagnant": "Les deux",
+          "detail": "Le 400 (6,7 pouces plat, jusqu'à 6 000 nits) est plus lisible dehors ; le 200 Pro (6,78 pouces incurvé 1.5K, HDR 4 000 nits) a de plus belles couleurs."
+        },
+        {
+          "critere": "Photo",
+          "gagnant": "Les deux",
+          "detail": "Le 400 et son 200 Mpx brillent de jour ; le 200 Pro l'emporte la nuit, au zoom optique x2,5 et en portrait Harcourt."
+        },
+        {
+          "critere": "Performances",
+          "gagnant": "HONOR 200 Pro",
+          "detail": "Son Snapdragon 8s Gen 3 charge plus vite et reste plus fluide en usage intensif que le Snapdragon 7 Gen 3 du 400."
+        },
+        {
+          "critere": "Mises à jour",
+          "gagnant": "HONOR 400",
+          "detail": "Six ans de mises à jour majeures et de sécurité, jusqu'en 2030, contre quatre ans de majeures et cinq de sécurité pour le 200 Pro."
+        },
+        {
+          "critere": "Batterie et charge",
+          "gagnant": "HONOR 200 Pro",
+          "detail": "Capacités proches (5 300 contre 5 200 mAh), mais le 200 Pro charge à 100 W en filaire et 66 W sans fil, contre 66 W filaire seulement pour le 400."
+        }
+      ],
+      "corps": [
+        {
+          "h": "Pour qui ?"
+        },
+        {
+          "ul": [
+            "HONOR 400 : pour un téléphone équilibré, abordable, endurant et suivi longtemps ; une belle surprise, surtout en plein jour",
+            "HONOR 200 Pro : pour la photo de nuit, le zoom, le jeu et la vidéo, ou pour une finition haut de gamme"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzQwNDYzLTU3NTk3aUQ5QjRCRkJBQzIzQTA3RTg?revision=4&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "HONOR 400 et HONOR 200 Pro"
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/blog/bienvenue/testeursosh%F0%9F%A4%94-mon-avis--honor-400-vs-honor-200-pro-%E2%80%93-lequel-faut-il-choisir-en-2/2740463"
+      }
+    },
+    {
+      "slug": "comparatif-galaxy-s26-ultra-vs-honor-magic8-pro",
+      "type": "comparatif",
+      "couverture": "images/cover-s26u-vs-magic8pro.svg",
+      "titre": "Galaxy S26 Ultra ou HONOR Magic8 Pro : mon ressenti de testeur",
+      "date": "2026-06-17",
+      "gamme": "Magic",
+      "chapo": "Deux haut de gamme, la même puce, deux philosophies : le couteau suisse de Samsung face à l'endurance et au rapport qualité-prix de HONOR.",
+      "origine": "Comparatif réalisé dans le cadre du programme Testeur Sosh. Prix Sosh relevés en juin 2026 : S26 Ultra dès 1 469 € ; Magic8 Pro 12 + 512 Go à 1 299,90 €, en promotion à 929 € au moment du comparatif.",
+      "verdict": "Le S26 Ultra s'adresse à ceux qui veulent le S Pen, l'écosystème Samsung, l'écran anti-regards et la photo la plus polyvalente. Le Magic8 Pro est le bon choix pour le rapport qualité-prix, l'autonomie, la charge rapide et un écran très lumineux.",
+      "duel": [
+        {
+          "critere": "Design",
+          "gagnant": "HONOR Magic8 Pro",
+          "detail": "Plus compact et plus agréable à une main sur la durée ; le S26 Ultra, massif mais premium, s'utilise surtout à deux mains."
+        },
+        {
+          "critere": "Écran",
+          "gagnant": "Les deux",
+          "detail": "Samsung gagne sur la confidentialité avec son Privacy Display ; HONOR sur la luminosité extrême (6 000 cd/m² annoncées) et le confort en usage prolongé."
+        },
+        {
+          "critere": "Performances et logiciel",
+          "gagnant": "Égalité",
+          "detail": "Même Snapdragon 8 Elite Gen 5, aucun des deux n'a montré de signe de faiblesse ; jusqu'à 7 ans de mises à jour de part et d'autre."
+        },
+        {
+          "critere": "Photo et vidéo",
+          "gagnant": "Les deux",
+          "detail": "Le S26 Ultra est plus polyvalent selon les focales et filme en 8K ; le téléobjectif de 200 Mpx du Magic8 Pro excelle la nuit et en zoom."
+        },
+        {
+          "critere": "Batterie et charge",
+          "gagnant": "HONOR Magic8 Pro",
+          "detail": "La différence la plus nette : 6 270 mAh silicium-carbone, 100 W filaire et 80 W sans fil, contre 5 000 mAh, 60 W et 25 W."
+        },
+        {
+          "critere": "Prix",
+          "gagnant": "HONOR Magic8 Pro",
+          "detail": "Nettement moins cher, surtout en promotion."
+        }
+      ],
+      "corps": [
+        {
+          "h": "Autonomie : l'écart le plus net"
+        },
+        {
+          "p": "En fin de journée, le Magic8 Pro me laissait toujours plus de marge, et il recharge très vite. Le S26 Ultra finit la journée sans stress, mais ne tiendrait pas deux jours en usage soutenu."
+        },
+        {
+          "h": "Photo"
+        },
+        {
+          "ul": [
+            "S26 Ultra : principal 200 Mpx, ultra grand-angle 50 Mpx, téléobjectif x5 de 50 Mpx et un capteur de 10 Mpx ; vidéo jusqu'en 8K",
+            "Magic8 Pro : principal 50 Mpx, ultra grand-angle 50 Mpx, téléobjectif « Ultra Night » de 200 Mpx ; vidéo 4K à 120 i/s"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYxMDUwaTJDNkY4MzNDQzAzMUJFMDI?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Galaxy S26 Ultra et HONOR Magic8 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYwOTkyaUVFMkI5QkI5QjA3QkYxQ0Q?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic8 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYwOTk4aUQzMTVDNTcxN0FGQzgwODA?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic8 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYwOTk5aTU1MUZBNjc5QTg2Qjk5MkU?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic8 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYxMDAxaTc4QTY3NDE2REVFNDE1OEU?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Magic8 Pro"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYwOTgxaTI2MENCNDg5NUY1NEVCQzk?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Galaxy S26 Ultra"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYwOTgyaTU1NThBRkZGODNCNjQ2RjA?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Photo prise avec le Galaxy S26 Ultra"
+        },
+        {
+          "src": "https://communaute.sosh.fr/t5/s/orangefr/images/bS0yNzg4NDcwLTYwOTgzaUNCNkMzODNGNTJENTBFNDg?revision=11&image-dimensions=1200x1200&constrain-image=true",
+          "legende": "Galaxy S26 Ultra en zoom x100"
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/blog/bienvenue/samsung-galaxy-s26-ultra-vs-honor-magic8-pro--mon-ressenti-en-tant-que-testeur-s/2788470"
+      }
+    },
+    {
+      "slug": "test-video-honor-magic8-lite",
+      "type": "test",
+      "couverture": "images/cover-magic8-lite.svg",
+      "titre": "Mon test vidéo du HONOR Magic8 Lite, le smartphone endurant et rassurant",
+      "date": "2026-03-19",
+      "gamme": "Magic",
+      "chapo": "Pensé pour en finir avec l'angoisse de la batterie vide et la peur de la casse, le Magic8 Lite a eu droit à mon test en vidéo : avis sans filtre, retour d'usage et astuces.",
+      "origine": "Test réalisé dans le cadre du programme Testeur Sosh.",
+      "verdict": "",
+      "notes": [],
+      "plus": [],
+      "moins": [],
+      "corps": [
+        {
+          "p": "HONOR présente le Magic8 Lite comme la réponse à deux inquiétudes du quotidien : tomber en panne de batterie et abîmer son téléphone. Dans ma vidéo, je donne mon avis franc, mon retour d'expérience et quelques astuces pour en profiter."
+        },
+        {
+          "p": "Le test complet est à retrouver en vidéo sur la communauté Sosh."
+        }
+      ],
+      "source": {
+        "nom": "Publié initialement sur la communauté Sosh",
+        "url": "https://communaute.sosh.fr/t5/News/HONOR-Magic-8-Lite-le-smartphone-endurant-et-rassurant-propos%C3%A9/bc-p/2778431"
+      }
     },
     {
       slug: "magic9-pro-max-fiche-technique",
