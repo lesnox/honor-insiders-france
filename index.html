@@ -148,10 +148,10 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 .card .pic img,.hero .photo{width:100%;height:100%;object-fit:cover;display:block}
 .hero .photo{aspect-ratio:4/5;max-height:460px;border-radius:18px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px;margin:24px 0}
-.gallery:empty{display:none}.gallery img{aspect-ratio:1;object-fit:cover}.gallery figure:first-child img{aspect-ratio:auto;max-height:520px}
+.gallery:empty{display:none}.gallery.lead{grid-template-columns:1fr;margin-top:0}.gallery.lead img{aspect-ratio:auto;max-height:560px;object-fit:cover}.gallery img{aspect-ratio:1;object-fit:cover}
 .gallery figure{margin:0}.gallery img{width:100%;border-radius:12px;display:block}
 .gallery figcaption{font-size:14px;color:var(--mute);margin-top:6px}
-.gallery figure:first-child{grid-column:1/-1}
+
 .cover{margin:0 0 28px}.cover img{width:100%;border-radius:16px;display:block}
 .vid{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -372,7 +372,9 @@ footer strong{color:var(--band-ink)}
       if (!a) return views.introuvable();
       const corps = (a.corps || []).map(b => b.h ? `<h2>${esc(b.h)}</h2>` : b.ul ? `<ul>${b.ul.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p>${esc(b.p)}</p>`).join('');
       const imgs = (a.images || []).filter(i => i && i.src);
-      const gal = imgs.length ? `<div class="gallery">${imgs.map(i => `<figure><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()">${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`).join('')}</div>` : '';
+      const fig = (i, cls) => `<figure${cls ? ` class="${cls}"` : ''}><a href="${esc(i.src)}" target="_blank" rel="noopener"><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`;
+      const head = imgs.length ? `<div class="gallery lead">${fig(imgs[0])}</div>` : '';
+      const gal = imgs.length > 1 ? `<h2>En images</h2><div class="gallery">${imgs.slice(1).map(i => fig(i)).join('')}</div>` : '';
       let extra = '';
       if (a.type === 'rumeur') extra = `<div class="box"><h3>Indice de fiabilité : ${a.fiabilite}/5</h3>${dots(a.fiabilite)} <span class="statut ${esc(a.statut || '')}">· ${esc(a.statut || 'En cours')}</span><p style="margin:8px 0 0;font-size:15px"><a href="#guide-indice" style="color:var(--acc)">Comment on attribue cette note</a></p></div>`;
       if (a.type === 'test' || a.type === 'comparatif') {
@@ -389,7 +391,7 @@ footer strong{color:var(--band-ink)}
       }
       return `<article class="article"><div class="wrap">
         <div class="meta">${tag(a.type)}<span>${esc(a.gamme)}</span><span>${fdate(a.date)}</span></div>
-        <h1>${esc(a.titre)}</h1><p class="chapo">${esc(a.chapo)}</p><button class="btn share" id="share" type="button">Partager</button>${a.couverture ? `<figure class="cover"><img src="${esc(a.couverture)}" alt=""></figure>` : ''}${extra}${gal}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: 'Voir le test en vidéo' }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}
+        <h1>${esc(a.titre)}</h1><p class="chapo">${esc(a.chapo)}</p><button class="btn share" id="share" type="button">Partager</button>${a.couverture ? `<figure class="cover"${imgs.length ? ' hidden data-fallback' : ''}><img src="${esc(a.couverture)}" alt=""></figure>` : ''}${head}${extra}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: 'Voir le test en vidéo' }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}${gal}${(a.videos || []).length ? '<h2>En vidéo</h2>' : ''}${(a.videos || []).filter(v => v && v.src).map(v => `<figure class="cover"><video controls playsinline preload="none" src="${esc(v.src)}"${v.poster ? ` poster="${esc(v.poster)}"` : ''} style="width:100%;max-height:80vh;border-radius:16px;display:block;background:#000"></video>${v.legende ? `<figcaption style="font-size:14px;color:var(--mute);margin-top:6px">${esc(v.legende)}</figcaption>` : ''}</figure>`).join('')}
         ${a.source ? `<p class="source">Source : <a href="${esc(safeUrl(a.source.url))}" target="_blank" rel="noopener">${esc(a.source.nom)}</a></p>` : ''}
         <p style="margin-top:32px"><a href="#${a.type === 'rumeur' ? 'rumeurs' : (a.type === 'test' || a.type === 'comparatif') ? 'tests' : a.type === 'guide' ? 'guides' : 'news'}" style="color:var(--acc);font-weight:600">← Retour à la rubrique</a></p>
       </div></article>`;
@@ -505,6 +507,7 @@ footer strong{color:var(--band-ink)}
     const a = h.startsWith('article-') ? arts.find(x => x.slug === h.slice(8)) : null;
     document.title = a ? a.titre + ' · HONOR Insiders France' : 'HONOR Insiders France';
     window.scrollTo(0, 0);
+    setTimeout(() => { const fb = document.querySelector('[data-fallback]'); if (fb && !document.querySelector('.gallery figure')) fb.hidden = false; }, 2500);
   }
 
   document.getElementById('nl').addEventListener('submit', e => {

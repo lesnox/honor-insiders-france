@@ -26,6 +26,7 @@
                 (facultatif ; mets les photos dans un dossier "images" à côté de index.html.
                  La première sert d'image de couverture.)
     couverture: illustration utilisée quand l'article n'a pas encore de photo
+    videos    : vidéos hébergées sur le site : [{ src: "images/dossier/video.mp4", poster: "images/dossier/image.jpg", legende: "..." }]
     video     : identifiant d'une vidéo YouTube à afficher dans l'article
                 (les 11 caractères après "watch?v=" dans l'adresse de la vidéo)
 
@@ -37,42 +38,134 @@ window.CONTENU = {
     {
       "slug": "gala-mondial-createurs-honor-2026",
       "type": "news",
+      "une": true,
       "couverture": "images/cover-gala-createurs.svg",
       "titre": "J'étais au gala mondial des créateurs HONOR 2026 à Shenzhen",
       "date": "2026-12-16",
       "gamme": "Général",
-      "chapo": "Le 16 décembre, HONOR réunissait ses créateurs du monde entier au bord de la mer, à Shenzhen, pour un gala tourné comme un film. J'ai eu la chance d'y assister en tant que fan de la marque.",
-      "images": [],
+      "chapo": "Janusz Kamiński, ARRI, le Magic9 Pro Max Lucky Red et un mur couvert de signatures : j'étais au gala mondial des créateurs HONOR, le 16 décembre à Shenzhen. Mon récit en photos et en vidéo.",
+      "images": [
+        {
+          "src": "images/gala-16/gala-02.jpg",
+          "legende": "Ma signature sur le mur du gala : « Julien aka Lesnox »"
+        },
+        {
+          "src": "images/gala-16/gala-01.jpg",
+          "legende": "Avec un autre fan HONOR devant le mur des signatures"
+        },
+        {
+          "src": "images/gala-16/gala-03.jpg",
+          "legende": "L'ouverture du gala par la présentatrice"
+        },
+        {
+          "src": "images/gala-16/gala-04.jpg",
+          "legende": "Une intervention sur scène"
+        },
+        {
+          "src": "images/gala-16/gala-07.jpg",
+          "legende": "Le dialogue des maîtres sur le tournant de la cinématographie"
+        },
+        {
+          "src": "images/gala-16/gala-08.jpg",
+          "legende": "Janusz Kamiński, deux fois oscarisé, sur scène"
+        },
+        {
+          "src": "images/gala-16/gala-09.jpg",
+          "legende": "Janusz Kamiński au micro"
+        },
+        {
+          "src": "images/gala-16/gala-10.jpg",
+          "legende": "Les nouveautés photo et vidéo, avec la science de l'image ARRI"
+        },
+        {
+          "src": "images/gala-16/gala-11.jpg",
+          "legende": "Micro canon, effets de stabilisateur et agent IA pour la photo"
+        },
+        {
+          "src": "images/gala-16/gala-12.jpg",
+          "legende": "Lancement du laboratoire d'imagerie commun HONOR et ARRI"
+        },
+        {
+          "src": "images/gala-16/gala-13.jpg",
+          "legende": "Projection d'un court métrage tourné au Magic9 Pro Max"
+        },
+        {
+          "src": "images/gala-16/gala-14.jpg",
+          "legende": "Les invités du programme d'imagerie mobile HONOR"
+        },
+        {
+          "src": "images/gala-16/gala-15.jpg",
+          "legende": "Les résultats de vente annoncés pour la série Magic9"
+        },
+        {
+          "src": "images/gala-16/gala-16.jpg",
+          "legende": "Magic9 et Magic9 Pro Max, numéros un des ventes selon HONOR"
+        },
+        {
+          "src": "images/gala-16/gala-17.jpg",
+          "legende": "Les récompenses 2026 du Magic9 Pro Max présentées sur scène"
+        },
+        {
+          "src": "images/gala-16/gala-18.jpg",
+          "legende": "Le Magic9 Pro Max Lucky Red présenté sur scène"
+        },
+        {
+          "src": "images/gala-16/gala-05.jpg",
+          "legende": "Sur scène pendant le gala"
+        },
+        {
+          "src": "images/gala-16/gala-06.jpg",
+          "legende": "Sur scène pendant le gala"
+        }
+      ],
+      "videos": [
+        {
+          "src": "images/gala-16/labo-arri.mp4",
+          "poster": "images/gala-16/labo-arri.jpg",
+          "legende": "La présentation du laboratoire d'imagerie HONOR et ARRI"
+        },
+        {
+          "src": "images/gala-16/ambiance-salle.mp4",
+          "poster": "images/gala-16/ambiance-salle.jpg",
+          "legende": "L'ambiance dans la salle du gala"
+        }
+      ],
       "corps": [
         {
-          "p": "Le 16 décembre, j'étais à Shenzhen pour le gala mondial des créateurs HONOR 2026, en tant que fan de la marque. L'événement ouvrait deux jours de festivités, sur la baie de Jinsha, dans le district de Dapeng, sous le thème « Oser penser, oser être différent »."
+          "p": "Le 16 décembre, j'étais à Shenzhen pour le gala mondial des créateurs HONOR 2026, en tant que fan de la marque. L'événement ouvrait deux jours de festivités sur la baie de Jinsha, dans le district de Dapeng, sous le thème « Oser penser, oser être différent ». Et j'ai même laissé ma signature sur le grand mur du gala, au milieu de celles des invités."
         },
         {
           "h": "Un gala pensé comme un film"
         },
         {
-          "p": "HONOR avait mis les petits plats dans les grands : coup d'envoi à 15 h, une retransmission en direct réalisée avec le centre multimédia de la chaîne Cinéma chinoise, et une mise en scène qui voulait ressembler à une avant-première de film plutôt qu'à une conférence de lancement."
+          "p": "HONOR avait mis les petits plats dans les grands : coup d'envoi à 15 h, retransmission en direct réalisée avec le centre multimédia de la chaîne Cinéma chinoise, et une mise en scène d'avant-première de film plutôt que de conférence de lancement. Toutes les photos de cet article ont été prises avec mon Magic9 Pro Max."
         },
         {
-          "h": "Au programme"
+          "h": "Le dialogue des maîtres"
+        },
+        {
+          "p": "Moment fort de l'après-midi : un échange sur « le tournant de la cinématographie », avec Janusz Kamiński, directeur de la photographie hollywoodien deux fois oscarisé, et Mu Deyuan, professeur à l'Académie du cinéma de Pékin."
+        },
+        {
+          "h": "HONOR et ARRI, encore plus proches"
+        },
+        {
+          "p": "HONOR a présenté ses nouveautés photo et vidéo développées avec la science de l'image d'ARRI, sous le slogan « Laisser la technologie libérer l'imagination, rendre la création plus libre ». À l'écran : un micro canon « qualité cinéma », des mouvements de caméra façon stabilisateur, un agent d'IA qui guide la prise de vue et des photos Live au rendu cinéma."
+        },
+        {
+          "p": "Les deux marques ont aussi lancé leur laboratoire d'imagerie commun, d'un symbolique coup de clap, avec un objectif affiché : explorer ensemble l'avenir de l'image mobile. Un court métrage tourné en Ouzbékistan au Magic9 Pro Max a ensuite été projeté sur grand écran."
+        },
+        {
+          "h": "Prix, invités et résultats"
         },
         {
           "ul": [
-            "Un dialogue entre grands noms de la photographie d'Orient et d'Occident, avec la présence annoncée du directeur de la photographie oscarisé Janusz Kamiński",
-            "Une discussion sur le partenariat entre HONOR et ARRI, le spécialiste des caméras de cinéma, avec un laboratoire d'imagerie commun",
-            "La remise des prix du programme d'imagerie mobile de HONOR, qui récompense des photos et vidéos de créateurs du monde entier",
+            "La remise des prix du programme d'imagerie mobile HONOR, avec parmi les invités Simon Hill, président de la Royal Photographic Society et membre du jury",
+            "Les chiffres de vente annoncés par HONOR : la série Magic9 en tête des nouveaux flagships Android 2026 en Chine, le Magic9 Pro Max en tête des flagships du quatrième trimestre en Malaisie",
+            "Les récompenses 2026 du Magic9 Pro Max, dont un prix de « smartphone au rendu cinéma » et un prix du meilleur smartphone vidéo",
             "La présentation du Magic9 Pro Max en édition rouge « Lucky Red »",
             "La confirmation du HONOR Power 3, le prochain smartphone endurant de la marque"
           ]
-        },
-        {
-          "h": "Sur place"
-        },
-        {
-          "p": "Le site mêlait une scène en plein air installée sur une pelouse et un espace intérieur où l'on pouvait voir les smartphones, les tablettes et même les robots de la marque, ainsi que les œuvres des créateurs primés."
-        },
-        {
-          "p": "Les photos de la journée arrivent très bientôt dans cet article."
         }
       ],
       "source": {
@@ -87,30 +180,124 @@ window.CONTENU = {
       "titre": "Fête des noix de cajou : HONOR a célébré sa communauté de fans",
       "date": "2026-12-17",
       "gamme": "Général",
-      "chapo": "Au lendemain du gala des créateurs, place à la fête des « noix de cajou », le surnom des fans HONOR. Une journée pour remercier la communauté, à laquelle j'ai participé.",
-      "images": [],
+      "chapo": "Farandole sur la pelouse, fans du monde entier sur scène, robots, moto et Magic9 Lucky Red : le 17 décembre, HONOR fêtait sa communauté. J'y étais, et je vous raconte en photos et en vidéo.",
+      "images": [
+        {
+          "src": "images/fete-17/fete-19.jpg",
+          "legende": "Les fans du monde entier réunis sur scène pour la fête des noix de cajou"
+        },
+        {
+          "src": "images/fete-17/fete-01.jpg",
+          "legende": "Farandole géante devant la scène en plein air"
+        },
+        {
+          "src": "images/fete-17/fete-02.jpg",
+          "legende": "Selfie de groupe entre fans venus du monde entier"
+        },
+        {
+          "src": "images/fete-17/fete-18.jpg",
+          "legende": "Selfie sous l'installation lumineuse"
+        },
+        {
+          "src": "images/fete-17/fete-08.jpg",
+          "legende": "Les fans internationaux sortent leurs smartphones HONOR"
+        },
+        {
+          "src": "images/fete-17/fete-17.jpg",
+          "legende": "La grande salle de la fête des fans"
+        },
+        {
+          "src": "images/fete-17/fete-06.jpg",
+          "legende": "Sur scène : « Garder la passion au cœur »"
+        },
+        {
+          "src": "images/fete-17/fete-16.jpg",
+          "legende": "Un discours sous le signe de la passion"
+        },
+        {
+          "src": "images/fete-17/fete-07.jpg",
+          "legende": "Une rencontre sur le tapis rouge"
+        },
+        {
+          "src": "images/fete-17/fete-05.jpg",
+          "legende": "Selfie dans la salle avec d'autres invités"
+        },
+        {
+          "src": "images/fete-17/fete-04.jpg",
+          "legende": "Dans les fauteuils de réalisateur, avec un autre fan"
+        },
+        {
+          "src": "images/fete-17/fete-03.jpg",
+          "legende": "L'équipe d'organisation dans le décor cinéma"
+        },
+        {
+          "src": "images/fete-17/fete-10.jpg",
+          "legende": "En selle sur la moto aux couleurs de HONOR"
+        },
+        {
+          "src": "images/fete-17/fete-11.jpg",
+          "legende": "Un DJ set entouré de personnages robots"
+        },
+        {
+          "src": "images/fete-17/fete-12.jpg",
+          "legende": "Un personnage robot, Magic9 Pro Max rouge en main"
+        },
+        {
+          "src": "images/fete-17/fete-09.jpg",
+          "legende": "Pose avec un personnage robot, Magic9 en main"
+        },
+        {
+          "src": "images/fete-17/fete-13.jpg",
+          "legende": "Magic9 contre Magic9"
+        },
+        {
+          "src": "images/fete-17/fete-14.jpg",
+          "legende": "Le Magic9 Pro Max Lucky Red en exposition"
+        },
+        {
+          "src": "images/fete-17/fete-15.jpg",
+          "legende": "Un objectif cinéma ARRI à côté du Magic9 Pro Max"
+        }
+      ],
+      "videos": [
+        {
+          "src": "images/fete-17/entree-ceo.mp4",
+          "poster": "images/fete-17/entree-ceo.jpg",
+          "legende": "L'entrée sur scène du PDG de HONOR"
+        }
+      ],
       "corps": [
         {
-          "p": "Le 17 décembre, la deuxième journée de l'événement de Shenzhen était consacrée à la communauté. En Chine, les fans HONOR se surnomment les « noix de cajou », et la marque leur dédie une fête pour les remercier de leur fidélité. J'y étais, en tant que membre de la communauté HONOR."
+          "p": "Le 17 décembre, la deuxième journée de l'événement de Shenzhen était consacrée à la communauté. En Chine, les fans HONOR se surnomment les « noix de cajou », et la marque leur dédie une fête pour les remercier de leur fidélité. J'y étais, en tant que membre de la communauté HONOR, aux côtés de fans venus du monde entier."
+        },
+        {
+          "h": "Sur scène"
+        },
+        {
+          "p": "La soirée s'est ouverte dans la grande salle avec l'entrée du PDG de HONOR, Li Jian, puis un discours placé sous le signe de la passion. Moment fort pour nous : tous les fans internationaux ont été invités à monter ensemble sur scène, sous le slogan « Oser penser, oser être différent »."
         },
         {
           "h": "Une fête pour la communauté"
         },
         {
           "ul": [
-            "Des moments de partage entre les membres HONOR et les fans venus du monde entier",
+            "Une scène en plein air sur la pelouse, avec un groupe en live, une farandole géante et une installation lumineuse",
             "Une opération solidaire pour les animaux, qui a permis de donner de la nourriture à des « petites boules de poils »",
-            "Un mur de signatures pour célébrer les 6 ans de la communauté"
+            "Un mur de signatures pour célébrer les 6 ans de la communauté",
+            "Des selfies à n'en plus finir entre fans de tous les pays, smartphones HONOR en main"
           ]
+        },
+        {
+          "h": "Côté animations"
+        },
+        {
+          "p": "Dans les espaces intérieurs, on pouvait enfourcher une moto de course aux couleurs de HONOR, poser dans un décor de plateau de cinéma, ou croiser des personnages robots autour d'un DJ set. Le Magic9 Pro Max Lucky Red était exposé à côté d'un véritable objectif de cinéma ARRI, clin d'œil au partenariat présenté la veille."
         },
         {
           "h": "Et côté photo"
         },
         {
-          "p": "Le même jour se tenait la toute première masterclass de l'académie d'imagerie HONOR et ARRI, dans le prolongement du partenariat présenté la veille."
-        },
-        {
-          "p": "Les photos de la fête arrivent très bientôt dans cet article."
+          "p": "Le même jour se tenait la toute première masterclass de l'académie d'imagerie HONOR et ARRI. Une partie des photos de cet article a été prise avec mon Magic9 Pro Max, les autres par les photographes de l'événement."
         }
       ],
       "source": {
@@ -122,7 +309,6 @@ window.CONTENU = {
       slug: "test-honor-magic9-pro-max-version-chinoise",
       couverture: "images/cover-test-magic9.svg",
       type: "test",
-      une: true,
       titre: "Test du HONOR Magic9 Pro Max (version chinoise, 1 To) : le photophone qui ne ralentit jamais",
       date: "2026-12-20",
       gamme: "Magic",
