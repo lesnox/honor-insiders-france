@@ -279,8 +279,8 @@ footer strong{color:var(--band-ink)}
   </div>
 </footer>
 
-<script src="contenu.js?v=202612202044"></script>
-<script src="lettres.js?v=202612202044"></script>
+<script src="contenu.js?v=202612202046"></script>
+<script src="lettres.js?v=202612202046"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -541,7 +541,7 @@ footer strong{color:var(--band-ink)}
       if (w3) {
         const draw = () => { try { wid = window.hcaptcha.render('ct-captcha', { sitekey: '50b2fe65-b00b-4b9e-ad62-3ba471098be2', hl: 'fr' }); } catch (e) {} };
         if (window.hcaptcha) draw();
-        else { window.hcOnload = draw; if (!document.getElementById('hc-js')) { const s = document.createElement('script'); s.id = 'hc-js'; s.src = 'https://js.hcaptcha.com/1/api.js?render=explicit&onload=hcOnload&hl=fr'; s.async = true; document.head.appendChild(s); } }
+        else { window.hcOnload = draw; if (!document.getElementById('hc-js')) { const s = document.createElement('script'); s.id = 'hc-js'; s.src = 'https://js.hcaptcha.com/1/api.js?render=explicit&onload=hcOnload&hl=fr&recaptchacompat=off'; s.async = true; document.head.appendChild(s); } }
       }
       f.addEventListener('submit', async e => {
         if (!f.checkValidity()) { e.preventDefault(); out.textContent = 'Merci de remplir les trois champs, avec une adresse e-mail valide.'; return; }
@@ -550,6 +550,7 @@ footer strong{color:var(--band-ink)}
         e.preventDefault();
         const d = new FormData(f);
         if (!d.get('h-captcha-response')) { out.textContent = 'Coche d\'abord la case anti-robot.'; return; }
+        d.delete('g-recaptcha-response'); d.delete('_honey'); d.delete('_subject'); d.delete('_template'); d.delete('_next');
         d.append('access_key', cfg.web3forms); d.append('subject', 'Nouveau message depuis HONOR Insiders France'); d.append('from_name', 'HONOR Insiders France');
         btn.disabled = true; out.textContent = 'Envoi en cours…';
         try {
