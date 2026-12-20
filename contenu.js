@@ -35,6 +35,90 @@
 window.CONTENU = {
   articles: [
     {
+      "slug": "gala-mondial-createurs-honor-2026",
+      "type": "news",
+      "couverture": "images/cover-gala-createurs.svg",
+      "titre": "J'étais au gala mondial des créateurs HONOR 2026 à Shenzhen",
+      "date": "2026-12-16",
+      "gamme": "Général",
+      "chapo": "Le 16 décembre, HONOR réunissait ses créateurs du monde entier au bord de la mer, à Shenzhen, pour un gala tourné comme un film. J'ai eu la chance d'y assister en tant que fan de la marque.",
+      "images": [],
+      "corps": [
+        {
+          "p": "Le 16 décembre, j'étais à Shenzhen pour le gala mondial des créateurs HONOR 2026, en tant que fan de la marque. L'événement ouvrait deux jours de festivités, sur la baie de Jinsha, dans le district de Dapeng, sous le thème « Oser penser, oser être différent »."
+        },
+        {
+          "h": "Un gala pensé comme un film"
+        },
+        {
+          "p": "HONOR avait mis les petits plats dans les grands : coup d'envoi à 15 h, une retransmission en direct réalisée avec le centre multimédia de la chaîne Cinéma chinoise, et une mise en scène qui voulait ressembler à une avant-première de film plutôt qu'à une conférence de lancement."
+        },
+        {
+          "h": "Au programme"
+        },
+        {
+          "ul": [
+            "Un dialogue entre grands noms de la photographie d'Orient et d'Occident, avec la présence annoncée du directeur de la photographie oscarisé Janusz Kamiński",
+            "Une discussion sur le partenariat entre HONOR et ARRI, le spécialiste des caméras de cinéma, avec un laboratoire d'imagerie commun",
+            "La remise des prix du programme d'imagerie mobile de HONOR, qui récompense des photos et vidéos de créateurs du monde entier",
+            "La présentation du Magic9 Pro Max en édition rouge « Lucky Red »",
+            "La confirmation du HONOR Power 3, le prochain smartphone endurant de la marque"
+          ]
+        },
+        {
+          "h": "Sur place"
+        },
+        {
+          "p": "Le site mêlait une scène en plein air installée sur une pelouse et un espace intérieur où l'on pouvait voir les smartphones, les tablettes et même les robots de la marque, ainsi que les œuvres des créateurs primés."
+        },
+        {
+          "p": "Les photos de la journée arrivent très bientôt dans cet article."
+        }
+      ],
+      "source": {
+        "nom": "Sina / HONOR (programme du gala)",
+        "url": "https://www.sina.cn/weibo/detail/5376694216298151.html"
+      }
+    },
+    {
+      "slug": "fete-noix-de-cajou-honor-2026",
+      "type": "news",
+      "couverture": "images/cover-fete-cajou.svg",
+      "titre": "Fête des noix de cajou : HONOR a célébré sa communauté de fans",
+      "date": "2026-12-17",
+      "gamme": "Général",
+      "chapo": "Au lendemain du gala des créateurs, place à la fête des « noix de cajou », le surnom des fans HONOR. Une journée pour remercier la communauté, à laquelle j'ai participé.",
+      "images": [],
+      "corps": [
+        {
+          "p": "Le 17 décembre, la deuxième journée de l'événement de Shenzhen était consacrée à la communauté. En Chine, les fans HONOR se surnomment les « noix de cajou », et la marque leur dédie une fête pour les remercier de leur fidélité. J'y étais, en tant que membre de la communauté HONOR."
+        },
+        {
+          "h": "Une fête pour la communauté"
+        },
+        {
+          "ul": [
+            "Des moments de partage entre les membres HONOR et les fans venus du monde entier",
+            "Une opération solidaire pour les animaux, qui a permis de donner de la nourriture à des « petites boules de poils »",
+            "Un mur de signatures pour célébrer les 6 ans de la communauté"
+          ]
+        },
+        {
+          "h": "Et côté photo"
+        },
+        {
+          "p": "Le même jour se tenait la toute première masterclass de l'académie d'imagerie HONOR et ARRI, dans le prolongement du partenariat présenté la veille."
+        },
+        {
+          "p": "Les photos de la fête arrivent très bientôt dans cet article."
+        }
+      ],
+      "source": {
+        "nom": "Sina / HONOR (fête des fans)",
+        "url": "https://www.sina.cn/weibo/detail/5377483463199906.html"
+      }
+    },
+    {
       slug: "test-honor-magic9-pro-max-version-chinoise",
       couverture: "images/cover-test-magic9.svg",
       type: "test",
@@ -936,6 +1020,20 @@ window.CONTENU = {
     Passé la date, l'événement passe dans "Événements passés".
   */
   evenements: [
+    {
+      titre: "Fête des noix de cajou, la fête des fans HONOR",
+      date: "2026-12-17",
+      lieu: "Shenzhen, Chine",
+      description: "Journée dédiée à la communauté : partage, action solidaire et 6 ans de la communauté.",
+      lien: "#article-fete-noix-de-cajou-honor-2026"
+    },
+    {
+      titre: "Gala mondial des créateurs HONOR 2026",
+      date: "2026-12-16",
+      lieu: "Baie de Jinsha, Shenzhen, Chine",
+      description: "Gala tourné comme un film, prix de l'imagerie mobile, partenariat ARRI et Magic9 Pro Max Lucky Red.",
+      lien: "#article-gala-mondial-createurs-honor-2026"
+    },
     {
       titre: "Précommandes du HONOR Power 3",
       date: "2027-01-14",
