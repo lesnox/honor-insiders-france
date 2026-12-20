@@ -180,7 +180,7 @@ window.CONTENU = {
       "titre": "Fête des noix de cajou : HONOR a célébré sa communauté de fans",
       "date": "2026-12-17",
       "gamme": "Général",
-      "chapo": "Farandole sur la pelouse, fans du monde entier sur scène, robots, moto et Magic9 Lucky Red : le 17 décembre, HONOR fêtait sa communauté. J'y étais, et je vous raconte en photos et en vidéo.",
+      "chapo": "Échanges entre créateurs, rencontre avec le directeur marketing et le PDG de HONOR, fans du monde entier sur scène : le 17 décembre, HONOR fêtait sa communauté. J'y étais, et je vous raconte en photos et en vidéo.",
       "images": [
         {
           "src": "images/fete-17/fete-19.jpg",
@@ -269,6 +269,15 @@ window.CONTENU = {
       "corps": [
         {
           "p": "Le 17 décembre, la deuxième journée de l'événement de Shenzhen était consacrée à la communauté. En Chine, les fans HONOR se surnomment les « noix de cajou », et la marque leur dédie une fête pour les remercier de leur fidélité. J'y étais, en tant que membre de la communauté HONOR, aux côtés de fans venus du monde entier."
+        },
+        {
+          "h": "Ce que je retiens"
+        },
+        {
+          "p": "Avant tout, un vrai moment d'échange entre créateurs. Ces deux jours ont été l'occasion de discussions intenses autour de la marque, de ses produits et de son avenir, avec des passionnés venus des quatre coins du monde."
+        },
+        {
+          "p": "Le point d'orgue : une rencontre avec le directeur marketing de HONOR, à qui nous avons offert un cadeau au nom de la communauté, puis avec le PDG. Et pour finir en beauté, une grande photo de groupe avec toute la salle."
         },
         {
           "h": "Sur scène"
