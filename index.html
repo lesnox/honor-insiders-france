@@ -152,6 +152,33 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px;margin:24px 0}
 .gallery:empty{display:none}.gallery.lead{grid-template-columns:1fr;margin-top:0}.gallery.lead img{aspect-ratio:auto;max-height:560px;object-fit:cover}.gallery img{aspect-ratio:1;object-fit:cover}
 .gallery figure{margin:0}.gallery img{width:100%;border-radius:12px;display:block}
+/* Diaporama animé */
+.show{position:relative;margin:24px 0 8px;border-radius:16px;overflow:hidden;background:#0b0d12;aspect-ratio:4/3;max-height:78vh;user-select:none;touch-action:pan-y}
+.show .sl{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.show .sl.on{opacity:1;pointer-events:auto}
+.show .sl img{width:100%;height:100%;object-fit:contain;display:block;transform:scale(1);cursor:zoom-in}
+.show .sl.on img{animation:kb 7s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+.show .sl figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 34px;color:#fff;font-size:15px;background:linear-gradient(transparent,rgba(0,0,0,.72));transform:translateY(10px);opacity:0;transition:.6s .3s}
+.show .sl.on figcaption{transform:none;opacity:1}
+.show .nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;font-size:24px;cursor:pointer;z-index:2;backdrop-filter:blur(6px)}
+.show .nav:hover{background:rgba(0,0,0,.7)}.show .prev{left:12px}.show .next{right:12px}
+.show .bar{position:absolute;left:0;right:0;top:0;height:3px;background:rgba(255,255,255,.15);z-index:2}
+.show .bar i{display:block;height:100%;width:0;background:var(--acc)}
+.show .bar i.run{transition:width linear;width:100%}
+.show .cnt{position:absolute;top:12px;right:14px;z-index:2;color:#fff;font:600 13px/1 Inter,system-ui,sans-serif;background:rgba(0,0,0,.45);padding:6px 9px;border-radius:99px}
+.show .pp{position:absolute;top:12px;left:14px;z-index:2;border:0;color:#fff;background:rgba(0,0,0,.45);border-radius:99px;width:30px;height:30px;cursor:pointer;font-size:12px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-bottom:16px;scrollbar-width:thin}
+.thumbs button{flex:0 0 auto;width:72px;height:54px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;opacity:.55;transition:.3s;background:none}
+.thumbs button.on{opacity:1;border-color:var(--acc);transform:translateY(-2px)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.lbx{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;animation:fi .25s}
+.lbx img{max-width:94vw;max-height:86vh;object-fit:contain}.lbx p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#ddd;margin:0;padding:0 16px}
+.lbx button{position:absolute;border:0;background:rgba(255,255,255,.12);color:#fff;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer}
+.lbx .x{top:14px;right:14px}.lbx .lp{left:14px;top:50%}.lbx .ln{right:14px;top:50%}
+@keyframes fi{from{opacity:0}}
+@media (max-width:620px){.show{aspect-ratio:1;border-radius:12px}.show .nav{width:36px;height:36px;font-size:20px}.show .sl figcaption{font-size:13px;padding:30px 12px 26px}}
+@media (prefers-reduced-motion:reduce){.show .sl.on img{animation:none}.show .sl{transition:none}}
 .gallery figcaption{font-size:14px;color:var(--mute);margin-top:6px}
 
 .cover{margin:0 0 28px}.cover img{width:100%;border-radius:16px;display:block}
@@ -421,8 +448,8 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script src="contenu.js?v=202612202107"></script>
-<script src="lettres.js?v=202612202107"></script>
+<script src="contenu.js?v=202612202109"></script>
+<script src="lettres.js?v=202612202109"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -536,7 +563,10 @@ input,textarea,select{background:var(--bg)}
       const imgs = (a.images || []).filter(i => i && i.src);
       const fig = (i, cls) => `<figure${cls ? ` class="${cls}"` : ''}><a href="${esc(i.src)}" target="_blank" rel="noopener"><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`;
       const head = imgs.length ? `<div class="gallery lead">${fig(imgs[0])}</div>` : '';
-      const gal = imgs.length > 1 ? `<h2>En images</h2><div class="gallery">${imgs.slice(1).map(i => fig(i)).join('')}</div>` : '';
+      const rest = imgs.slice(1);
+      const gal = !rest.length ? '' : (a.galerie === 'diaporama' && rest.length > 1)
+        ? `<h2>En images</h2><div class="show" data-show tabindex="0" aria-roledescription="diaporama" aria-label="Diaporama photo">${rest.map((i, n) => `<figure class="sl${n ? '' : ' on'}"><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" ${n > 1 ? 'loading="lazy" ' : ''}referrerpolicy="no-referrer">${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`).join('')}<div class="bar"><i></i></div><button class="pp" type="button" aria-label="Pause">❚❚</button><span class="cnt"></span><button class="nav prev" type="button" aria-label="Photo précédente">‹</button><button class="nav next" type="button" aria-label="Photo suivante">›</button></div><div class="thumbs">${rest.map((i, n) => `<button type="button" aria-label="Photo ${n + 1}"${n ? '' : ' class="on"'}><img src="${esc(i.src)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`
+        : `<h2>En images</h2><div class="gallery">${rest.map(i => fig(i)).join('')}</div>`;
       let extra = '';
       if (a.type === 'rumeur') extra = `<div class="box"><h3>Indice de fiabilité : ${a.fiabilite}/5</h3>${dots(a.fiabilite)} <span class="statut ${esc(a.statut || '')}">· ${esc(a.statut || 'En cours')}</span><p style="margin:8px 0 0;font-size:15px"><a href="#guide-indice" style="color:var(--acc)">Comment on attribue cette note</a></p></div>`;
       if (a.type === 'test' || a.type === 'comparatif') {
@@ -718,6 +748,7 @@ input,textarea,select{background:var(--bg)}
     const a = h.startsWith('article-') ? arts.find(x => x.slug === h.slice(8)) : null;
     document.title = a ? a.titre + ' · HONOR Insiders France' : 'HONOR Insiders France';
     window.scrollTo(0, 0);
+    document.querySelectorAll('[data-show]').forEach(diaporama);
     setTimeout(() => { const fb = document.querySelector('[data-fallback]'); if (fb && !document.querySelector('.gallery figure')) fb.hidden = false; }, 2500);
   }
 
@@ -735,6 +766,54 @@ input,textarea,select{background:var(--bg)}
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const io = 'IntersectionObserver' in window && !reduce ? new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
   function reveal() { if (!io) return; document.querySelectorAll('.card:not(.rv), .ev:not(.rv), .rrow:not(.rv), .vcard:not(.rv)').forEach((el, i) => { el.classList.add('rv'); el.style.transitionDelay = (i % 4) * 60 + 'ms'; io.observe(el); }); }
+  function diaporama(root) {
+    const DUREE = 4500;
+    const thumbs = root.nextElementSibling;
+    let slides = [...root.querySelectorAll('.sl')], tb = [...thumbs.querySelectorAll('button')];
+    let i = 0, timer = null, playing = !reduce, visible = true, sx = null, hover = false;
+    const bar = root.querySelector('.bar i'), cnt = root.querySelector('.cnt'), pp = root.querySelector('.pp');
+    slides.forEach((s, n) => s.querySelector('img').addEventListener('error', () => { s.remove(); tb[n] && tb[n].remove(); slides = [...root.querySelectorAll('.sl')]; tb = [...thumbs.querySelectorAll('button')]; bind(); go(Math.min(i, slides.length - 1), true); }));
+    function bind() { tb.forEach((b, n) => b.onclick = () => { go(n); }); }
+    function go(n, quiet) {
+      if (!slides.length) { root.remove(); thumbs.remove(); return; }
+      i = (n + slides.length) % slides.length;
+      slides.forEach((s, k) => s.classList.toggle('on', k === i));
+      tb.forEach((b, k) => b.classList.toggle('on', k === i));
+      if (tb[i] && !quiet) tb[i].scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduce ? 'auto' : 'smooth' });
+      const nx = slides[(i + 1) % slides.length]; const im = nx && nx.querySelector('img'); if (im) im.loading = 'eager';
+      cnt.textContent = (i + 1) + ' / ' + slides.length; arm();
+    }
+    function arm() {
+      clearTimeout(timer); bar.classList.remove('run'); bar.style.transitionDuration = '0ms'; bar.style.width = '0';
+      if (!playing || !visible || hover || document.hidden) return;
+      void bar.offsetWidth; bar.style.width = ''; bar.style.transitionDuration = DUREE + 'ms'; bar.classList.add('run');
+      timer = setTimeout(() => go(i + 1, true), DUREE);
+    }
+    function setPlay(v) { playing = v; pp.textContent = v ? '❚❚' : '▶'; pp.setAttribute('aria-label', v ? 'Pause' : 'Lecture'); arm(); }
+    root.querySelector('.prev').onclick = () => go(i - 1);
+    root.querySelector('.next').onclick = () => go(i + 1);
+    pp.onclick = () => setPlay(!playing);
+    root.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(i - 1); if (e.key === 'ArrowRight') go(i + 1); });
+    root.addEventListener('pointerdown', e => { sx = e.clientX; });
+    root.addEventListener('pointerup', e => { if (sx === null) return; const d = e.clientX - sx; sx = null; if (Math.abs(d) > 40) go(d < 0 ? i + 1 : i - 1); else if (e.target.tagName === 'IMG') zoom(); });
+    root.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { hover = true; arm(); } });
+    root.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') { hover = false; arm(); } });
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; arm(); }, { threshold: .4 }).observe(root);
+    document.addEventListener('visibilitychange', arm);
+    function zoom() {
+      const was = playing; setPlay(false);
+      const d = document.createElement('div'); d.className = 'lbx'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Photo en grand');
+      const paint = () => { const s = slides[i]; const im = s.querySelector('img'); const c = s.querySelector('figcaption'); d.querySelector('img').src = im.src; d.querySelector('img').alt = im.alt; d.querySelector('p').textContent = c ? c.textContent : ''; };
+      d.innerHTML = '<img alt=""><p></p><button class="x" type="button" aria-label="Fermer">×</button><button class="lp" type="button" aria-label="Précédente">‹</button><button class="ln" type="button" aria-label="Suivante">›</button>';
+      const close = () => { d.remove(); removeEventListener('keydown', key); setPlay(was); root.focus(); };
+      const key = e => { if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') { go(i - 1, true); paint(); } if (e.key === 'ArrowRight') { go(i + 1, true); paint(); } };
+      d.querySelector('.x').onclick = close; d.querySelector('.lp').onclick = () => { go(i - 1, true); paint(); }; d.querySelector('.ln').onclick = () => { go(i + 1, true); paint(); };
+      d.addEventListener('click', e => { if (e.target === d) close(); });
+      let lx = null; d.addEventListener('pointerdown', e => { lx = e.clientX; }); d.addEventListener('pointerup', e => { if (lx === null) return; const dd = e.clientX - lx; lx = null; if (Math.abs(dd) > 40) { go(dd < 0 ? i + 1 : i - 1, true); paint(); } });
+      addEventListener('keydown', key); document.body.appendChild(d); paint(); clearTimeout(timer); d.querySelector('.x').focus();
+    }
+    bind(); setPlay(playing); go(0, true);
+  }
   function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2200); }
   let deferred = null; const ib = document.getElementById('install');
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; ib.hidden = false; });

@@ -23,6 +23,7 @@
     duel      : pour les comparatifs : [{ critere: "Écran", gagnant: "HONOR 400", detail: "..." }, ...]
     origine   : pour les tests, d'où vient l'exemplaire (acheté, prêté...)
     images    : [{ src: "images/nom-du-fichier.jpg", legende: "Texte sous la photo" }, ...]
+    galerie   : "diaporama" pour afficher les photos en diaporama animé (facultatif ; sinon grille classique)
                 (facultatif ; mets les photos dans un dossier "images" à côté de index.html.
                  La première sert d'image de couverture.)
     couverture: illustration utilisée quand l'article n'a pas encore de photo
@@ -37,6 +38,7 @@ window.CONTENU = {
   articles: [
     {
       slug: "kit-photo-500-mm-honor-g500-magic9-pro-max",
+      galerie: "diaporama",
       couverture: "images/cover-g500.svg",
       type: "guide",
       titre: "Kit photo 500 mm du Magic9 Pro Max : le « canon géant » de HONOR en détail",
