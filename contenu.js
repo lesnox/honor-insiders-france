@@ -87,6 +87,7 @@ window.CONTENU = {
     },
     {
       "slug": "gala-mondial-createurs-honor-2026",
+      "galerie": "diaporama",
       "type": "news",
       "une": true,
       "couverture": "images/cover-gala-createurs.svg",
@@ -225,6 +226,7 @@ window.CONTENU = {
     },
     {
       "slug": "fete-noix-de-cajou-honor-2026",
+      "galerie": "diaporama",
       "une": true,
       "type": "news",
       "couverture": "images/cover-fete-cajou.svg",
