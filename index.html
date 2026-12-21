@@ -162,7 +162,72 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 .fr-only{background:var(--soft);border-left:4px solid var(--acc);padding:12px 16px;border-radius:8px;font-size:15px;margin:0 0 20px}
 .plus-lang{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.plus-lang button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:10px 16px;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}.plus-lang button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 @media(max-width:520px){.ibtn.lng span{display:none}.ibtn.lng{padding:0;width:40px}}
+/* ===== Chasse aux secrets ===== */
+.ach{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);opacity:0;z-index:300;background:#0b0d12;color:#fff;border:1px solid #ffd54a;border-radius:14px;padding:12px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 14px 40px rgba(0,0,0,.35);transition:.35s;max-width:calc(100vw - 32px);font:500 15px/1.35 Inter,system-ui,sans-serif}
+.ach.in{opacity:1;transform:translate(-50%,0)}.ach b{color:#ffd54a;display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.ach .ic{font-size:26px}
+.fx-quit{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:260;border:0;border-radius:99px;padding:10px 16px;font:600 14px Inter,system-ui,sans-serif;background:#0b0d12;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer}
+@media(max-width:1024px){.fx-quit{bottom:calc(78px + env(safe-area-inset-bottom))}}
+.fx-canvas{position:fixed;inset:0;pointer-events:none;z-index:250}
+.secrets-list{display:grid;gap:14px;margin:24px 0}.secret{border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.secret .ic{flex:0 0 36px;text-align:center;font-size:28px;line-height:1;filter:grayscale(1);opacity:.45}.secret.ok .ic{filter:none;opacity:1}.secret h3{margin:0 0 4px;font-size:18px}.secret p{margin:0;color:var(--mute)}
+.secret.ok{border-color:#ffd54a;background:linear-gradient(90deg,rgba(255,213,74,.12),transparent)}.secret button{margin-top:10px}
+.progress-s{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:14px 0 4px}.progress-s i{display:block;height:100%;background:linear-gradient(90deg,#ffd54a,#ff8a00)}
+/* Mode rétro : le web des années 2000 */
+html.mode-retro{color-scheme:light}
+html.mode-retro body{background:#008080 !important;color:#000 !important;font-family:Tahoma,Verdana,"MS Sans Serif",Geneva,sans-serif !important}
+html.mode-retro body *{border-radius:0 !important;box-shadow:none !important;font-family:inherit !important;letter-spacing:0 !important}
+html.mode-retro header,html.mode-retro .topbar,html.mode-retro .tabbar,html.mode-retro footer,html.mode-retro .news-band{background:#c0c0c0 !important;color:#000 !important;border:2px outset #fff !important}
+html.mode-retro header a,html.mode-retro header span,html.mode-retro header small,html.mode-retro footer *,html.mode-retro .tabbar *,html.mode-retro .news-band *{color:#000 !important}
+html.mode-retro #app .card,html.mode-retro #app .mini,html.mode-retro #app .rrow,html.mode-retro #app .ev,html.mode-retro #app .box,html.mode-retro #app .feat-main,html.mode-retro #app .side,html.mode-retro #app .aside,html.mode-retro #app .band-tests,html.mode-retro #app .wrap>section,html.mode-retro .page .wrap,html.mode-retro .article{background:#c0c0c0 !important;color:#000 !important;border:2px outset #fff !important}
+html.mode-retro #app h1,html.mode-retro #app h2,html.mode-retro #app h3{font-family:"Times New Roman",Times,serif !important;color:#000080 !important;background:none !important;-webkit-text-fill-color:#000080 !important}
+html.mode-retro #app h2{background:linear-gradient(90deg,#000080,#1084d0) !important;color:#fff !important;-webkit-text-fill-color:#fff !important;padding:3px 8px !important;font-size:18px !important;font-family:Tahoma,Verdana,sans-serif !important}
+html.mode-retro #app a{color:#0000ee !important;text-decoration:underline !important}html.mode-retro #app a:visited{color:#551a8b !important}
+html.mode-retro #app p,html.mode-retro #app li,html.mode-retro #app span,html.mode-retro #app small{color:#000 !important}
+html.mode-retro img,html.mode-retro video{image-rendering:pixelated;filter:saturate(1.5) contrast(1.15)}
+html.mode-retro .btn,html.mode-retro button{background:#c0c0c0 !important;color:#000 !important;border:2px outset #fff !important}
+.retro-bar{display:none}html.mode-retro .retro-bar{display:block;position:relative;z-index:5;background:#000;color:#0f0;font:bold 14px "Courier New",monospace;white-space:nowrap;overflow:hidden;padding:5px 0;border-bottom:2px solid #ff0}
+html.mode-retro .retro-bar span{display:inline-block;padding-left:100%;animation:marq 22s linear infinite}
+@keyframes marq{to{transform:translateX(-100%)}}
+/* Mode futuriste */
+html.mode-futur{color-scheme:dark;background:#05010f !important}
+html.mode-futur body{background:transparent !important;color:#d8f6ff !important}
+.fx-grid{display:none}html.mode-futur .fx-grid{display:block;position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 120%,rgba(255,43,214,.35),transparent 60%),#05010f;overflow:hidden}
+html.mode-futur .fx-grid::after{content:"";position:absolute;left:-50%;right:-50%;bottom:-10%;height:70%;background:repeating-linear-gradient(90deg,rgba(0,240,255,.35) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(255,43,214,.35) 0 1px,transparent 1px 64px);transform:perspective(420px) rotateX(62deg);transform-origin:bottom;animation:gridmove 1.6s linear infinite}
+@keyframes gridmove{to{background-position:0 64px,0 64px}}
+html.mode-futur header,html.mode-futur .topbar,html.mode-futur .tabbar,html.mode-futur footer,html.mode-futur .news-band{background:rgba(5,1,15,.72) !important;backdrop-filter:blur(12px);border-color:rgba(0,240,255,.35) !important;color:#d8f6ff !important}
+html.mode-futur header *,html.mode-futur footer *,html.mode-futur .tabbar *{color:#bfefff !important}
+html.mode-futur #app .card,html.mode-futur #app .mini,html.mode-futur #app .rrow,html.mode-futur #app .ev,html.mode-futur #app .box,html.mode-futur #app .feat-main,html.mode-futur #app .band-tests,html.mode-futur .secret{background:rgba(20,8,44,.55) !important;backdrop-filter:blur(10px);border:1px solid rgba(0,240,255,.4) !important;box-shadow:0 0 22px rgba(0,240,255,.15),inset 0 0 18px rgba(255,43,214,.08) !important;color:#d8f6ff !important}
+html.mode-futur #app h1,html.mode-futur #app h2,html.mode-futur #app h3{text-transform:uppercase;letter-spacing:.06em;background:linear-gradient(90deg,#00f0ff,#ff2bd6) !important;-webkit-background-clip:text !important;background-clip:text !important;color:transparent !important;-webkit-text-fill-color:transparent !important}
+html.mode-futur #app h1{animation:glitch 3.2s infinite}
+@keyframes glitch{0%,92%,100%{text-shadow:none;transform:none}93%{text-shadow:3px 0 #ff2bd6,-3px 0 #00f0ff;transform:skewX(-6deg)}95%{text-shadow:-3px 0 #ff2bd6,3px 0 #00f0ff;transform:skewX(4deg)}}
+html.mode-futur #app p,html.mode-futur #app li,html.mode-futur #app small,html.mode-futur #app span{color:#bcd9e8 !important}
+html.mode-futur #app a{color:#7ff6ff}html.mode-futur .btn{background:linear-gradient(90deg,#00c8ff,#ff2bd6) !important;color:#fff !important;border:0 !important}
+html.mode-futur img{filter:saturate(1.25) contrast(1.05)}
+/* Lucky Red */
+html.mode-lucky{--acc:#e1192e !important}html.mode-lucky body{background:linear-gradient(180deg,#5c0010,#1a0004) fixed !important;color:#fff3d6 !important;transition:background .6s}
+html.mode-lucky #app h1,html.mode-lucky #app h2{color:#ffd36a !important;-webkit-text-fill-color:#ffd36a !important}
+html.mode-lucky #app .card,html.mode-lucky #app .mini,html.mode-lucky #app .rrow,html.mode-lucky #app .ev,html.mode-lucky #app .feat-main{background:rgba(120,0,20,.55) !important;border:1px solid #ffd36a !important;color:#fff3d6 !important}
+/* Téléobjectif 500 mm */
+html.mode-tele #app{transform:scale(2.4);transform-origin:var(--tx,50%) var(--ty,30%);transition:transform .5s}
+html.mode-tele body{overflow:hidden}
+.tele-ov{position:fixed;inset:0;z-index:240;pointer-events:none;background:radial-gradient(circle at var(--x,50%) var(--y,50%),transparent 0 120px,rgba(0,0,0,.9) 124px)}
+.tele-ov::before,.tele-ov::after{content:"";position:absolute;background:rgba(255,213,74,.8)}
+.tele-ov::before{left:var(--x,50%);top:calc(var(--y,50%) - 18px);width:2px;height:36px;margin-left:-1px}.tele-ov::after{top:var(--y,50%);left:calc(var(--x,50%) - 18px);height:2px;width:36px;margin-top:-1px}
+.tele-hud{position:fixed;top:90px;right:18px;z-index:241;color:#ffd54a;font:600 14px/1.6 "Courier New",monospace;text-align:right;pointer-events:none;text-shadow:0 1px 3px #000}
+/* Fuite DCS */
+html.mode-fuite #app p:nth-of-type(3n+2),html.mode-fuite #app li:nth-child(2n){background:#111 !important;color:transparent !important;-webkit-text-fill-color:transparent !important;border-radius:2px;user-select:none}
+html.mode-fuite #app h1{animation:glitch 1.8s infinite}
+.stamp{position:fixed;z-index:245;pointer-events:none;right:6vw;top:34vh;transform:rotate(-14deg);border:6px solid #d0021b;color:#d0021b;font:900 clamp(26px,5vw,54px)/1 "Courier New",monospace;padding:10px 18px;opacity:.92;text-align:center;background:rgba(255,255,255,.88)}
+.stamp small{display:block;font-size:.35em;letter-spacing:.2em;margin-top:6px}
+/* Mode Power : économie d'énergie */
+.battery{position:fixed;inset:0;z-index:260;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:rgba(0,0,0,.86);color:#fff;font:700 22px Inter,system-ui,sans-serif;text-align:center;padding:20px}
+.battery .cell{width:min(320px,70vw);height:130px;border:6px solid #fff;border-radius:16px;position:relative;padding:8px}.battery .cell::after{content:"";position:absolute;right:-22px;top:38px;width:14px;height:42px;background:#fff;border-radius:0 6px 6px 0}
+.battery .cell i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#3ddc84,#a7f070);transition:width 2.6s cubic-bezier(.2,.8,.2,1)}
+.battery big{font-size:clamp(38px,8vw,72px);color:#a7f070}
+html.mode-eco body{filter:grayscale(1) brightness(.85);transition:filter 1s}
+@media(prefers-reduced-motion:reduce){html.mode-futur .fx-grid::after,html.mode-futur #app h1,html.mode-fuite #app h1,html.mode-retro .retro-bar span{animation:none}}
 /* Diaporama animé */
+
 .show{position:relative;margin:24px 0 8px;border-radius:16px;overflow:hidden;background:#0b0d12;aspect-ratio:4/3;max-height:78vh;user-select:none;touch-action:pan-y}
 .show .sl{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
 .show .sl.on{opacity:1;pointer-events:auto}
@@ -399,6 +464,7 @@ input,textarea,select{background:var(--bg)}
 </head>
 <body>
 <div class="topbar"><div class="wrap"><span id="today"></span><span data-t>Le site des fans HONOR, indépendant et non officiel</span><span class="sp"><a href="https://www.youtube.com/@techavis" target="_blank" rel="noopener">YouTube</a><a href="#lettres" data-t>Newsletter</a><a href="#contact" data-t>Contact</a></span></div></div>
+<div class="retro-bar" aria-hidden="true"><span data-t>★ Bienvenue sur HONOR Insiders France ★ Vous êtes le visiteur n° 002013 ★ Site optimisé pour Internet Explorer 6 en 800×600 ★ Signez notre livre d'or ★</span></div><div class="fx-grid" aria-hidden="true"></div>
 <header>
   <div class="wrap top">
     <a class="logo" href="#accueil" data-ta="aria-label" aria-label="HONOR Insiders France, accueil"><img src="images/logo-icone.svg" alt=""><span>HONOR Insiders France<small data-t>Le site des fans, non officiel</small></span></a>
@@ -452,16 +518,16 @@ input,textarea,select{background:var(--bg)}
     <div class="fcols">
       <div><img src="images/logo-blanc.svg" alt="HONOR Insiders France" style="height:46px;width:auto;display:block;margin-bottom:14px"><p style="margin:0;max-width:40ch" data-t>L'actu HONOR en français : tests au long cours, rumeurs vérifiées, événements et reportages. Par Julien « Lesnox » Boisseau.</p></div>
       <div><h4 data-t>Rubriques</h4><a href="#news" data-t>News</a><a href="#rumeurs" data-t>Rumeurs</a><a href="#tests" data-t>Tests</a><a href="#guides" data-t>Guides</a><a href="#evenements" data-t>Événements</a><a href="#videos" data-t>Vidéos</a></div>
-      <div><h4 data-t>Le site</h4><a href="#a-propos" data-t>À propos</a><a href="#contact" data-t>Contact</a><a href="#guide-indice" data-t>Notre indice de fiabilité</a><a href="#mentions-legales" data-t>Mentions légales</a></div>
+      <div><h4 data-t>Le site</h4><a href="#a-propos" data-t>À propos</a><a href="#contact" data-t>Contact</a><a href="#guide-indice" data-t>Notre indice de fiabilité</a><a href="#mentions-legales" data-t>Mentions légales</a><a href="#secrets" data-t>Chasse aux secrets</a></div>
       <div><h4 data-t>Suivre</h4><a href="#lettres" data-t>La quinzaine HONOR</a><a href="https://www.youtube.com/@techavis" target="_blank" rel="noopener" data-t>Chaîne YouTube</a><a href="#plus" data-t>Installer l'appli</a><a href="#plus" id="flang" data-t>Langue : Français</a></div>
     </div>
     <div class="fbot"><span data-t>© 2026 HONOR Insiders France · Site de fans indépendant, non affilié à HONOR.</span><span data-t>HONOR et les noms de produits cités sont des marques de leurs propriétaires.</span></div>
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612202130"><\/script>');</script>
-<script src="contenu.js?v=202612202130"></script>
-<script src="lettres.js?v=202612202130"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211143"><\/script>');</script>
+<script src="contenu.js?v=202612211143"></script>
+<script src="lettres.js?v=202612211143"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -684,7 +750,7 @@ input,textarea,select{background:var(--bg)}
       return `<div class="page"><div class="wrap"><h1>${t('Plus')}</h1>
         <div class="plus-list">
           <a href="#news">${t('News')}</a><a href="#evenements">${t('Événements')}</a><a href="#guides">${t('Guides')}</a><a href="#lettres">${t('La quinzaine HONOR')}</a>
-          <a href="#recherche">${t('Rechercher')}</a><a href="#a-propos">${t('À propos')}</a><a href="#contact">${t('Contact')}</a><a href="#mentions-legales">${t('Mentions légales')}</a>
+          <a href="#recherche">${t('Rechercher')}</a><a href="#secrets">🔍 ${t('Chasse aux secrets')}</a><a href="#a-propos">${t('À propos')}</a><a href="#contact">${t('Contact')}</a><a href="#mentions-legales">${t('Mentions légales')}</a>
         </div>
         <div class="hint"><strong>${t('Installer l\'appli')}</strong><br>${ios
           ? t('Sur iPhone ou iPad : touche le bouton Partager de Safari, puis « Sur l’écran d’accueil ».')
@@ -721,6 +787,7 @@ input,textarea,select{background:var(--bg)}
     else if (h === 'videos') html = views.videos();
     else if (h === 'recherche') html = views.recherche();
     else if (h === 'plus') html = views.plus();
+    else if (h === 'secrets') html = views.secrets();
     else if (h === 'a-propos') html = views.apropos();
     else if (h === 'contact') html = views.contact();
     else if (h === 'merci') html = views.merci();
@@ -733,8 +800,8 @@ input,textarea,select{background:var(--bg)}
     document.querySelectorAll('#menu a, #tabbar a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + key));
     if (h === 'recherche') {
       const q = document.getElementById('q-all'), list = document.getElementById('list');
-      const draw = () => { const t = q.value.trim().toLowerCase();
-        const rows = t ? arts.filter(a => (a.titre + ' ' + a.chapo + ' ' + a.gamme).toLowerCase().includes(t)) : arts;
+      const draw = () => { const qv = q.value.trim().toLowerCase();
+        const rows = qv ? arts.filter(a => (a.titre + ' ' + a.chapo + ' ' + a.gamme).toLowerCase().includes(qv)) : arts;
         list.innerHTML = rows.map(card).join('') || `<p class="empty">${t('Aucun résultat.')}</p>`; reveal(); };
       q.addEventListener('input', draw); draw(); q.focus();
     }
@@ -863,6 +930,114 @@ input,textarea,select{background:var(--bg)}
   const tb = document.getElementById('theme');
   const isDark = () => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
   tb.addEventListener('click', () => { const th = isDark() ? 'light' : 'dark'; document.documentElement.dataset.theme = th; try { localStorage.setItem('theme', th); } catch (e) {} tb.setAttribute('aria-label', th === 'dark' ? t('Passer en mode jour') : t('Passer en mode nuit')); });
+  /* ===== Chasse aux secrets ===== */
+  const SECRETS = [
+    { id: 'retro', ic: '👾', nom: 'Mode rétro', enigme: "Remonte le temps jusqu'à l'année de naissance de la marque HONOR, et tape-la. Les joueurs des années 80 connaissent aussi un vieux code secret…" },
+    { id: 'futur', ic: '🚀', nom: 'Mode futuriste', enigme: "Tape le nom du partenaire cinéma qui signe les couleurs du Magic9 Pro Max." },
+    { id: 'lucky', ic: '🧧', nom: 'Lucky Red', enigme: "Touche sept fois le logo du site, et la chance tournera au rouge." },
+    { id: 'cajou', ic: '🥜', nom: 'Pluie de cajous', enigme: "Comment s'appellent les fans de HONOR en Chine ? Tape leur surnom." },
+    { id: 'tele', ic: '🔭', nom: 'Téléobjectif 500 mm', enigme: "Le « canon géant » voit très loin : tape sa focale, unité comprise." },
+    { id: 'fuite', ic: '🕵️', nom: 'Fuite confidentielle', enigme: "Le leaker le plus suivi de Weibo tient en trois initiales. Tape-les." },
+    { id: 'power', ic: '🔋', nom: 'Mode Power', enigme: "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace." }
+  ];
+  const CODES = { '2013': 'retro', arri: 'futur', cajou: 'cajou', cajous: 'cajou', cashew: 'cajou', cashews: 'cajou', kaschu: 'cajou', cashewkerne: 'cajou', anacardo: 'cajou', anacardos: 'cajou', '腰果': 'cajou',
+    '500mm': 'tele', g500: 'tele', dcs: 'fuite', digitalchatstation: 'fuite', '数码闲聊站': 'fuite', '14000': 'power', '14000mah': 'power' };
+  const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\s.,'’\-]/g, '');
+  const trouves = () => { try { return JSON.parse(localStorage.getItem('secrets') || '[]'); } catch (e) { return []; } };
+  function marquer(id) {
+    const f = trouves(); const neuf = !f.includes(id);
+    if (neuf) { f.push(id); try { localStorage.setItem('secrets', JSON.stringify(f)); } catch (e) {} }
+    const s = SECRETS.find(x => x.id === id);
+    const a = document.createElement('a'); a.className = 'ach'; a.href = '#secrets'; a.setAttribute('role', 'status');
+    a.innerHTML = `<span class="ic">${s.ic}</span><span><b>${neuf ? t('Secret trouvé !') : t('Secret déjà trouvé')} · ${f.length}/${SECRETS.length}</b>${esc(t(s.nom))}</span>`;
+    document.body.appendChild(a); requestAnimationFrame(() => a.classList.add('in'));
+    setTimeout(() => { a.classList.remove('in'); setTimeout(() => a.remove(), 400); }, 3400);
+    if (location.hash === '#secrets') route();
+  }
+  let quitBtn = null;
+  function quitter() { document.documentElement.classList.remove('mode-retro', 'mode-futur', 'mode-tele', 'mode-fuite');
+    document.querySelectorAll('.tele-ov,.tele-hud,.stamp').forEach(e => e.remove()); if (quitBtn) { quitBtn.remove(); quitBtn = null; }
+    try { localStorage.removeItem('fxmode'); } catch (e) {} }
+  function boutonQuitter(label) { if (quitBtn) quitBtn.remove(); quitBtn = document.createElement('button'); quitBtn.type = 'button'; quitBtn.className = 'fx-quit';
+    quitBtn.textContent = '✕ ' + t('Quitter') + ' : ' + t(label); quitBtn.onclick = quitter; document.body.appendChild(quitBtn); }
+  function particules(kind, ms) {
+    if (reduce) return;
+    const c = document.createElement('canvas'); c.className = 'fx-canvas'; document.body.appendChild(c);
+    const x = c.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1); c.width = innerWidth * dpr; c.height = innerHeight * dpr; x.scale(dpr, dpr);
+    const N = kind === 'cajou' ? 70 : 140, cols = ['#e1192e', '#ffd36a', '#ffb300', '#fff3d6', '#ff5a6e'];
+    const P = Array.from({ length: N }, () => ({ x: Math.random() * innerWidth, y: -20 - Math.random() * innerHeight, vy: 1.6 + Math.random() * 2.6, vx: -0.8 + Math.random() * 1.6, r: Math.random() * 6.28, vr: -0.08 + Math.random() * 0.16, s: kind === 'cajou' ? 14 + Math.random() * 12 : 6 + Math.random() * 6, c: cols[(Math.random() * cols.length) | 0] }));
+    const t0 = performance.now();
+    (function frame(now) {
+      x.clearRect(0, 0, innerWidth, innerHeight);
+      for (const p of P) { p.y += p.vy; p.x += p.vx; p.r += p.vr; x.save(); x.translate(p.x, p.y); x.rotate(p.r);
+        if (kind === 'cajou') { const s = p.s; x.fillStyle = '#e9c48a'; x.strokeStyle = '#b8894a'; x.lineWidth = 1.5; x.beginPath();
+          x.moveTo(-s * .55, -s * .1); x.bezierCurveTo(-s * .6, -s * .9, s * .7, -s * .9, s * .6, s * .05); x.bezierCurveTo(s * .55, s * .5, s * .1, s * .35, s * .05, s * .05);
+          x.bezierCurveTo(0, -s * .3, -s * .3, -s * .25, -s * .3, s * .05); x.bezierCurveTo(-s * .3, s * .3, -s * .5, s * .25, -s * .55, -s * .1); x.fill(); x.stroke(); }
+        else { x.fillStyle = p.c; x.fillRect(-p.s / 2, -p.s / 4, p.s, p.s / 2); }
+        x.restore(); }
+      if (now - t0 < ms) requestAnimationFrame(frame); else c.remove();
+    })(t0);
+  }
+  const EFFETS = {
+    retro() { quitter(); document.documentElement.classList.add('mode-retro'); boutonQuitter('Mode rétro'); try { localStorage.setItem('fxmode', 'retro'); } catch (e) {} },
+    futur() { quitter(); document.documentElement.classList.add('mode-futur'); boutonQuitter('Mode futuriste'); try { localStorage.setItem('fxmode', 'futur'); } catch (e) {} },
+    lucky() { const h = document.documentElement; h.classList.add('mode-lucky'); particules('confetti', 4200); setTimeout(() => h.classList.remove('mode-lucky'), 12000); },
+    cajou() { particules('cajou', 6500); toast(t('Merci à tous les cajous du monde entier !')); },
+    tele() {
+      quitter(); window.scrollTo(0, 0); const h = document.documentElement; h.classList.add('mode-tele');
+      const ov = document.createElement('div'); ov.className = 'tele-ov'; const hud = document.createElement('div'); hud.className = 'tele-hud';
+      hud.innerHTML = 'G500 · 500 mm<br>×5,9 · f/2.6<br>ISO 200 · 1/1000'; document.body.append(ov, hud);
+      const app = document.getElementById('app');
+      const move = (cx, cy) => { h.style.setProperty('--x', cx + 'px'); h.style.setProperty('--y', cy + 'px'); ov.style.setProperty('--x', cx + 'px'); ov.style.setProperty('--y', cy + 'px');
+        app.style.setProperty('--tx', (cx - app.offsetLeft + scrollX) + 'px'); app.style.setProperty('--ty', (cy - app.offsetTop + scrollY) + 'px'); };
+      move(innerWidth / 2, innerHeight / 2);
+      const pm = e => { if (!h.classList.contains('mode-tele')) { removeEventListener('pointermove', pm); return; } move(e.clientX, e.clientY); };
+      addEventListener('pointermove', pm); boutonQuitter('Téléobjectif 500 mm');
+    },
+    fuite() { quitter(); document.documentElement.classList.add('mode-fuite');
+      const s = document.createElement('div'); s.className = 'stamp'; s.innerHTML = `${t('CONFIDENTIEL')}<small>${t('FUITE · NE PAS DIFFUSER')}</small>`; document.body.appendChild(s);
+      boutonQuitter('Fuite confidentielle'); },
+    power() {
+      const b = document.createElement('div'); b.className = 'battery'; b.setAttribute('role', 'status');
+      b.innerHTML = `<div class="cell"><i></i></div><big>14 000 mAh</big><span>${t('Une semaine sans recharger ? Passage en mode économie d’énergie…')}</span>`;
+      document.body.appendChild(b); requestAnimationFrame(() => requestAnimationFrame(() => { b.querySelector('i').style.width = '100%'; }));
+      setTimeout(() => { b.remove(); const h = document.documentElement; h.classList.add('mode-eco'); setTimeout(() => h.classList.remove('mode-eco'), 7000); }, 3600);
+    }
+  };
+  function declencher(id) { if (!EFFETS[id]) return; EFFETS[id](); marquer(id); }
+  // 1) Taper un code n'importe où (hors champs de saisie) ou dans un champ de recherche
+  let buf = ''; const KONAMI = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a']; let kpos = 0;
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && quitBtn) quitter();
+    kpos = (e.key === KONAMI[kpos] || e.key.toLowerCase() === KONAMI[kpos]) ? kpos + 1 : (e.key === KONAMI[0] ? 1 : 0);
+    if (kpos === KONAMI.length) { kpos = 0; declencher('retro'); return; }
+    if (e.target.closest && e.target.closest('input,textarea,select,[contenteditable]')) return;
+    if (e.key.length !== 1) return;
+    buf = (buf + e.key.toLowerCase()).slice(-24); const nb = norm(buf);
+    for (const c in CODES) if (nb.endsWith(norm(c))) { buf = ''; declencher(CODES[c]); break; }
+  });
+  let dernier = '';
+  document.addEventListener('input', e => { if (e.target.type !== 'search') return; const v = norm(e.target.value);
+    if (CODES[v] && v !== dernier) { dernier = v; declencher(CODES[v]); } else if (!CODES[v]) dernier = ''; });
+  // 2) Sept touches rapides sur le logo
+  let taps = [];
+  document.querySelector('.logo')?.addEventListener('click', () => { const n = Date.now(); taps = taps.filter(x => n - x < 4000); taps.push(n);
+    if (taps.length >= 7) { taps = []; declencher('lucky'); } });
+  // Mode rétro / futuriste conservé d'une visite à l'autre
+  try { const m = localStorage.getItem('fxmode'); if (m === 'retro' || m === 'futur') { document.documentElement.classList.add('mode-' + m); boutonQuitter(m === 'retro' ? 'Mode rétro' : 'Mode futuriste'); } } catch (e) {}
+  views.secrets = function () {
+    const f = trouves(), pct = Math.round(f.length / SECRETS.length * 100);
+    return `<div class="page"><div class="wrap"><h1>${t('Chasse aux secrets')}</h1>
+      <p class="chapo">${t('Sept secrets se cachent sur ce site, tous liés à HONOR et à son actu. Résous les énigmes : chaque réponse se tape au clavier, n’importe où sur le site, ou dans la recherche sur téléphone.')}</p>
+      <div class="progress-s"><i style="width:${pct}%"></i></div><p style="margin:0;color:var(--mute)">${f.length}/${SECRETS.length} ${t('secrets trouvés')}${f.length === SECRETS.length ? ' · ' + t('Bravo, vrai Insider !') : ''}</p>
+      <div class="secrets-list">${SECRETS.map(s => { const ok = f.includes(s.id);
+        return `<div class="secret${ok ? ' ok' : ''}"><span class="ic">${ok ? s.ic : '🔒'}</span><div><h3>${ok ? esc(t(s.nom)) : t('Secret n°') + (SECRETS.indexOf(s) + 1)}</h3><p>${esc(t(s.enigme))}</p>${ok ? `<button class="btn" type="button" data-rejouer="${s.id}">${t('Rejouer')}</button>` : ''}</div></div>`; }).join('')}</div>
+      <p><a class="btn" href="#recherche">${t('Essayer une réponse')}</a> ${f.length ? `<button class="btn" type="button" id="reset-secrets" style="background:var(--soft);color:var(--ink)">${t('Tout recommencer')}</button>` : ''}</p>
+    </div></div>`;
+  };
+  document.addEventListener('click', e => { const r = e.target.closest('[data-rejouer]'); if (r) { EFFETS[r.dataset.rejouer](); return; }
+    if (e.target.id === 'reset-secrets') { try { localStorage.removeItem('secrets'); } catch (x) {} quitter(); route(); } });
+
   const setLang = c => { try { localStorage.setItem('lang', c); } catch (e) {} const u = new URL(location.href); u.searchParams.delete('lang'); if (c !== 'fr') u.searchParams.set('lang', c); const s = u.toString(); if (s === location.href) location.reload(); else location.replace(s); };
   const lb = document.getElementById('lang'), lm = document.getElementById('lmenu');
   document.getElementById('lang-code').textContent = LANG.toUpperCase();
