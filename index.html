@@ -553,10 +553,10 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211410"><\/script>');</script>
-<script src="contenu.js?v=202612211410"></script>
-<script src="lettres.js?v=202612211410"></script>
-<script src="contributions.js?v=202612211410"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211412"><\/script>');</script>
+<script src="contenu.js?v=202612211412"></script>
+<script src="lettres.js?v=202612211412"></script>
+<script src="contributions.js?v=202612211412"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -662,7 +662,7 @@ input,textarea,select{background:var(--bg)}
       const unes = C.articles.filter(a => a.une);
       const une = unes[0] || arts[0];
       const tests = byType('test').slice(0, 4);
-      const cote = [...unes.slice(1), ...arts.filter(a => !a.une && a !== une)].slice(0, 3);
+      const cote = arts.filter(a => a !== une).slice(0, 3);
       const vus = new Set([une, ...cote, ...tests].map(a => a && a.slug));
       const recents = arts.filter(a => !vus.has(a.slug) && a.type !== 'rumeur').slice(0, 6);
       const rum = byType('rumeur').slice(0, 5);
