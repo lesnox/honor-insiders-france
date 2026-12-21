@@ -1,0 +1,50 @@
+# Récupère chaque lundi les statistiques GoatCounter de la semaine écoulée (lundi → dimanche)
+# et les range dans la branche "statistiques" (fichier stats/AAAA-MM-JJ.json, date du lundi de la semaine).
+# Claude s'en sert ensuite pour écrire le résumé hebdomadaire.
+# Prérequis : un secret de dépôt GOATCOUNTER_TOKEN (clé d'API GoatCounter, droit « lecture des statistiques »).
+name: Statistiques de la semaine
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: statistiques
+  cancel-in-progress: false
+jobs:
+  recuperer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Lire les chiffres sur GoatCounter
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          GOATCOUNTER_SITE: https://honor-insiders.goatcounter.com
+        run: |
+          if [ -z "$GOATCOUNTER_TOKEN" ]; then echo "Secret GOATCOUNTER_TOKEN absent : ajoute-le dans Settings > Secrets and variables > Actions."; exit 1; fi
+          mkdir -p /tmp/stats
+          node outils/statistiques.mjs /tmp/stats
+      - name: Ranger le fichier dans la branche statistiques
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin statistiques >/dev/null; then
+            git fetch origin statistiques
+            git switch statistiques
+          else
+            git switch --orphan statistiques
+            git rm -rf --quiet . || true
+            printf 'Statistiques hebdomadaires du site (GoatCounter), une semaine par fichier.\n' > LISEZMOI.txt
+          fi
+          mkdir -p stats
+          cp /tmp/stats/*.json stats/
+          git add stats LISEZMOI.txt 2>/dev/null || git add stats
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Statistiques de la semaine du $(ls /tmp/stats | head -1 | sed 's/.json//')"
+          git push origin statistiques
