@@ -278,6 +278,112 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"honor-x90-pro-max-batterie-13500-mah-lancement-janvier": {
+ "titre": "HONOR X90 Pro Max: 13.500-mAh-Akku und Marktstart erst im Januar?",
+ "chapo": "HONOR hat den Namen X90 Pro Max offiziell gemacht und Reservierungen in China geöffnet, ohne Datenblatt. Die Leaks sprechen von einem riesigen Akku und einer leichten Verspätung.",
+ "corps": [
+  {
+   "p": "Am 16. Dezember bestätigte HONOR bei der Creator-Gala den Namen X90 Pro Max und startete Vorreservierungen in China. Die Marke nennt es das stärkste X-Modell bisher, nannte aber weder Akku, Display, Chip noch Preis. Die Leaks füllen die Lücken."
+  },
+  {
+   "h": "Was kursiert"
+  },
+  {
+   "ul": [
+    "Ein Akku mit rund 13.500 mAh laut Digital Chat Station; eine HONOR-Zelle mit 13.300 mAh (Nennkapazität) erhielt Anfang November die chinesische 3C-Zertifizierung, ohne dass das Handy genannt wurde",
+    "Ein 6,96- oder 7-Zoll-Display in 1,5K-Auflösung",
+    "Schnellladen mit 90 W",
+    "Ein noch nicht genannter Mittelklasse-Chip",
+    "Ein für Ende Dezember erwarteter Marktstart, der sich auf Januar 2027 verschoben haben soll"
+   ]
+  },
+  {
+   "h": "Unsere Einschätzung"
+  },
+  {
+   "p": "Index 4 von 5: Digital Chat Station ist ein anerkannter Leaker, und eine 3C-Zertifizierung stützt die Akkukapazität. Die Verbindung zwischen dieser Zelle und dem X90 Pro Max bleibt aber eine Schlussfolgerung, und der Termin beruht auf einer anonymen Quelle."
+  }
+ ],
+ "source": "tech-ish (Digital Chat Station, 3C-Zertifizierung)"
+},
+"honor-x90-pro-max-dimensity-7550-elite-ou-snapdragon": {
+ "titre": "HONOR X90 Pro Max: Dimensity 7550 Elite statt Snapdragon?",
+ "chapo": "Ein neuer Leak widerspricht dem vorherigen zum Chip des X90 Pro Max. Die Info ist wackelig, also mit Vorsicht genießen.",
+ "corps": [
+  {
+   "p": "Das X90 Pro Max ist in China vorreservierbar, doch HONOR hat das Datenblatt noch nicht veröffentlicht. Auf Weibo haben zwei Blogger Details geteilt, die nicht ganz zu früheren Leaks passen."
+  },
+  {
+   "h": "Was kursiert"
+  },
+  {
+   "ul": [
+    "Ein MediaTek Dimensity 7550 Elite laut Blogger 熊猫很禿然, während ein älterer Leak einen Snapdragon 6s Gen 4 nannte",
+    "Ein 6,96-Zoll-Display mit 2760 × 1320 Pixeln (18,8:9) laut 体验more",
+    "Ein Akku mit rund 13.500 mAh und 90-W-Laden, bereits von anderen Quellen gemeldet"
+   ]
+  },
+  {
+   "h": "Unsere Einschätzung"
+  },
+  {
+   "p": "Index 2 von 5: Die Chip-Angabe stammt von einem einzigen, wenig verfolgten Blogger und widerspricht einem anderen Leak. Nur Akku und Laden sind bestätigt. Vorsicht bis zum offiziellen Datenblatt."
+  }
+ ],
+ "source": "Weibo (über 暨南数码 und 黄海峰看科技)"
+},
+"honor-smartphone-6-6-pouces-10000-mah-2027": {
+ "titre": "Ein 6,6-Zoll-HONOR mit 10.000 mAh im Jahr 2027?",
+ "chapo": "Ein kompaktes Smartphone mit sehr großem Akku soll für 2027 getestet werden. Noch deutet nichts sicher auf HONOR hin: Vorsicht.",
+ "corps": [
+  {
+   "p": "Digital Chat Station erwähnte auf Weibo ein für 2027 geplantes 6,6-Zoll-Handy, das einen Akku mit rund 10.000 mAh testet. Der Leaker nannte keine Marke; die chinesische Seite IT之家 ordnet es per Schlussfolgerung HONOR zu."
+  },
+  {
+   "h": "Was kursiert"
+  },
+  {
+   "ul": [
+    "Ein Display mit rund 6,6 Zoll, also ein eher kompaktes Format",
+    "Ein Akku mit rund 10.000 mAh im Test",
+    "Ein geplanter Marktstart 2027"
+   ]
+  },
+  {
+   "h": "Unsere Einschätzung"
+  },
+  {
+   "p": "Index 2 von 5: Der Leaker ist seriös, nennt HONOR aber nicht, und die Zuordnung ist eine Interpretation. Die Marke setzt bereits auf große Akkus, was die Spur plausibel macht, ohne sie zu bestätigen."
+  }
+ ],
+ "source": "IT之家 und Digital Chat Station (Weibo)"
+},
+"magic-10-prix-4999-yuans-13000-mah": {
+ "titre": "Magic 10: Preise ab 4.999 Yuan und bis zu 13.000 mAh?",
+ "chapo": "Ein wenig bekanntes Weibo-Konto nennt bereits Preise und Akkus der Magic-10-Serie. Sehr wackelige Info ohne Quelle: mit großer Vorsicht genießen.",
+ "corps": [
+  {
+   "p": "Obwohl die Magic-10-Serie erst in vielen Monaten erwartet wird, veröffentlicht ein wenig verfolgtes Weibo-Konto bereits Preise und Akkukapazitäten. Es nennt keine Quelle."
+  },
+  {
+   "h": "Was kursiert"
+  },
+  {
+   "ul": [
+    "Eine „Super Edition“ ab 4.999 Yuan und ein Pro Max ab 6.999 Yuan",
+    "Ein 6,37-Zoll-Standardmodell mit rund 9.000 mAh",
+    "Eine Super Edition mit 13.000-mAh-Akku"
+   ]
+  },
+  {
+   "h": "Unsere Einschätzung"
+  },
+  {
+   "p": "Index 1 von 5: Das ist ein isoliertes Gerücht aus unbekannter Quelle ohne überprüfbare Angaben. Wir geben es der Vollständigkeit halber weiter, aber diese Zahlen bestätigen sich womöglich nie."
+  }
+ ],
+ "source": "Weibo (小绵羊说数码)"
+},
 "magic-v7-lancement-chine-mondial-2027": {
   "titre": "Magic V7: Marktstart in China im März, weltweit etwa im zweiten Quartal 2027?",
   "chapo": "HONORs nächstes Foldable nimmt Gestalt an: breites Format, ein Rekordakku für seine Klasse und ein Zeitplan in zwei Schritten – zuerst China im ersten Halbjahr, dann international.",

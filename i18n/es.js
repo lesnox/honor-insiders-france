@@ -278,6 +278,112 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"honor-x90-pro-max-batterie-13500-mah-lancement-janvier": {
+ "titre": "HONOR X90 Pro Max: ¿batería de 13 500 mAh y lanzamiento retrasado a enero?",
+ "chapo": "HONOR ha oficializado el nombre del X90 Pro Max y abierto las reservas en China, sin ficha técnica. Las filtraciones hablan de una batería enorme y de un ligero retraso.",
+ "corps": [
+  {
+   "p": "El 16 de diciembre, en la gala de creadores, HONOR confirmó el nombre del X90 Pro Max y abrió las prerreservas en China. La marca lo presenta como el X más potente hasta ahora, pero no dio batería, pantalla, chip ni precio. Las filtraciones rellenan los huecos."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Una batería de unos 13 500 mAh según Digital Chat Station; una celda HONOR de 13 300 mAh (capacidad nominal) obtuvo la certificación china 3C a principios de noviembre, sin que se nombrara el teléfono",
+    "Una pantalla de 6,96 o 7 pulgadas con resolución 1,5K",
+    "Carga rápida de 90 W",
+    "Un chip de gama media, aún sin precisar",
+    "Un lanzamiento previsto a finales de diciembre que se habría retrasado a enero de 2027"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 4 sobre 5: Digital Chat Station es un filtrador reconocido y una certificación 3C respalda la capacidad de la batería. Aun así, el vínculo entre esa celda y el X90 Pro Max es una deducción, y la fecha se basa en una fuente anónima."
+  }
+ ],
+ "source": "tech-ish (Digital Chat Station, certificación 3C)"
+},
+"honor-x90-pro-max-dimensity-7550-elite-ou-snapdragon": {
+ "titre": "HONOR X90 Pro Max: ¿un Dimensity 7550 Elite en lugar de un Snapdragon?",
+ "chapo": "Una nueva filtración contradice la anterior sobre el chip del X90 Pro Max. La información es frágil, tómala con prudencia.",
+ "corps": [
+  {
+   "p": "El X90 Pro Max está en prerreserva en China, pero HONOR aún no ha revelado su ficha técnica. En Weibo, dos blogueros han dado detalles que no encajan del todo con filtraciones anteriores."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Un chip MediaTek Dimensity 7550 Elite según el bloguero 熊猫很禿然, cuando una filtración anterior hablaba de un Snapdragon 6s Gen 4",
+    "Una pantalla de 6,96 pulgadas a 2760 × 1320 píxeles (18,8:9) según 体验more",
+    "Una batería de unos 13 500 mAh y carga de 90 W, ya anunciadas por otras fuentes"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 2 sobre 5: el chip se basa en un solo bloguero poco seguido y contradice otra filtración. Solo la batería y la carga están contrastadas. Prudencia hasta la ficha oficial."
+  }
+ ],
+ "source": "Weibo (vía 暨南数码 y 黄海峰看科技)"
+},
+"honor-smartphone-6-6-pouces-10000-mah-2027": {
+ "titre": "¿Un HONOR de 6,6 pulgadas con 10 000 mAh en 2027?",
+ "chapo": "Un smartphone compacto con una batería muy grande estaría en pruebas para 2027. Nada indica aún que sea un HONOR: prudencia.",
+ "corps": [
+  {
+   "p": "Digital Chat Station mencionó en Weibo un teléfono de 6,6 pulgadas previsto para 2027 que probaría una batería de unos 10 000 mAh. El filtrador no citó ninguna marca; es la web china IT之家 quien lo atribuye a HONOR, por deducción."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Una pantalla de unas 6,6 pulgadas, es decir, un formato bastante compacto",
+    "Una batería de unos 10 000 mAh en pruebas",
+    "Un lanzamiento previsto en 2027"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 2 sobre 5: el filtrador es serio, pero no nombra a HONOR y la atribución es una interpretación. La marca ya apuesta por baterías grandes, lo que hace la pista verosímil sin confirmarla."
+  }
+ ],
+ "source": "IT之家 y Digital Chat Station (Weibo)"
+},
+"magic-10-prix-4999-yuans-13000-mah": {
+ "titre": "Magic 10: ¿precios desde 4999 yuanes y hasta 13 000 mAh?",
+ "chapo": "Una cuenta de Weibo poco conocida ya adelanta precios y baterías de la serie Magic 10. Información muy frágil y sin fuente: tómala con mucha prudencia.",
+ "corps": [
+  {
+   "p": "Aunque la serie Magic 10 no se espera hasta dentro de muchos meses, una cuenta de Weibo poco seguida ya publica precios y capacidades de batería. No cita ninguna fuente."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Una «Super Edition» desde 4999 yuanes y un Pro Max desde 6999 yuanes",
+    "Un modelo estándar de 6,37 pulgadas con unos 9000 mAh",
+    "Una Super Edition con batería de 13 000 mAh"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 1 sobre 5: es un rumor aislado, de una fuente desconocida y sin nada verificable. Lo recogemos para ser completos, pero estas cifras pueden no confirmarse nunca."
+  }
+ ],
+ "source": "Weibo (小绵羊说数码)"
+},
 "magic-v7-lancement-chine-mondial-2027": {
   "titre": "Magic V7: ¿lanzamiento en China en marzo y en todo el mundo hacia el segundo trimestre de 2027?",
   "chapo": "El próximo plegable de HONOR toma forma: formato ancho, una batería récord en su categoría y un calendario en dos fases, primero China en el primer semestre y después el resto del mundo.",

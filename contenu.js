@@ -42,6 +42,148 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "honor-x90-pro-max-batterie-13500-mah-lancement-janvier",
+      "type": "rumeur",
+      "titre": "HONOR X90 Pro Max : une batterie de 13 500 mAh et un lancement repoussé à janvier ?",
+      "date": "2026-12-21",
+      "gamme": "Série chiffrée",
+      "fiabilite": 4,
+      "statut": "En cours",
+      "chapo": "HONOR a officialisé le nom du X90 Pro Max et ouvert les réservations en Chine, sans fiche technique. Les fuites, elles, parlent d'une batterie géante et d'un léger retard.",
+      "corps": [
+        {
+          "p": "Le 16 décembre, au gala des créateurs, HONOR a confirmé le nom du X90 Pro Max et lancé des préréservations en Chine. La marque le présente comme le X le plus puissant à ce jour, mais n'a donné ni batterie, ni écran, ni puce, ni prix. Les fuites comblent les trous."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Une batterie d'environ 13 500 mAh selon Digital Chat Station ; une cellule HONOR de 13 300 mAh (capacité nominale) a obtenu la certification chinoise 3C début novembre, sans que le téléphone soit nommé",
+            "Un écran de 6,96 ou 7 pouces en définition 1,5K",
+            "Une charge rapide de 90 W",
+            "Une puce de milieu de gamme, encore non précisée",
+            "Un lancement attendu fin décembre qui aurait glissé à janvier 2027"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 4 sur 5 : Digital Chat Station est un leaker reconnu et une certification 3C appuie la capacité de la batterie. Le lien entre cette cellule et le X90 Pro Max reste toutefois une déduction, et la date de lancement repose sur une source anonyme."
+        }
+      ],
+      "source": {
+        "nom": "tech-ish (Digital Chat Station, certification 3C)",
+        "url": "https://tech-ish.com/2026/12/21/honor-x90-pro-max-reservations-battery-leak/"
+      }
+    },
+    {
+      "slug": "honor-x90-pro-max-dimensity-7550-elite-ou-snapdragon",
+      "type": "rumeur",
+      "titre": "HONOR X90 Pro Max : un Dimensity 7550 Elite plutôt qu'un Snapdragon ?",
+      "date": "2026-12-21",
+      "gamme": "Série chiffrée",
+      "fiabilite": 2,
+      "statut": "En cours",
+      "chapo": "Une nouvelle fuite contredit la précédente sur la puce du X90 Pro Max. L'info est fragile, à prendre avec prudence.",
+      "corps": [
+        {
+          "p": "Le X90 Pro Max est en préréservation en Chine, mais HONOR n'a pas encore dévoilé sa fiche technique. Sur Weibo, deux blogueurs ont livré des détails qui ne collent pas tout à fait avec les fuites précédentes."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Une puce MediaTek Dimensity 7550 Elite selon le blogueur 熊猫很禿然, alors qu'une fuite plus ancienne évoquait un Snapdragon 6s Gen 4",
+            "Un écran de 6,96 pouces en 2760 × 1320 pixels (format 18,8:9) selon 体验more",
+            "Une batterie d'environ 13 500 mAh et une charge de 90 W, déjà annoncées par d'autres sources"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 2 sur 5 : la puce repose sur un seul blogueur peu suivi et contredit une autre fuite. Seuls la batterie et la charge sont recoupées. Prudence en attendant la fiche officielle."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (relais 暨南数码 et 黄海峰看科技)",
+        "url": "https://m.weibo.cn/status/RwQAix3Q0"
+      }
+    },
+    {
+      "slug": "honor-smartphone-6-6-pouces-10000-mah-2027",
+      "type": "rumeur",
+      "titre": "Un HONOR de 6,6 pouces avec 10 000 mAh en 2027 ?",
+      "date": "2026-12-21",
+      "gamme": "Général",
+      "fiabilite": 2,
+      "statut": "En cours",
+      "chapo": "Un smartphone compact à très grosse batterie serait en test pour 2027. Rien ne dit encore qu'il s'agit d'un HONOR : prudence.",
+      "corps": [
+        {
+          "p": "Digital Chat Station a évoqué sur Weibo un téléphone de 6,6 pouces prévu pour 2027 qui testerait une batterie d'environ 10 000 mAh. Le leaker n'a pas cité de marque ; c'est le site chinois IT之家 qui l'attribue à HONOR, par déduction."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un écran d'environ 6,6 pouces, donc un format plutôt compact",
+            "Une batterie d'environ 10 000 mAh en cours de test",
+            "Une sortie envisagée en 2027"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 2 sur 5 : le leaker est sérieux, mais il ne nomme pas HONOR et l'attribution vient d'une interprétation. La marque mise déjà sur les grosses batteries, ce qui rend la piste plausible sans la confirmer."
+        }
+      ],
+      "source": {
+        "nom": "IT之家 et Digital Chat Station (Weibo)",
+        "url": "https://m.weibo.cn/status/RwYCMq7KC"
+      }
+    },
+    {
+      "slug": "magic-10-prix-4999-yuans-13000-mah",
+      "type": "rumeur",
+      "titre": "Magic 10 : des prix dès 4 999 yuans et jusqu'à 13 000 mAh ?",
+      "date": "2026-12-21",
+      "gamme": "Magic",
+      "fiabilite": 1,
+      "statut": "En cours",
+      "chapo": "Un compte Weibo peu connu avance déjà les prix et les batteries de la série Magic 10. Une info très fragile, sans source, à prendre avec beaucoup de prudence.",
+      "corps": [
+        {
+          "p": "Alors que la série Magic 10 n'est attendue que dans de longs mois, un compte Weibo peu suivi publie déjà des prix et des capacités de batterie. Il ne cite aucune source."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Une « Super Edition » à partir de 4 999 yuans et un Pro Max à partir de 6 999 yuans",
+            "Un modèle standard de 6,37 pouces avec environ 9 000 mAh",
+            "Une Super Edition dotée d'une batterie de 13 000 mAh"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 1 sur 5 : c'est un bruit isolé, d'une source inconnue et sans élément vérifiable. Nous le relayons pour être complets, mais ces chiffres peuvent très bien ne jamais se confirmer."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (小绵羊说数码)",
+        "url": "https://m.weibo.cn/status/RwPCI5tsg"
+      }
+    },
+    {
       slug: "magic-v7-lancement-chine-mondial-2027",
       type: "rumeur",
       titre: "Magic V7 : lancement en Chine en mars, puis dans le monde vers le deuxième trimestre 2027 ?",
