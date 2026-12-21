@@ -1,0 +1,122 @@
+# Espace de rédaction des contributeurs (Pages CMS : https://app.pagescms.org)
+# Chaque article est un fichier JSON dans contributions/articles.
+# Un article n'apparaît sur le site que lorsque la case « Publié » est cochée par Julien.
+media:
+  - name: photos
+    label: Photos
+    input: images/contrib
+    output: /images/contrib
+    categories: [image]
+  - name: videos
+    label: Vidéos
+    input: videos/contrib
+    output: /videos/contrib
+    categories: [video]
+
+content:
+  - name: articles
+    label: Articles des rédacteurs
+    type: collection
+    path: contributions/articles
+    format: json
+    filename: '{year}-{month}-{day}-{primary}.json'
+    view:
+      primary: titre
+      fields: [titre, auteur, date, publie]
+    fields:
+      - name: titre
+        label: Titre de l'article
+        type: string
+        required: true
+      - name: auteur
+        label: Ton nom ou pseudo (affiché sur le site)
+        type: string
+        required: true
+      - name: date
+        label: Date de publication
+        type: date
+        required: true
+      - name: type
+        label: Rubrique
+        type: select
+        required: true
+        options:
+          values:
+            - { value: news, label: "News" }
+            - { value: test, label: "Test" }
+            - { value: guide, label: "Guide / astuce" }
+            - { value: comparatif, label: "Comparatif" }
+      - name: gamme
+        label: Gamme de produits
+        type: select
+        required: true
+        options:
+          values: ["Magic", "Série chiffrée", "Power", "Magic V", "Montres et audio", "PC et tablettes", "HONOR Choice", "Général"]
+      - name: chapo
+        label: Chapô (une ou deux phrases qui donnent envie de lire)
+        type: text
+        required: true
+      - name: couverture
+        label: Photo principale (en haut de l'article et sur la page d'accueil)
+        type: image
+        options:
+          media: photos
+      - name: corps
+        label: Texte de l'article (titres, gras, listes, liens et photos possibles)
+        type: rich-text
+        required: true
+        options:
+          media: photos
+      - name: photos
+        label: Galerie photos (s'affiche en diaporama à partir de 2 photos)
+        type: object
+        list: true
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            options:
+              media: photos
+          - name: legende
+            label: Légende
+            type: string
+      - name: videos
+        label: Vidéos
+        type: object
+        list: true
+        fields:
+          - name: youtube
+            label: Lien YouTube (recommandé)
+            type: string
+          - name: fichier
+            label: Ou fichier vidéo MP4 (court, moins de 50 Mo)
+            type: file
+            options:
+              media: videos
+          - name: legende
+            label: Légende
+            type: string
+      - name: note
+        label: Note sur 10 (pour les tests uniquement)
+        type: number
+      - name: plus
+        label: On aime (pour les tests)
+        type: string
+        list: true
+      - name: moins
+        label: On aime moins (pour les tests)
+        type: string
+        list: true
+      - name: verdict
+        label: Verdict (pour les tests)
+        type: text
+      - name: source_nom
+        label: Source (nom du site, si tu reprends une info)
+        type: string
+      - name: source_url
+        label: Source (lien)
+        type: string
+      - name: publie
+        label: Publié sur le site (case réservée à Julien, après relecture)
+        type: boolean
+        default: false

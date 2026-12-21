@@ -1,0 +1,52 @@
+# Publie les articles des rédacteurs écrits avec Pages CMS, et prévient Julien quand un article attend sa relecture.
+name: Articles des rédacteurs
+on:
+  push:
+    branches: [main]
+    paths: ['contributions/**', 'outils/contributions.mjs']
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: contributions
+  cancel-in-progress: false
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Assembler les articles publiés
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          CHANGED=""
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            CHANGED=$(git diff --name-only "$BEFORE" "$GITHUB_SHA" -- contributions/articles || true)
+          fi
+          node outils/contributions.mjs $CHANGED > relire.txt
+          cat relire.txt
+      - name: Prévenir Julien des articles à relire
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while IFS='|' read -r tag titre auteur fichier; do
+            [ "$tag" = "RELIRE" ] || continue
+            if gh issue list --state open --search "\"$fichier\" in:body" --json number --jq 'length' | grep -qv '^0$'; then continue; fi
+            gh issue create --title "À relire : $titre ($auteur)" --body "$auteur a enregistré un article dans l'espace de rédaction : **$titre**
+
+          Fichier : \`$fichier\`
+
+          Pour le publier : ouvre https://app.pagescms.org, relis l'article, coche « Publié sur le site » puis enregistre. Il apparaîtra sur https://honor-insiders.com en quelques minutes. Ferme ensuite ce ticket." || true
+          done < relire.txt
+      - name: Mettre le site à jour
+        run: |
+          git config user.name "HONOR Insiders (robot)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add contributions.js
+          if git diff --cached --quiet; then echo "Rien à publier"; else git commit -m "Articles des rédacteurs mis à jour" && git push; fi

@@ -53,3 +53,10 @@ LANGUES
 - Lien direct vers une langue : ajouter ?lang=en (ou de, es, zh) à l'adresse.
 - Les traductions sont dans le dossier i18n/. La veille quotidienne traduit chaque nouvelle rumeur.
 - Pour voir ce qui reste à traduire : node outils/traductions.mjs
+
+RÉDACTEURS INVITÉS (espace de rédaction Pages CMS)
+- Les articles des rédacteurs sont dans contributions/articles/ (un fichier JSON par article), leurs photos dans images/contrib/ et leurs vidéos dans videos/contrib/.
+- Configuration de l'éditeur : .pages.yml. Accès : https://app.pagescms.org (Julien se connecte avec GitHub et invite les rédacteurs par e-mail).
+- Un article n'apparaît sur le site que si la case « Publié sur le site » est cochée.
+- À chaque enregistrement, l'automatisation .github/workflows/contributions.yml régénère contributions.js (outils/contributions.mjs) et ouvre un ticket « À relire » pour tout article non publié.
+- Candidatures : page #rejoindre (formulaire Web3Forms). Charte : page #charte.
