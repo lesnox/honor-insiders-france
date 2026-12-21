@@ -283,7 +283,7 @@ articles: {
  "chapo": "Drei Minuten, um meine China-Reise noch einmal zu erleben: die Bucht von Shenzhen, die globale Creator-Gala und das Cashew-Fest, gefilmt mit meinem Magic9 Pro Max.",
  "corps": [
   {
-   "p": "Vom 15. bis 18. Dezember war ich auf Einladung von HONOR in Shenzhen, zusammen mit Fans und Creators aus aller Welt. Meine besten Momente habe ich in einem schnellen Drei-Minuten-Schnitt zusammengefasst."
+   "p": "Am 16. und 17. Dezember war ich für die HONOR-Events in Shenzhen, zusammen mit Fans und Creators aus aller Welt. Meine besten Momente habe ich in einem schnellen Drei-Minuten-Schnitt zusammengefasst."
   },
   {
    "h": "Das erwartet dich"

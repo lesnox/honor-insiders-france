@@ -52,7 +52,7 @@ window.CONTENU = {
       "chapo": "Trois minutes pour revivre mon voyage en Chine : la baie de Shenzhen, le gala mondial des créateurs et la fête des noix de cajou, filmés avec mon Magic9 Pro Max.",
       "corps": [
         {
-          "p": "Du 15 au 18 décembre, j'étais à Shenzhen à l'invitation de HONOR, avec des fans et des créateurs venus du monde entier. J'ai rassemblé mes meilleurs moments dans un montage rythmé de trois minutes."
+          "p": "Les 16 et 17 décembre, j'étais à Shenzhen pour les événements HONOR, avec des fans et des créateurs venus du monde entier. J'ai rassemblé mes meilleurs moments dans un montage rythmé de trois minutes."
         },
         {
           "h": "Au programme"

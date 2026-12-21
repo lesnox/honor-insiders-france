@@ -283,7 +283,7 @@ articles: {
  "chapo": "Three minutes to relive my trip to China: Shenzhen Bay, the global creators' gala and the cashew festival, filmed with my Magic9 Pro Max.",
  "corps": [
   {
-   "p": "From 15 to 18 December, I was in Shenzhen at HONOR's invitation, with fans and creators from all over the world. I've gathered my best moments in a fast-paced three-minute edit."
+   "p": "On 16 and 17 December, I was in Shenzhen for HONOR's events, with fans and creators from all over the world. I've gathered my best moments in a fast-paced three-minute edit."
   },
   {
    "h": "What's in it"

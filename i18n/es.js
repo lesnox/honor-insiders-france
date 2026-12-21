@@ -283,7 +283,7 @@ articles: {
  "chapo": "Tres minutos para revivir mi viaje a China: la bahía de Shenzhen, la gala mundial de creadores y la fiesta de los anacardos, grabados con mi Magic9 Pro Max.",
  "corps": [
   {
-   "p": "Del 15 al 18 de diciembre estuve en Shenzhen invitado por HONOR, con fans y creadores de todo el mundo. He reunido mis mejores momentos en un montaje dinámico de tres minutos."
+   "p": "El 16 y el 17 de diciembre estuve en Shenzhen para los eventos de HONOR, con fans y creadores de todo el mundo. He reunido mis mejores momentos en un montaje dinámico de tres minutos."
   },
   {
    "h": "Lo que verás"
