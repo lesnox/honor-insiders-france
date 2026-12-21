@@ -549,10 +549,10 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211700"><\/script>');</script>
-<script src="contenu.js?v=202612211700"></script>
-<script src="lettres.js?v=202612211700"></script>
-<script src="contributions.js?v=202612211700"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211305"><\/script>');</script>
+<script src="contenu.js?v=202612211305"></script>
+<script src="lettres.js?v=202612211305"></script>
+<script src="contributions.js?v=202612211305"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -817,7 +817,7 @@ input,textarea,select{background:var(--bg)}
         <p><a class="btn" href="#rejoindre">${t('Devenir rédacteur')}</a></p></div></div>`;
     },
     candidature() {
-      return `<div class="page"><div class="wrap"><h1>${t('Candidature envoyée')}</h1><p class="chapo">${t('Merci ! Ta candidature est bien arrivée. Je la lis attentivement et je te réponds par e-mail.')}</p><p><a class="btn" href="#charte">${t('Relire la charte')}</a> <a class="btn" style="background:var(--soft);color:var(--ink)" href="#accueil">${t('Retour à l\'accueil')}</a></p></div></div>`;
+      return `<div class="page"><div class="wrap"><h1>${t('Candidature envoyée')}</h1><p class="chapo"><span style="display:block">${t('Merci ! Ta candidature est bien arrivée.')}</span><span style="display:block">${t('Je la lis attentivement et je te réponds par e-mail.')}</span></p><p><a class="btn" href="#charte">${t('Relire la charte')}</a> <a class="btn" style="background:var(--soft);color:var(--ink)" href="#accueil">${t('Retour à l\'accueil')}</a></p></div></div>`;
     },
     merci() {
       return `<div class="page"><div class="wrap"><h1>${t('Message envoyé')}</h1><p class="chapo">${t('Merci ! Ton message est bien parti, je te réponds au plus vite.')}</p><p><a class="btn" href="#accueil">${t('Retour à l\'accueil')}</a></p></div></div>`;

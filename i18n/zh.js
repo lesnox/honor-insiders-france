@@ -210,6 +210,8 @@ ui: {
     "Les articles signés d'un autre nom que Lesnox sont écrits par des membres de la communauté, relus avant publication, et restent la propriété de leurs auteurs. Les candidatures envoyées depuis la page « Devenir rédacteur » transitent, comme le formulaire de contact, par Web3Forms et hCaptcha ; elles servent uniquement à étudier la candidature et sont supprimées si elle n'aboutit pas.": "署名不是 Lesnox 的文章由社区成员撰写，发布前经过审阅，版权归作者所有。通过「成为作者」页面提交的申请与联系表单一样经由 Web3Forms 和 hCaptcha 传送，仅用于审核申请，未通过时会被删除。",
     "Les vidéos": "视频",
     "Merci ! Ta candidature est bien arrivée. Je la lis attentivement et je te réponds par e-mail.": "谢谢！你的申请已收到。我会认真阅读并通过邮件回复你。",
+    "Merci ! Ta candidature est bien arrivée.": "谢谢！你的申请已收到。",
+    "Je la lis attentivement et je te réponds par e-mail.": "我会认真阅读并通过邮件回复你。",
     "Merci de remplir les champs obligatoires et de cocher les deux cases.": "请填写必填项并勾选两个复选框。",
     "Nom ou pseudo": "姓名或昵称",
     "Pas d'attaques personnelles, de propos haineux ou de contenus choquants. On peut critiquer un produit, jamais une personne.": "禁止人身攻击、仇恨言论或令人不适的内容。可以批评产品，但不能批评个人。",

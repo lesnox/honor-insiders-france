@@ -210,6 +210,8 @@ ui: {
     "Les articles signés d'un autre nom que Lesnox sont écrits par des membres de la communauté, relus avant publication, et restent la propriété de leurs auteurs. Les candidatures envoyées depuis la page « Devenir rédacteur » transitent, comme le formulaire de contact, par Web3Forms et hCaptcha ; elles servent uniquement à étudier la candidature et sont supprimées si elle n'aboutit pas.": "Artikel, die nicht mit Lesnox gezeichnet sind, stammen von Mitgliedern der Community, werden vor der Veröffentlichung gegengelesen und bleiben Eigentum ihrer Autoren. Bewerbungen über die Seite „Autor werden“ laufen wie das Kontaktformular über Web3Forms und hCaptcha; sie dienen nur der Prüfung der Bewerbung und werden gelöscht, wenn daraus nichts wird.",
     "Les vidéos": "Videos",
     "Merci ! Ta candidature est bien arrivée. Je la lis attentivement et je te réponds par e-mail.": "Danke! Deine Bewerbung ist angekommen. Ich lese sie aufmerksam und antworte dir per E-Mail.",
+    "Merci ! Ta candidature est bien arrivée.": "Danke! Deine Bewerbung ist angekommen.",
+    "Je la lis attentivement et je te réponds par e-mail.": "Ich lese sie aufmerksam und antworte dir per E-Mail.",
     "Merci de remplir les champs obligatoires et de cocher les deux cases.": "Bitte fülle die Pflichtfelder aus und setze beide Häkchen.",
     "Nom ou pseudo": "Name oder Pseudonym",
     "Pas d'attaques personnelles, de propos haineux ou de contenus choquants. On peut critiquer un produit, jamais une personne.": "Keine persönlichen Angriffe, Hassreden oder schockierenden Inhalte. Kritik an einem Produkt ja, an einer Person nie.",

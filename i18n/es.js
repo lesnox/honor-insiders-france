@@ -210,6 +210,8 @@ ui: {
     "Les articles signés d'un autre nom que Lesnox sont écrits par des membres de la communauté, relus avant publication, et restent la propriété de leurs auteurs. Les candidatures envoyées depuis la page « Devenir rédacteur » transitent, comme le formulaire de contact, par Web3Forms et hCaptcha ; elles servent uniquement à étudier la candidature et sont supprimées si elle n'aboutit pas.": "Los artículos firmados con un nombre distinto de Lesnox los escriben miembros de la comunidad, se revisan antes de publicarse y siguen siendo propiedad de sus autores. Las candidaturas enviadas desde la página «Hazte redactor» pasan, como el formulario de contacto, por Web3Forms y hCaptcha; solo sirven para estudiar la candidatura y se eliminan si no prospera.",
     "Les vidéos": "Los vídeos",
     "Merci ! Ta candidature est bien arrivée. Je la lis attentivement et je te réponds par e-mail.": "¡Gracias! Tu candidatura ha llegado. La leeré con atención y te responderé por correo.",
+    "Merci ! Ta candidature est bien arrivée.": "¡Gracias! Tu candidatura ha llegado.",
+    "Je la lis attentivement et je te réponds par e-mail.": "La leeré con atención y te responderé por correo.",
     "Merci de remplir les champs obligatoires et de cocher les deux cases.": "Rellena los campos obligatorios y marca las dos casillas.",
     "Nom ou pseudo": "Nombre o seudónimo",
     "Pas d'attaques personnelles, de propos haineux ou de contenus choquants. On peut critiquer un produit, jamais une personne.": "Nada de ataques personales, mensajes de odio ni contenidos chocantes. Se puede criticar un producto, nunca a una persona.",
