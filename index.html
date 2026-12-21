@@ -371,6 +371,7 @@ header{border-bottom:1px solid #ffffff14}
 .feat-main h1{font-size:clamp(28px,3.4vw,44px);line-height:1.08;margin:8px 0 10px;color:#fff}
 .feat-main p{margin:0;color:#e2e5ea;max-width:62ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .feat-main .kick{color:#9fb3ff}.feat-main .kick b{color:#cfd5de}
+.feat-vid{display:flex;flex-direction:column;min-height:0}.feat-vid video{display:block;width:100%;aspect-ratio:16/9;background:#000}.feat-vid .tx{position:static;display:block;color:#fff;text-decoration:none;padding:20px 24px 24px}.feat-vid h1{font-size:clamp(24px,2.6vw,34px)}.feat-vid .tx:hover h1{text-decoration:underline}
 .side{display:grid;gap:18px;align-content:start}
 .side h2{font-size:15px;font-family:Inter,sans-serif;font-weight:700;margin:0 0 2px;color:var(--mute)}
 .mini{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;text-decoration:none;align-items:start}
@@ -380,8 +381,8 @@ header{border-bottom:1px solid #ffffff14}
 .mini h3{font-size:17px;line-height:1.25;margin:4px 0 6px}
 .mini:hover h3{color:var(--acc)}
 .mini small{color:var(--mute);font-size:13px}
-@media(max-width:900px){.lead .wrap{grid-template-columns:1fr}.feat-main{min-height:380px}}
-@media(max-width:520px){.feat-main{min-height:400px}.feat-main p{-webkit-line-clamp:2;font-size:15px}.feat-main h1{font-size:27px}.feat-main .tx{padding:20px}.mini{grid-template-columns:104px minmax(0,1fr)}}
+@media(max-width:900px){.lead .wrap{grid-template-columns:1fr}.feat-main{min-height:380px}.feat-vid{min-height:0}}
+@media(max-width:520px){.feat-main{min-height:400px}.feat-vid{min-height:0}.feat-main p{-webkit-line-clamp:2;font-size:15px}.feat-main h1{font-size:27px}.feat-main .tx{padding:20px}.mini{grid-template-columns:104px minmax(0,1fr)}}
 /* titres de section */
 .head{border-top:2px solid var(--ink);padding-top:12px;margin-bottom:22px;align-items:center}
 .head h2{font-size:24px}
@@ -458,7 +459,7 @@ input,textarea,select{background:var(--bg)}
 }
 @media(min-width:621px) and (max-width:1024px){
   .lead{padding-top:20px}
-  .feat-main{min-height:420px}
+  .feat-main{min-height:420px}.feat-vid{min-height:0}
   .band-tests .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 /* ===== Mobile ===== */
@@ -552,10 +553,10 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211510"><\/script>');</script>
-<script src="contenu.js?v=202612211510"></script>
-<script src="lettres.js?v=202612211510"></script>
-<script src="contributions.js?v=202612211510"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211410"><\/script>');</script>
+<script src="contenu.js?v=202612211410"></script>
+<script src="lettres.js?v=202612211410"></script>
+<script src="contributions.js?v=202612211410"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -667,8 +668,9 @@ input,textarea,select{background:var(--bg)}
       const rum = byType('rumeur').slice(0, 5);
       const { up } = evs();
       const bg = une ? (cover(une) || une.couverture) : '';
+      const uv = une && une.couverture ? (une.videos || []).find(v => v && v.src && v.poster === une.couverture) : null;
       return `<section class="lead"><div class="wrap">
-          ${une ? `<a class="feat-main" href="#article-${esc(une.slug)}">${bg ? `<img src="${esc(bg)}" alt="" onerror="this.onerror=null;this.src='${esc(une.couverture || '')}'">` : ''}<span class="ov"></span>
+          ${uv ? `<div class="feat-main feat-vid"><video controls playsinline preload="metadata" src="${esc(uv.src)}" poster="${esc(uv.poster)}"></video><a class="tx" href="#article-${esc(une.slug)}">${kick(une)}<h1>${esc(une.titre)}</h1><p>${esc(une.chapo)}</p></a></div>` : une ? `<a class="feat-main" href="#article-${esc(une.slug)}">${bg ? `<img src="${esc(bg)}" alt="" onerror="this.onerror=null;this.src='${esc(une.couverture || '')}'">` : ''}<span class="ov"></span>
             <div class="tx">${kick(une)}<h1>${esc(une.titre)}</h1><p>${esc(une.chapo)}</p></div></a>` : ''}
           <div class="side"><h2>${t('À la une aussi')}</h2>${cote.map(mini).join('')}</div>
         </div></section>

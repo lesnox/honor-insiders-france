@@ -43,6 +43,7 @@ window.CONTENU = {
   articles: [
     {
       "slug": "voyage-shenzhen-honor-2026-video",
+      "une": true,
       "type": "news",
       "titre": "Mon voyage à Shenzhen avec HONOR, en vidéo",
       "date": "2026-12-21",
