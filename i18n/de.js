@@ -186,6 +186,33 @@ ui: {
 "HONOR Choice": "HONOR Choice"
 },
 articles: {
+"magic-10-fonctions-photo-arri": {
+  "titre": "Magic 10: Neue Fotofunktionen mit ARRI in Arbeit?",
+  "chapo": "Das Magic9 ist kaum erschienen, da sorgt sein Nachfolger schon für Gesprächsstoff: Laut einem chinesischen Leaker geht die Magic-10-Serie mit ARRI noch einen Schritt weiter.",
+  "corps": [
+   {
+    "p": "Am 19. Dezember behauptete der Leaker SmartPikachu auf Weibo, die kommende Magic-10-Serie bringe neue, mit ARRI entwickelte Fotofunktionen. Das ist die logische Fortsetzung der Partnerschaft, die auf der Creators-Gala in Shenzhen vorgestellt wurde und bereits im Magic9 Pro Max steckt."
+   },
+   {
+    "h": "Was kursiert"
+   },
+   {
+    "ul": [
+     "Vereinfachte ARRI-Bearbeitungswerkzeuge direkt in der Kamera-App",
+     "Ein eigenes ARRI-Wasserzeichen bei den Topmodellen",
+     "Drei 200-MP-Kameras, eine Idee, die derselbe Leaker schon im November ins Spiel brachte",
+     "Ein Marktstart erst in fast einem Jahr"
+    ]
+   },
+   {
+    "h": "Unsere Einschätzung"
+   },
+   {
+    "p": "Index 3 von 5: SmartPikachu wird genau verfolgt, und mehrere seiner Magic-10-Leaks weisen in dieselbe Richtung, doch alles beruht auf einer einzigen Quelle und der Start ist noch weit entfernt. Bis dahin können sich die Details noch deutlich ändern."
+   }
+  ],
+  "source": "Huawei Central (SmartPikachu, Weibo)"
+ },
 "kit-photo-500-mm-honor-g500-magic9-pro-max": {
  titre: "500-mm-Fotokit für das Magic9 Pro Max: HONORs „Riesenkanone“ im Detail",
  chapo: "Mit dem Telekonverter G500 und seinem Griff bringt HONOR das Magic9 Pro Max auf umgerechnet 500 mm – eine Premiere bei Smartphones. Was im Kit steckt, wie es funktioniert und für wen es gedacht ist.",

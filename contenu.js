@@ -42,6 +42,29 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      slug: "magic-10-fonctions-photo-arri",
+      type: "rumeur",
+      titre: "Magic 10 : de nouvelles fonctions photo signées ARRI en préparation ?",
+      date: "2026-12-21",
+      gamme: "Magic",
+      fiabilite: 3,
+      statut: "En cours",
+      chapo: "À peine le Magic9 sorti, son successeur fait déjà parler de lui : selon un leaker chinois, la série Magic 10 irait encore plus loin avec ARRI.",
+      corps: [
+        { p: "Le 19 décembre, le leaker SmartPikachu a affirmé sur Weibo que la future série Magic 10 apporterait de nouvelles fonctions photo développées avec ARRI. C'est la suite logique du partenariat présenté au gala des créateurs à Shenzhen, qui équipe déjà le Magic9 Pro Max." },
+        { h: "Ce qui circule" },
+        { ul: [
+          "Des outils de retouche ARRI simplifiés, directement dans l'appareil photo",
+          "Un filigrane ARRI dédié sur les modèles haut de gamme",
+          "Trois capteurs photo de 200 Mpx, une piste déjà évoquée par le même leaker en novembre",
+          "Un lancement qui n'interviendrait pas avant près d'un an"
+        ] },
+        { h: "Notre avis" },
+        { p: "Indice 3 sur 5 : SmartPikachu est suivi de près et plusieurs de ses fuites sur le Magic 10 vont dans le même sens, mais tout repose sur une seule source et le lancement est encore lointain. Les détails peuvent largement évoluer d'ici là." }
+      ],
+      source: { nom: "Huawei Central (SmartPikachu, Weibo)", url: "https://www.huaweicentral.com/honor-plans-new-arri-imaging-features-for-magic-10-series/" }
+    },
+    {
       slug: "kit-photo-500-mm-honor-g500-magic9-pro-max",
       galerie: "diaporama",
       couverture: "images/cover-g500.svg",
