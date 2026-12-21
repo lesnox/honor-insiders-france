@@ -105,7 +105,7 @@ ui: {
 "Formulaire de contact et données personnelles": "联系表单与个人数据",
 "Les messages envoyés depuis le formulaire de contact transitent par le service Web3Forms, qui les transmet par e-mail à l'éditeur ; une vérification anti-robot (hCaptcha) est effectuée avant l'envoi. Les données (nom, e-mail, message) servent uniquement à répondre et ne sont ni revendues ni utilisées à d'autres fins. Pour les faire supprimer, écris à l'adresse ci-dessus.": "通过联系表单发送的留言经由 Web3Forms 服务以电子邮件转发给发布者；发送前会进行人机验证（hCaptcha）。数据（姓名、邮箱、留言）仅用于回复，不会出售或用于其他目的。如需删除，请发邮件至上述地址。",
 "Cookies": "Cookie",
-"Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. Les vidéos YouTube sont intégrées en mode « confidentialité renforcée » (youtube-nocookie.com).": "本网站不设置任何广告或流量统计 Cookie。YouTube 视频以增强隐私模式嵌入（youtube-nocookie.com）。你的语言选择只保存在你的浏览器中。",
+"Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. La fréquentation est mesurée avec GoatCounter, sans cookie et sans collecte de données personnelles : seuls des chiffres anonymes sont gardés (pages vues, site d'origine, pays, type d'appareil). Les vidéos YouTube sont intégrées en mode « confidentialité renforcée » (youtube-nocookie.com).": "本网站不设置任何广告或流量统计 Cookie。访问量通过 GoatCounter 统计，不使用 Cookie，也不收集个人数据：只保留匿名数字（页面浏览量、来源网站、国家/地区、设备类型）。YouTube 视频以增强隐私模式嵌入（youtube-nocookie.com）。你的语言选择只保存在你的浏览器中。",
 "Ces mentions sont une traduction : seule la version française fait foi.": "本法律声明为译文，仅以法语版本为准。",
 "Vidéos": "视频",
 "Toutes mes vidéos consacrées à HONOR, tirées de la chaîne": "我关于荣耀的全部视频，来自频道",
