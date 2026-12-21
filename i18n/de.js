@@ -278,6 +278,34 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"honor-smartphone-ecran-large-6-39-pouces-8000-mah": {
+ "titre": "Ein HONOR-Oberklassehandy im Breitformat mit 6,39 Zoll und 8.000 mAh im Frühjahr 2027?",
+ "chapo": "Zwei chinesische Leaker beschreiben ein kompaktes, aber ungewöhnlich breites HONOR-Smartphone mit Snapdragon-Spitzenchip, großem Akku und Dreifachkamera mit 200-MP-Sensor. Bisher handelt es sich nur um einen Prototyp.",
+ "corps": [
+  {
+   "p": "Nach dem breiten Foldable, das im März erwartet wird, soll HONOR an einem klassischen Smartphone mit derselben Idee arbeiten: ein Display, das breiter und weniger hoch ist als üblich. Am 16. Dezember beschrieb Fixed Focus Digital einen Prototyp im Test, und ein neuer Beitrag, der Digital Chat Station zitiert, bestätigte diese Angaben am 20. Dezember."
+  },
+  {
+   "h": "Was kursiert"
+  },
+  {
+   "ul": [
+    "Ein Display im Breitformat mit rund 6,39 Zoll – als klassisches Barren-Smartphone, nicht als Foldable",
+    "Ein Chip aus der Snapdragon-8-Elite-Gen-6-Familie, am häufigsten wird die Modellnummer SM8950 genannt",
+    "Ein Akku mit mindestens 8.000 mAh, wobei HONOR 9.000 mAh anpeilen soll",
+    "Eine Dreifachkamera mit großem 200-MP-Sensor und Periskop-Teleobjektiv bei den ersten Prototypen",
+    "Ein Marktstart in China zwischen März und April 2027, kurz nach dem breiten Foldable; noch kein Verkaufsname, manche spekulieren über eine „Wide“-Variante der Magic-Serie"
+   ]
+  },
+  {
+   "h": "Unsere Einschätzung"
+  },
+  {
+   "p": "Zuverlässigkeit 3 von 5: Zwei viel beachtete Leaker beschreiben dasselbe Gerät mit übereinstimmenden Zahlen, was das Projekt glaubwürdig macht. Es handelt sich aber um einen Entwicklungsprototyp: Chip, Akku und Kamera können sich noch ändern, und die Zuordnung zur Magic-Serie ist nur eine Vermutung."
+  }
+ ],
+ "source": "CNMO (Fixed Focus Digital)"
+},
 "honor-x90-pro-max-batterie-13500-mah-lancement-janvier": {
  "titre": "HONOR X90 Pro Max: 13.500-mAh-Akku und Marktstart erst im Januar?",
  "chapo": "HONOR hat den Namen X90 Pro Max offiziell gemacht und Reservierungen in China geöffnet, ohne Datenblatt. Die Leaks sprechen von einem riesigen Akku und einer leichten Verspätung.",

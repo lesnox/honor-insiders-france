@@ -278,6 +278,34 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"honor-smartphone-ecran-large-6-39-pouces-8000-mah": {
+ "titre": "A premium 6.39-inch wide-screen HONOR phone with 8,000 mAh in spring 2027?",
+ "chapo": "Two Chinese leakers describe a compact but unusually wide HONOR phone with a flagship Snapdragon chip, a large battery and a triple camera built around a 200 MP sensor. For now it is only a prototype.",
+ "corps": [
+  {
+   "p": "After the wide foldable expected in March, HONOR is reportedly working on a regular smartphone built on the same idea: a screen that is wider and shorter than usual. On 16 December, Fixed Focus Digital described a prototype under test, and a new post relaying Digital Chat Station backed up those details on 20 December."
+  },
+  {
+   "h": "What's being said"
+  },
+  {
+   "ul": [
+    "A wide-format screen of about 6.39 inches, on a regular bar phone rather than a foldable",
+    "A Snapdragon 8 Elite Gen 6 family chip, with the SM8950 part number mentioned most often",
+    "A battery of at least 8,000 mAh, with HONOR trying to reach 9,000 mAh",
+    "A triple camera with a large 200 MP sensor and a periscope telephoto on early prototypes",
+    "A Chinese launch between March and April 2027, shortly after the wide foldable; no marketing name yet, though some suggest a \"Wide\" edition of the Magic series"
+   ]
+  },
+  {
+   "h": "Our take"
+  },
+  {
+   "p": "Reliability 3 out of 5: two followed leakers describe the same device with matching figures, which makes the project credible. But this is an engineering prototype: the chip, battery and cameras may still change, and the link to the Magic series is only an assumption."
+  }
+ ],
+ "source": "CNMO (Fixed Focus Digital)"
+},
 "honor-x90-pro-max-batterie-13500-mah-lancement-janvier": {
  "titre": "HONOR X90 Pro Max: a 13,500 mAh battery and a launch pushed back to January?",
  "chapo": "HONOR has made the X90 Pro Max name official and opened reservations in China, without a spec sheet. The leaks talk about a huge battery and a slight delay.",

@@ -42,6 +42,43 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "honor-smartphone-ecran-large-6-39-pouces-8000-mah",
+      "type": "rumeur",
+      "titre": "Un HONOR haut de gamme au format large de 6,39 pouces avec 8 000 mAh au printemps 2027 ?",
+      "date": "2026-12-21",
+      "gamme": "Magic",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "Deux leakers chinois décrivent un téléphone HONOR compact mais plus large que la moyenne, avec puce Snapdragon haut de gamme, grosse batterie et triple capteur photo de 200 Mpx. Il ne s'agit encore que d'un prototype.",
+      "corps": [
+        {
+          "p": "Après le pliant au format large attendu en mars, HONOR préparerait un smartphone classique reprenant la même idée : un écran plus large et moins haut que d'habitude. Le 16 décembre, Fixed Focus Digital (定焦数码) a décrit un prototype en test, et un nouveau message relayant Digital Chat Station est venu recouper ces éléments le 20 décembre."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un écran d'environ 6,39 pouces au format large, sur un téléphone de type « barre » et non pliant",
+            "Une puce de la famille Snapdragon 8 Elite Gen 6, la référence SM8950 étant la plus souvent citée",
+            "Une batterie d'au moins 8 000 mAh, HONOR cherchant à atteindre 9 000 mAh",
+            "Un triple module photo avec un grand capteur de 200 Mpx et un téléobjectif périscopique sur les premiers prototypes",
+            "Une sortie en Chine entre mars et avril 2027, dans la foulée du pliant au format large ; aucun nom commercial, certains évoquant une déclinaison « Wide » de la série Magic"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : deux leakers suivis décrivent le même appareil avec des chiffres concordants, ce qui donne du poids à l'existence du projet. Mais il s'agit d'un prototype d'ingénierie : puce, batterie et photo peuvent encore changer, et le rattachement à la série Magic n'est qu'une supposition."
+        }
+      ],
+      "source": {
+        "nom": "CNMO (Fixed Focus Digital)",
+        "url": "https://phone.cnmo.com/news/824700.html"
+      }
+    },
+    {
       "slug": "honor-x90-pro-max-batterie-13500-mah-lancement-janvier",
       "type": "rumeur",
       "titre": "HONOR X90 Pro Max : une batterie de 13 500 mAh et un lancement repoussé à janvier ?",

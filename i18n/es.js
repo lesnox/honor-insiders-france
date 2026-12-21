@@ -278,6 +278,34 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"honor-smartphone-ecran-large-6-39-pouces-8000-mah": {
+ "titre": "¿Un HONOR de gama alta con pantalla ancha de 6,39 pulgadas y 8.000 mAh en la primavera de 2027?",
+ "chapo": "Dos filtradores chinos describen un HONOR compacto pero más ancho de lo habitual, con chip Snapdragon de gama alta, batería enorme y triple cámara con sensor de 200 MP. Por ahora es solo un prototipo.",
+ "corps": [
+  {
+   "p": "Tras el plegable de formato ancho previsto para marzo, HONOR estaría preparando un smartphone convencional con la misma idea: una pantalla más ancha y menos alta de lo normal. El 16 de diciembre, Fixed Focus Digital describió un prototipo en pruebas, y una nueva publicación que se hace eco de Digital Chat Station respaldó esos datos el 20 de diciembre."
+  },
+  {
+   "h": "Lo que se rumorea"
+  },
+  {
+   "ul": [
+    "Una pantalla de formato ancho de unas 6,39 pulgadas, en un teléfono de tipo barra y no plegable",
+    "Un chip de la familia Snapdragon 8 Elite Gen 6, siendo SM8950 la referencia más citada",
+    "Una batería de al menos 8.000 mAh, con HONOR intentando llegar a 9.000 mAh",
+    "Una triple cámara con un gran sensor de 200 MP y un teleobjetivo periscópico en los primeros prototipos",
+    "Un lanzamiento en China entre marzo y abril de 2027, poco después del plegable ancho; aún sin nombre comercial, aunque algunos hablan de una versión «Wide» de la serie Magic"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Fiabilidad 3 sobre 5: dos filtradores seguidos describen el mismo dispositivo con cifras que coinciden, lo que da credibilidad al proyecto. Pero se trata de un prototipo de ingeniería: chip, batería y cámaras aún pueden cambiar, y su vínculo con la serie Magic es solo una suposición."
+  }
+ ],
+ "source": "CNMO (Fixed Focus Digital)"
+},
 "honor-x90-pro-max-batterie-13500-mah-lancement-janvier": {
  "titre": "HONOR X90 Pro Max: ¿batería de 13 500 mAh y lanzamiento retrasado a enero?",
  "chapo": "HONOR ha oficializado el nombre del X90 Pro Max y abierto las reservas en China, sin ficha técnica. Las filtraciones hablan de una batería enorme y de un ligero retraso.",
