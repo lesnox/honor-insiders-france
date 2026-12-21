@@ -7,7 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const RACINE = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const SITE = 'https://lesnox.github.io/honor-insiders-france/';
+const SITE = 'https://honor-insiders.com/';
 const args = process.argv.slice(2);
 const opt = n => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : undefined; };
 
