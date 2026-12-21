@@ -552,10 +552,10 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211500"><\/script>');</script>
-<script src="contenu.js?v=202612211500"></script>
-<script src="lettres.js?v=202612211500"></script>
-<script src="contributions.js?v=202612211500"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211510"><\/script>');</script>
+<script src="contenu.js?v=202612211510"></script>
+<script src="lettres.js?v=202612211510"></script>
+<script src="contributions.js?v=202612211510"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -703,6 +703,8 @@ input,textarea,select{background:var(--bg)}
     article(slug) {
       const a = arts.find(x => x.slug === slug);
       if (!a) return views.introuvable();
+      const vtop = a.couverture ? (a.videos || []).find(v => v && v.src && v.poster === a.couverture) : null;
+      const vfile = v => `<figure class="cover"><video controls playsinline preload="none" src="${esc(v.src)}"${v.poster ? ` poster="${esc(v.poster)}"` : ''} style="width:100%;max-height:80vh;border-radius:16px;display:block;background:#000"></video>${v.legende ? `<figcaption style="font-size:14px;color:var(--mute);margin-top:6px">${esc(v.legende)}</figcaption>` : ''}</figure>`;
       const corps = a.html ? `<div class="redac-txt">${sane(a.html)}</div>` : (a.corps || []).map(b => b.h ? `<h2>${esc(b.h)}</h2>` : b.ul ? `<ul>${b.ul.map(i => `<li>${esc(i)}</li>`).join('')}</ul>` : `<p>${esc(b.p)}</p>`).join('');
       const imgs = (a.images || []).filter(i => i && i.src);
       const fig = (i, cls) => `<figure${cls ? ` class="${cls}"` : ''}><a href="${esc(i.src)}" target="_blank" rel="noopener"><img src="${esc(i.src)}" alt="${esc(i.legende || a.titre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></a>${i.legende ? `<figcaption>${esc(i.legende)}</figcaption>` : ''}</figure>`;
@@ -728,7 +730,7 @@ input,textarea,select{background:var(--bg)}
       return `<article class="article"><div class="wrap">
         ${kick(a)}
         <h1>${esc(a.titre)}</h1><p class="chapo">${esc(a.chapo)}</p>${a._fr ? `<p class="fr-only">${t("Cet article n'est disponible qu'en français pour le moment.")}</p>` : ''}
-        <div class="tools-row"><div class="by"><img src="${a.contrib ? 'images/redacteur.svg' : 'images/logo-icone.svg'}" alt=""><span>${t('Par')} <strong>${a.contrib ? esc(a.auteur) : 'Julien « Lesnox » Boisseau'}</strong>${a.contrib ? ` <span class="redac-badge">${t('Rédacteur invité')}</span>` : ''}</span><span>· ${fdate(a.date)}</span><span>· ${lecture(a)} ${t('min de lecture')}</span></div><button class="btn share" id="share" type="button">${t('Partager')}</button></div>${a.couverture ? `<figure class="cover"${imgs.length ? ' hidden data-fallback' : ''}><img src="${esc(a.couverture)}" alt=""></figure>` : ''}${head}${extra}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: t('Voir le test en vidéo') }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}${gal}${(a.videos || []).length ? `<h2>${t('En vidéo')}</h2>` : ''}${(a.videos || []).filter(v => v && ytId(v.youtube)).map(v => `<figure class="cover">${framed ? vcard({ id: v.youtube, titre: v.legende || a.titre }) : embed('https://www.youtube-nocookie.com/embed/' + v.youtube, v.legende || a.titre)}${v.legende ? `<figcaption style="font-size:14px;color:var(--mute);margin-top:6px">${esc(v.legende)}</figcaption>` : ''}</figure>`).join('')}${(a.videos || []).filter(v => v && v.src && !ytId(v.youtube)).map(v => `<figure class="cover"><video controls playsinline preload="none" src="${esc(v.src)}"${v.poster ? ` poster="${esc(v.poster)}"` : ''} style="width:100%;max-height:80vh;border-radius:16px;display:block;background:#000"></video>${v.legende ? `<figcaption style="font-size:14px;color:var(--mute);margin-top:6px">${esc(v.legende)}</figcaption>` : ''}</figure>`).join('')}
+        <div class="tools-row"><div class="by"><img src="${a.contrib ? 'images/redacteur.svg' : 'images/logo-icone.svg'}" alt=""><span>${t('Par')} <strong>${a.contrib ? esc(a.auteur) : 'Julien « Lesnox » Boisseau'}</strong>${a.contrib ? ` <span class="redac-badge">${t('Rédacteur invité')}</span>` : ''}</span><span>· ${fdate(a.date)}</span><span>· ${lecture(a)} ${t('min de lecture')}</span></div><button class="btn share" id="share" type="button">${t('Partager')}</button></div>${vtop ? vfile(vtop) : a.couverture ? `<figure class="cover"${imgs.length ? ' hidden data-fallback' : ''}><img src="${esc(a.couverture)}" alt=""></figure>` : ''}${head}${extra}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: t('Voir le test en vidéo') }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}${gal}${(a.videos || []).filter(v => v !== vtop).length ? `<h2>${t('En vidéo')}</h2>` : ''}${(a.videos || []).filter(v => v && ytId(v.youtube)).map(v => `<figure class="cover">${framed ? vcard({ id: v.youtube, titre: v.legende || a.titre }) : embed('https://www.youtube-nocookie.com/embed/' + v.youtube, v.legende || a.titre)}${v.legende ? `<figcaption style="font-size:14px;color:var(--mute);margin-top:6px">${esc(v.legende)}</figcaption>` : ''}</figure>`).join('')}${(a.videos || []).filter(v => v && v.src && !ytId(v.youtube) && v !== vtop).map(vfile).join('')}
         ${a.contrib ? `<div class="box redac-box"><p>${t('Cet article a été écrit par')} <strong>${esc(a.auteur)}</strong>, ${t('membre de la communauté HONOR Insiders France, et relu avant publication.')}</p><a class="btn" href="#rejoindre">${t('Toi aussi, deviens rédacteur')}</a></div>` : ''}
         ${a.source ? `<p class="source">${t('Source')} : <a href="${esc(safeUrl(a.source.url))}" target="_blank" rel="noopener">${esc(a.source.nom)}</a></p>` : ''}
         ${(() => { const r = arts.filter(x => x !== a && (x.type === a.type || x.gamme === a.gamme)).slice(0, 3); return r.length ? `<div class="related"><h2 style="font-size:22px;margin:0 0 18px">${t('À lire aussi')}</h2><div class="grid">${r.map(card).join('')}</div></div>` : ''; })()}

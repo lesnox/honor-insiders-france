@@ -42,6 +42,41 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "voyage-shenzhen-honor-2026-video",
+      "type": "news",
+      "titre": "Mon voyage à Shenzhen avec HONOR, en vidéo",
+      "date": "2026-12-21",
+      "gamme": "Général",
+      "couverture": "videos/voyage-shenzhen/couverture.jpg",
+      "chapo": "Trois minutes pour revivre mon voyage en Chine : la baie de Shenzhen, le gala mondial des créateurs et la fête des noix de cajou, filmés avec mon Magic9 Pro Max.",
+      "corps": [
+        {
+          "p": "Du 15 au 18 décembre, j'étais à Shenzhen à l'invitation de HONOR, avec des fans et des créateurs venus du monde entier. J'ai rassemblé mes meilleurs moments dans un montage rythmé de trois minutes."
+        },
+        {
+          "h": "Au programme"
+        },
+        {
+          "ul": [
+            "L'arrivée à Shenzhen et la découverte de la ville",
+            "Le gala mondial des créateurs HONOR 2026, avec la présentation du partenariat avec ARRI",
+            "La fête des noix de cajou, la grande soirée de la communauté HONOR",
+            "Les coulisses, les rencontres et la grande photo de groupe"
+          ]
+        },
+        {
+          "p": "Toutes les images ont été tournées avec mon Magic9 Pro Max. Pour les détails et les photos, retrouve mes deux reportages dans la rubrique Événements : le gala des créateurs du 16 décembre et la fête des noix de cajou du 17 décembre."
+        }
+      ],
+      "videos": [
+        {
+          "src": "videos/voyage-shenzhen/voyage-shenzhen.mp4",
+          "poster": "videos/voyage-shenzhen/couverture.jpg",
+          "legende": "Mon voyage à Shenzhen avec HONOR, décembre 2026 (montage : Lesnox)"
+        }
+      ]
+    },
+    {
       "slug": "honor-smartphone-ecran-large-6-39-pouces-8000-mah",
       "type": "rumeur",
       "titre": "Un HONOR haut de gamme au format large de 6,39 pouces avec 8 000 mAh au printemps 2027 ?",

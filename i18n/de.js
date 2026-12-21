@@ -278,6 +278,32 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"voyage-shenzhen-honor-2026-video": {
+ "titre": "Meine Reise nach Shenzhen mit HONOR im Video",
+ "chapo": "Drei Minuten, um meine China-Reise noch einmal zu erleben: die Bucht von Shenzhen, die globale Creator-Gala und das Cashew-Fest, gefilmt mit meinem Magic9 Pro Max.",
+ "corps": [
+  {
+   "p": "Vom 15. bis 18. Dezember war ich auf Einladung von HONOR in Shenzhen, zusammen mit Fans und Creators aus aller Welt. Meine besten Momente habe ich in einem schnellen Drei-Minuten-Schnitt zusammengefasst."
+  },
+  {
+   "h": "Das erwartet dich"
+  },
+  {
+   "ul": [
+    "Die Ankunft in Shenzhen und die Entdeckung der Stadt",
+    "Die globale HONOR Creator-Gala 2026 mit der Vorstellung der Partnerschaft mit ARRI",
+    "Das Cashew-Fest, der große Abend der HONOR-Community",
+    "Hinter den Kulissen, die Begegnungen und das große Gruppenfoto"
+   ]
+  },
+  {
+   "p": "Alle Aufnahmen entstanden mit meinem Magic9 Pro Max. Details und Fotos findest du in meinen beiden Reportagen in der Rubrik Events: die Creator-Gala am 16. Dezember und das Cashew-Fest am 17. Dezember."
+  }
+ ],
+ "videos": [
+  "Meine Reise nach Shenzhen mit HONOR, Dezember 2026 (Schnitt: Lesnox)"
+ ]
+},
 "honor-smartphone-ecran-large-6-39-pouces-8000-mah": {
  "titre": "Ein HONOR-Oberklassehandy im Breitformat mit 6,39 Zoll und 8.000 mAh im Frühjahr 2027?",
  "chapo": "Zwei chinesische Leaker beschreiben ein kompaktes, aber ungewöhnlich breites HONOR-Smartphone mit Snapdragon-Spitzenchip, großem Akku und Dreifachkamera mit 200-MP-Sensor. Bisher handelt es sich nur um einen Prototyp.",
