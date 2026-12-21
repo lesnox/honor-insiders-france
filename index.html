@@ -226,6 +226,15 @@ html.mode-fuite #app h1{animation:glitch 1.8s infinite}
 .battery big{font-size:clamp(38px,8vw,72px);color:#a7f070}
 html.mode-eco body{filter:grayscale(1) brightness(.85);transition:filter 1s}
 @media(prefers-reduced-motion:reduce){html.mode-futur .fx-grid::after,html.mode-futur #app h1,html.mode-fuite #app h1,html.mode-retro .retro-bar span{animation:none}}
+/* Secret Magic V7 : le site se déplie */
+.secret .evt{display:inline-block;vertical-align:middle;margin-left:6px;font:700 11px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#2449f0;color:#fff;border-radius:99px;padding:5px 8px}
+.fold{position:fixed;inset:0;z-index:270;display:flex;perspective:1600px;pointer-events:none}
+.fold>div{flex:1;background:linear-gradient(135deg,#0b0d12,#1b2340);display:flex;align-items:center;color:#fff;font:800 clamp(34px,7vw,96px)/1 Inter,system-ui,sans-serif;letter-spacing:-.02em;transition:transform 2.2s cubic-bezier(.65,0,.25,1),opacity 2.2s;backface-visibility:hidden}
+.fold-l{justify-content:flex-end;padding-right:2vw;transform-origin:left center;border-right:1px solid rgba(255,255,255,.25)}
+.fold-r{justify-content:flex-start;padding-left:2vw;transform-origin:right center;color:#9fb4ff !important}
+.fold.open .fold-l{transform:rotateY(-110deg);opacity:.2}.fold.open .fold-r{transform:rotateY(110deg);opacity:.2}
+html.mode-crease body::after{content:"";position:fixed;top:0;bottom:0;left:50%;width:22px;margin-left:-11px;z-index:230;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(0,0,0,.18) 45%,rgba(255,255,255,.35) 50%,rgba(0,0,0,.18) 55%,transparent);animation:creasefade 5s forwards}
+@keyframes creasefade{0%{opacity:1}80%{opacity:1}100%{opacity:0}}
 /* Diaporama animé */
 
 .show{position:relative;margin:24px 0 8px;border-radius:16px;overflow:hidden;background:#0b0d12;aspect-ratio:4/3;max-height:78vh;user-select:none;touch-action:pan-y}
@@ -525,9 +534,9 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211143"><\/script>');</script>
-<script src="contenu.js?v=202612211143"></script>
-<script src="lettres.js?v=202612211143"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612211202"><\/script>');</script>
+<script src="contenu.js?v=202612211202"></script>
+<script src="lettres.js?v=202612211202"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -938,10 +947,11 @@ input,textarea,select{background:var(--bg)}
     { id: 'cajou', ic: '🥜', nom: 'Pluie de cajous', enigme: "Comment s'appellent les fans de HONOR en Chine ? Tape leur surnom." },
     { id: 'tele', ic: '🔭', nom: 'Téléobjectif 500 mm', enigme: "Le « canon géant » voit très loin : tape sa focale, unité comprise." },
     { id: 'fuite', ic: '🕵️', nom: 'Fuite confidentielle', enigme: "Le leaker le plus suivi de Weibo tient en trois initiales. Tape-les." },
-    { id: 'power', ic: '🔋', nom: 'Mode Power', enigme: "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace." }
+    { id: 'power', ic: '🔋', nom: 'Mode Power', enigme: "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace." },
+    { id: 'v7', ic: '📖', nom: 'Mode pliant', event: 'Spécial Magic V7', enigme: "Le prochain pliant de HONOR est attendu en mars 2027 en Chine. Tape son nom complet, sans espace." }
   ];
   const CODES = { '2013': 'retro', arri: 'futur', cajou: 'cajou', cajous: 'cajou', cashew: 'cajou', cashews: 'cajou', kaschu: 'cajou', cashewkerne: 'cajou', anacardo: 'cajou', anacardos: 'cajou', '腰果': 'cajou',
-    '500mm': 'tele', g500: 'tele', dcs: 'fuite', digitalchatstation: 'fuite', '数码闲聊站': 'fuite', '14000': 'power', '14000mah': 'power' };
+    '500mm': 'tele', g500: 'tele', dcs: 'fuite', digitalchatstation: 'fuite', '数码闲聊站': 'fuite', '14000': 'power', '14000mah': 'power', magicv7: 'v7', honormagicv7: 'v7' };
   const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\s.,'’\-]/g, '');
   const trouves = () => { try { return JSON.parse(localStorage.getItem('secrets') || '[]'); } catch (e) { return []; } };
   function marquer(id) {
@@ -997,6 +1007,13 @@ input,textarea,select{background:var(--bg)}
     fuite() { quitter(); document.documentElement.classList.add('mode-fuite');
       const s = document.createElement('div'); s.className = 'stamp'; s.innerHTML = `${t('CONFIDENTIEL')}<small>${t('FUITE · NE PAS DIFFUSER')}</small>`; document.body.appendChild(s);
       boutonQuitter('Fuite confidentielle'); },
+    v7() {
+      if (reduce) { toast('Magic V7'); return; }
+      const d = document.createElement('div'); d.className = 'fold'; d.setAttribute('aria-hidden', 'true');
+      d.innerHTML = '<div class="fold-l"><span>HONOR</span></div><div class="fold-r"><span>Magic V7</span></div>';
+      document.body.appendChild(d); requestAnimationFrame(() => requestAnimationFrame(() => d.classList.add('open')));
+      setTimeout(() => { d.remove(); document.documentElement.classList.add('mode-crease'); setTimeout(() => document.documentElement.classList.remove('mode-crease'), 5000); }, 2600);
+    },
     power() {
       const b = document.createElement('div'); b.className = 'battery'; b.setAttribute('role', 'status');
       b.innerHTML = `<div class="cell"><i></i></div><big>14 000 mAh</big><span>${t('Une semaine sans recharger ? Passage en mode économie d’énergie…')}</span>`;
@@ -1016,9 +1033,10 @@ input,textarea,select{background:var(--bg)}
     buf = (buf + e.key.toLowerCase()).slice(-24); const nb = norm(buf);
     for (const c in CODES) if (nb.endsWith(norm(c))) { buf = ''; declencher(CODES[c]); break; }
   });
-  let dernier = '';
-  document.addEventListener('input', e => { if (e.target.type !== 'search') return; const v = norm(e.target.value);
-    if (CODES[v] && v !== dernier) { dernier = v; declencher(CODES[v]); } else if (!CODES[v]) dernier = ''; });
+  document.addEventListener('submit', e => { if (e.target.id !== 'answer-form') return; e.preventDefault();
+    const inp = document.getElementById('answer'), out = document.getElementById('answer-msg'), v = norm(inp.value);
+    if (CODES[v]) { inp.value = ''; out.textContent = ''; declencher(CODES[v]); }
+    else { out.textContent = t('Ce n’est pas ça… essaie encore !'); inp.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-8px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(0)' }], { duration: 300 }); } });
   // 2) Sept touches rapides sur le logo
   let taps = [];
   document.querySelector('.logo')?.addEventListener('click', () => { const n = Date.now(); taps = taps.filter(x => n - x < 4000); taps.push(n);
@@ -1028,11 +1046,13 @@ input,textarea,select{background:var(--bg)}
   views.secrets = function () {
     const f = trouves(), pct = Math.round(f.length / SECRETS.length * 100);
     return `<div class="page"><div class="wrap"><h1>${t('Chasse aux secrets')}</h1>
-      <p class="chapo">${t('Sept secrets se cachent sur ce site, tous liés à HONOR et à son actu. Résous les énigmes : chaque réponse se tape au clavier, n’importe où sur le site, ou dans la recherche sur téléphone.')}</p>
+      <p class="chapo">${t('Des secrets se cachent sur ce site, tous liés à HONOR et à son actu, et un nouveau arrive à chaque grand événement. Résous les énigmes : tape ta réponse dans le champ ci-dessous, ou directement au clavier, n’importe où sur le site.')}</p>
       <div class="progress-s"><i style="width:${pct}%"></i></div><p style="margin:0;color:var(--mute)">${f.length}/${SECRETS.length} ${t('secrets trouvés')}${f.length === SECRETS.length ? ' · ' + t('Bravo, vrai Insider !') : ''}</p>
       <div class="secrets-list">${SECRETS.map(s => { const ok = f.includes(s.id);
-        return `<div class="secret${ok ? ' ok' : ''}"><span class="ic">${ok ? s.ic : '🔒'}</span><div><h3>${ok ? esc(t(s.nom)) : t('Secret n°') + (SECRETS.indexOf(s) + 1)}</h3><p>${esc(t(s.enigme))}</p>${ok ? `<button class="btn" type="button" data-rejouer="${s.id}">${t('Rejouer')}</button>` : ''}</div></div>`; }).join('')}</div>
-      <p><a class="btn" href="#recherche">${t('Essayer une réponse')}</a> ${f.length ? `<button class="btn" type="button" id="reset-secrets" style="background:var(--soft);color:var(--ink)">${t('Tout recommencer')}</button>` : ''}</p>
+        return `<div class="secret${ok ? ' ok' : ''}"><span class="ic">${ok ? s.ic : '🔒'}</span><div><h3>${ok ? esc(t(s.nom)) : t('Secret n°') + (SECRETS.indexOf(s) + 1)}${s.event ? ` <span class="evt">${esc(t(s.event))}</span>` : ''}</h3><p>${esc(t(s.enigme))}</p>${ok ? `<button class="btn" type="button" data-rejouer="${s.id}">${t('Rejouer')}</button>` : ''}</div></div>`; }).join('')}</div>
+      <form id="answer-form" class="filter" style="gap:10px;flex-wrap:wrap" autocomplete="off"><input id="answer" type="text" placeholder="${t('Ta réponse')}" aria-label="${t('Ta réponse')}" style="max-width:360px" enterkeyhint="done"><button class="btn" type="submit">${t('Valider')}</button></form>
+      <p id="answer-msg" role="status" style="min-height:1.4em;color:#d0021b;margin:6px 0 0"></p>
+      <p>${f.length ? `<button class="btn" type="button" id="reset-secrets" style="background:var(--soft);color:var(--ink)">${t('Tout recommencer')}</button>` : ''}</p>
     </div></div>`;
   };
   document.addEventListener('click', e => { const r = e.target.closest('[data-rejouer]'); if (r) { EFFETS[r.dataset.rejouer](); return; }
