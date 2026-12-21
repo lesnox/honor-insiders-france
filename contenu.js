@@ -42,6 +42,85 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "pourquoi-media-de-fans-honor-insiders-france",
+      "type": "news",
+      "titre": "Pourquoi j’ai créé un média de fans, et ce que ça m’a appris",
+      "date": "2026-12-21",
+      "gamme": "Général",
+      "couverture": "images/media-fans/couverture.jpg",
+      "chapo": "Construire un site fiable, multilingue et ouvert à la communauté, autour d’une marque que j’aime.",
+      "corps": [
+        {
+          "p": "Tout est parti d’un constat simple. En suivant HONOR pour mes vidéos, je passais mes soirées à croiser des fuites venues de Weibo, des certifications chinoises et des sites anglophones. Les infos existaient, mais elles étaient dispersées, souvent traduites à la va-vite, et rarement hiérarchisées. Un fan francophone n’avait aucun moyen simple de savoir si une rumeur était sérieuse."
+        },
+        {
+          "p": "J’ai donc créé HONOR Insiders France, avec une règle de départ : ne jamais publier une info sans dire ce qu’elle vaut."
+        },
+        {
+          "h": "1. La fiabilité avant la vitesse"
+        },
+        {
+          "img": "images/media-fans/fiabilite.jpg",
+          "legende": "Chaque rumeur porte un indice de fiabilité de 1 à 5."
+        },
+        {
+          "p": "Chaque rumeur publiée porte un indice de 1 à 5. Un « bruit isolé » vaut 1, une certification officielle vaut 4, un teaser de la marque vaut 5. La source est toujours citée, et quand une rumeur se confirme ou se dément, l’article est mis à jour. C’est une discipline de journaliste appliquée à un sujet de passionné : elle rend le site plus lent qu’un compte de leaks, mais elle le rend digne de confiance."
+        },
+        {
+          "h": "2. Automatiser ce qui peut l’être"
+        },
+        {
+          "img": "images/media-fans/automatiser.jpg",
+          "legende": "La veille du matin, la lettre et les traductions tournent seules ; la ligne éditoriale reste la mienne."
+        },
+        {
+          "p": "Une veille quotidienne, une newsletter toutes les deux semaines, des traductions en quatre langues : seul, ce rythme est impossible à tenir à la main. J’ai donc automatisé la veille du matin, la préparation de la lettre et les traductions, en gardant la main sur la ligne éditoriale et sur ce qui est publié."
+        },
+        {
+          "h": "3. Penser international dès le départ"
+        },
+        {
+          "img": "images/media-fans/international.jpg",
+          "legende": "Le site en français et en chinois simplifié, parmi cinq langues."
+        },
+        {
+          "p": "HONOR est une marque chinoise très suivie en Europe. Le site existe en français, anglais, allemand, espagnol et chinois simplifié. Il s’installe sur un téléphone comme une application, et fonctionne en mode jour comme en mode nuit."
+        },
+        {
+          "h": "4. Raconter, pas seulement informer"
+        },
+        {
+          "img": "images/media-fans/raconter.jpg",
+          "legende": "Mon voyage à Shenzhen, décembre 2026."
+        },
+        {
+          "p": "En décembre, j’étais à Shenzhen pour le gala mondial des créateurs HONOR et la fête de la communauté. Les reportages, photos et vidéos de ce voyage sont sur le site. C’est ce qui distingue un média de fans d’un simple agrégateur : quelqu’un qui était là, et qui raconte."
+        },
+        {
+          "h": "5. Ouvrir la porte à la communauté"
+        },
+        {
+          "img": "images/media-fans/communaute.jpg",
+          "legende": "La page « Devenir rédacteur »."
+        },
+        {
+          "p": "Un site de fans ne devrait pas être l’affaire d’une seule personne. D’autres passionnés peuvent maintenant proposer leur candidature et publier leurs articles dans un éditeur simple, après une relecture et dans le respect d’une charte : sources citées, photos dont on a les droits, transparence sur les produits prêtés."
+        },
+        {
+          "h": "Ce que j’en retiens"
+        },
+        {
+          "p": "Un projet de passionné gagne à être traité avec la rigueur d’un projet professionnel : une ligne éditoriale claire, des règles écrites, des outils qui travaillent pour soi, et une communauté qu’on implique. C’est vrai pour un site de fans, et ça l’est pour beaucoup d’autres projets."
+        },
+        {
+          "p": "Le site est à découvrir sur honor-insiders.com. Je serais ravi d’avoir vos retours, et si vous connaissez des passionnés de tech qui aiment écrire, la porte est ouverte."
+        },
+        {
+          "p": "HONOR Insiders France est un site de fans indépendant, non affilié à HONOR."
+        }
+      ]
+    },
+    {
       "slug": "voyage-shenzhen-honor-2026-video",
       "une": true,
       "type": "news",

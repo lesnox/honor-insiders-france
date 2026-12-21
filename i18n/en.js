@@ -278,6 +278,80 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"pourquoi-media-de-fans-honor-insiders-france": {
+ "titre": "Why I created a fan media outlet, and what it taught me",
+ "chapo": "Building a reliable, multilingual site open to the community, around a brand I love.",
+ "corps": [
+  {
+   "p": "It all started with a simple observation. Following HONOR for my videos, I spent my evenings cross-checking leaks from Weibo, Chinese certifications and English-language sites. The information existed, but it was scattered, often hastily translated and rarely ranked. A French-speaking fan had no easy way to know whether a rumour was serious."
+  },
+  {
+   "p": "So I created HONOR Insiders France, with one founding rule: never publish a piece of information without saying what it is worth."
+  },
+  {
+   "h": "1. Reliability before speed"
+  },
+  {
+   "img": "images/media-fans/fiabilite.jpg",
+   "legende": "Every rumour carries a reliability score from 1 to 5."
+  },
+  {
+   "p": "Every published rumour carries a score from 1 to 5. “Isolated noise” is worth 1, an official certification 4, a brand teaser 5. The source is always cited, and when a rumour is confirmed or denied, the article is updated. It is a journalist’s discipline applied to a fan’s subject: it makes the site slower than a leaks account, but it makes it trustworthy."
+  },
+  {
+   "h": "2. Automate whatever can be automated"
+  },
+  {
+   "img": "images/media-fans/automatiser.jpg",
+   "legende": "The morning watch, the newsletter and the translations run on their own; the editorial line stays mine."
+  },
+  {
+   "p": "A daily watch, a newsletter every two weeks, translations into four languages: alone, that pace is impossible to keep by hand. So I automated the morning watch, the preparation of the newsletter and the translations, while keeping control of the editorial line and of what gets published."
+  },
+  {
+   "h": "3. Think international from the start"
+  },
+  {
+   "img": "images/media-fans/international.jpg",
+   "legende": "The site in French and Simplified Chinese, among five languages."
+  },
+  {
+   "p": "HONOR is a Chinese brand with a large following in Europe. The site exists in French, English, German, Spanish and Simplified Chinese. It installs on a phone like an app, and works in both light and dark mode."
+  },
+  {
+   "h": "4. Tell stories, not just inform"
+  },
+  {
+   "img": "images/media-fans/raconter.jpg",
+   "legende": "My trip to Shenzhen, December 2026."
+  },
+  {
+   "p": "In December, I was in Shenzhen for the HONOR global creators’ gala and the community celebration. The reports, photos and videos from that trip are on the site. That is what sets a fan media outlet apart from a mere aggregator: someone who was there, and tells the story."
+  },
+  {
+   "h": "5. Open the door to the community"
+  },
+  {
+   "img": "images/media-fans/communaute.jpg",
+   "legende": "The “Become a writer” page."
+  },
+  {
+   "p": "A fan site should not be one person’s business. Other enthusiasts can now apply and publish their own articles in a simple editor, after proofreading and in line with a charter: sources cited, photos they have the rights to, transparency about loaned products."
+  },
+  {
+   "h": "What I take away from it"
+  },
+  {
+   "p": "A passion project gains from being treated with the rigour of a professional one: a clear editorial line, written rules, tools that work for you, and a community you involve. That is true for a fan site, and for many other projects too."
+  },
+  {
+   "p": "Discover the site at honor-insiders.com. I would love to hear your feedback, and if you know tech enthusiasts who like to write, the door is open."
+  },
+  {
+   "p": "HONOR Insiders France is an independent fan site, not affiliated with HONOR."
+  }
+ ]
+},
 "voyage-shenzhen-honor-2026-video": {
  "titre": "My trip to Shenzhen with HONOR, on video",
  "chapo": "Three minutes to relive my trip to China: Shenzhen Bay, the global creators' gala and the cashew festival, filmed with my Magic9 Pro Max.",

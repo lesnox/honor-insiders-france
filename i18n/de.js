@@ -278,6 +278,80 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"pourquoi-media-de-fans-honor-insiders-france": {
+ "titre": "Warum ich ein Fan-Medium gegründet habe und was ich dabei gelernt habe",
+ "chapo": "Eine verlässliche, mehrsprachige und für die Community offene Seite rund um eine Marke, die ich liebe.",
+ "corps": [
+  {
+   "p": "Alles begann mit einer einfachen Feststellung. Als ich HONOR für meine Videos verfolgte, verbrachte ich meine Abende damit, Leaks von Weibo, chinesische Zertifizierungen und englischsprachige Seiten abzugleichen. Die Infos gab es, aber sie waren verstreut, oft hastig übersetzt und selten eingeordnet. Ein französischsprachiger Fan hatte keine einfache Möglichkeit zu erkennen, ob ein Gerücht ernst zu nehmen war."
+  },
+  {
+   "p": "Also gründete ich HONOR Insiders France, mit einer Grundregel: nie eine Info veröffentlichen, ohne zu sagen, was sie wert ist."
+  },
+  {
+   "h": "1. Verlässlichkeit vor Tempo"
+  },
+  {
+   "img": "images/media-fans/fiabilite.jpg",
+   "legende": "Jedes Gerücht trägt einen Zuverlässigkeitsindex von 1 bis 5."
+  },
+  {
+   "p": "Jedes veröffentlichte Gerücht trägt einen Index von 1 bis 5. Ein „isoliertes Rauschen“ ist 1 wert, eine offizielle Zertifizierung 4, ein Teaser der Marke 5. Die Quelle wird immer genannt, und wenn sich ein Gerücht bestätigt oder als falsch erweist, wird der Artikel aktualisiert. Es ist journalistische Disziplin für ein Fan-Thema: Sie macht die Seite langsamer als einen Leak-Account, aber vertrauenswürdig."
+  },
+  {
+   "h": "2. Automatisieren, was sich automatisieren lässt"
+  },
+  {
+   "img": "images/media-fans/automatiser.jpg",
+   "legende": "Morgendliche Recherche, Newsletter und Übersetzungen laufen von selbst; die redaktionelle Linie bleibt meine."
+  },
+  {
+   "p": "Tägliche Recherche, ein Newsletter alle zwei Wochen, Übersetzungen in vier Sprachen: Allein ist dieses Tempo von Hand nicht zu halten. Deshalb habe ich die morgendliche Recherche, die Vorbereitung des Newsletters und die Übersetzungen automatisiert und behalte dabei die Kontrolle über die redaktionelle Linie und das, was veröffentlicht wird."
+  },
+  {
+   "h": "3. Von Anfang an international denken"
+  },
+  {
+   "img": "images/media-fans/international.jpg",
+   "legende": "Die Seite auf Französisch und vereinfachtem Chinesisch, unter fünf Sprachen."
+  },
+  {
+   "p": "HONOR ist eine chinesische Marke mit vielen Fans in Europa. Die Seite gibt es auf Französisch, Englisch, Deutsch, Spanisch und vereinfachtem Chinesisch. Sie lässt sich wie eine App auf dem Smartphone installieren und funktioniert im hellen wie im dunklen Modus."
+  },
+  {
+   "h": "4. Erzählen, nicht nur informieren"
+  },
+  {
+   "img": "images/media-fans/raconter.jpg",
+   "legende": "Meine Reise nach Shenzhen, Dezember 2026."
+  },
+  {
+   "p": "Im Dezember war ich in Shenzhen bei der globalen HONOR-Creator-Gala und dem Fest der Community. Die Reportagen, Fotos und Videos dieser Reise sind auf der Seite. Das unterscheidet ein Fan-Medium von einem bloßen Aggregator: jemand, der dabei war und erzählt."
+  },
+  {
+   "h": "5. Die Tür für die Community öffnen"
+  },
+  {
+   "img": "images/media-fans/communaute.jpg",
+   "legende": "Die Seite „Autor werden“."
+  },
+  {
+   "p": "Eine Fanseite sollte nicht die Sache einer einzigen Person sein. Andere Fans können sich jetzt bewerben und ihre Artikel in einem einfachen Editor veröffentlichen, nach einer Prüfung und im Rahmen einer Charta: Quellen genannt, Fotos mit Rechten, Transparenz bei geliehenen Produkten."
+  },
+  {
+   "h": "Was ich daraus mitnehme"
+  },
+  {
+   "p": "Ein Herzensprojekt gewinnt, wenn man es mit der Sorgfalt eines professionellen Projekts behandelt: eine klare redaktionelle Linie, schriftliche Regeln, Werkzeuge, die für einen arbeiten, und eine Community, die man einbindet. Das gilt für eine Fanseite und für viele andere Projekte."
+  },
+  {
+   "p": "Entdecke die Seite auf honor-insiders.com. Ich freue mich über eure Rückmeldungen, und wenn ihr Technikfans kennt, die gern schreiben: Die Tür steht offen."
+  },
+  {
+   "p": "HONOR Insiders France ist eine unabhängige Fanseite und nicht mit HONOR verbunden."
+  }
+ ]
+},
 "voyage-shenzhen-honor-2026-video": {
  "titre": "Meine Reise nach Shenzhen mit HONOR im Video",
  "chapo": "Drei Minuten, um meine China-Reise noch einmal zu erleben: die Bucht von Shenzhen, die globale Creator-Gala und das Cashew-Fest, gefilmt mit meinem Magic9 Pro Max.",

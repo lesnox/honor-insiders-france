@@ -278,6 +278,80 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"pourquoi-media-de-fans-honor-insiders-france": {
+ "titre": "Por qué creé un medio de fans, y lo que me ha enseñado",
+ "chapo": "Construir un sitio fiable, multilingüe y abierto a la comunidad, en torno a una marca que me encanta.",
+ "corps": [
+  {
+   "p": "Todo empezó con una constatación sencilla. Siguiendo a HONOR para mis vídeos, pasaba las tardes cruzando filtraciones de Weibo, certificaciones chinas y webs en inglés. La información existía, pero estaba dispersa, a menudo traducida deprisa y rara vez jerarquizada. Un fan francófono no tenía una forma sencilla de saber si un rumor era serio."
+  },
+  {
+   "p": "Así que creé HONOR Insiders France, con una regla de partida: no publicar nunca una información sin decir lo que vale."
+  },
+  {
+   "h": "1. La fiabilidad antes que la rapidez"
+  },
+  {
+   "img": "images/media-fans/fiabilite.jpg",
+   "legende": "Cada rumor lleva un índice de fiabilidad de 1 a 5."
+  },
+  {
+   "p": "Cada rumor publicado lleva un índice de 1 a 5. Un «ruido aislado» vale 1, una certificación oficial 4, un teaser de la marca 5. La fuente siempre se cita y, cuando un rumor se confirma o se desmiente, el artículo se actualiza. Es una disciplina de periodista aplicada a un tema de aficionado: hace el sitio más lento que una cuenta de filtraciones, pero lo hace digno de confianza."
+  },
+  {
+   "h": "2. Automatizar lo que se pueda"
+  },
+  {
+   "img": "images/media-fans/automatiser.jpg",
+   "legende": "La vigilancia matinal, el boletín y las traducciones funcionan solos; la línea editorial sigue siendo mía."
+  },
+  {
+   "p": "Una vigilancia diaria, un boletín cada dos semanas, traducciones a cuatro idiomas: solo, ese ritmo es imposible de mantener a mano. Por eso automaticé la vigilancia de la mañana, la preparación del boletín y las traducciones, manteniendo el control de la línea editorial y de lo que se publica."
+  },
+  {
+   "h": "3. Pensar en internacional desde el principio"
+  },
+  {
+   "img": "images/media-fans/international.jpg",
+   "legende": "El sitio en francés y en chino simplificado, entre cinco idiomas."
+  },
+  {
+   "p": "HONOR es una marca china muy seguida en Europa. El sitio existe en francés, inglés, alemán, español y chino simplificado. Se instala en el móvil como una aplicación y funciona tanto en modo claro como en modo oscuro."
+  },
+  {
+   "h": "4. Contar, no solo informar"
+  },
+  {
+   "img": "images/media-fans/raconter.jpg",
+   "legende": "Mi viaje a Shenzhen, diciembre de 2026."
+  },
+  {
+   "p": "En diciembre estuve en Shenzhen para la gala mundial de creadores de HONOR y la fiesta de la comunidad. Los reportajes, fotos y vídeos de ese viaje están en el sitio. Eso es lo que distingue a un medio de fans de un simple agregador: alguien que estuvo allí y lo cuenta."
+  },
+  {
+   "h": "5. Abrir la puerta a la comunidad"
+  },
+  {
+   "img": "images/media-fans/communaute.jpg",
+   "legende": "La página «Hazte redactor»."
+  },
+  {
+   "p": "Un sitio de fans no debería ser cosa de una sola persona. Otros aficionados ya pueden presentar su candidatura y publicar sus artículos en un editor sencillo, tras una revisión y respetando una carta: fuentes citadas, fotos con derechos, transparencia sobre los productos prestados."
+  },
+  {
+   "h": "Lo que me llevo"
+  },
+  {
+   "p": "Un proyecto de aficionado gana si se trata con el rigor de un proyecto profesional: una línea editorial clara, reglas escritas, herramientas que trabajan por ti y una comunidad implicada. Vale para un sitio de fans y para muchos otros proyectos."
+  },
+  {
+   "p": "Descubre el sitio en honor-insiders.com. Me encantará conocer vuestras opiniones y, si conocéis a aficionados a la tecnología a los que les guste escribir, la puerta está abierta."
+  },
+  {
+   "p": "HONOR Insiders France es un sitio de fans independiente, no afiliado a HONOR."
+  }
+ ]
+},
 "voyage-shenzhen-honor-2026-video": {
  "titre": "Mi viaje a Shenzhen con HONOR, en vídeo",
  "chapo": "Tres minutos para revivir mi viaje a China: la bahía de Shenzhen, la gala mundial de creadores y la fiesta de los anacardos, grabados con mi Magic9 Pro Max.",
