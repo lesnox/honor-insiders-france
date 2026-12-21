@@ -29,6 +29,8 @@ async function api(chemin, params) {
     const r = await fetch(url, { headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' } });
     if (r.status === 429) { await pause(1500); continue; }
     const texte = await r.text();
+    // GoatCounter répond 404 « not found » quand la période ne contient encore aucune visite.
+    if (r.status === 404) { console.warn(`${chemin} : 404 (${texte.slice(0, 100)}) pour ${params.start} → ${params.end}, période considérée comme vide`); await pause(300); return { vide: true }; }
     if (!r.ok) throw new Error(`${chemin} : HTTP ${r.status} ${texte.slice(0, 300)}`);
     await pause(300);
     return JSON.parse(texte);
@@ -37,8 +39,9 @@ async function api(chemin, params) {
 }
 
 async function periode(a, b) {
-  const p = { start: jour(a), end: jour(plus(b, -1)) };
-  const out = { debut: p.start, fin: p.end };
+  // Horodatages RFC 3339 arrondis à l'heure, comme le demande l'API (fin = lundi suivant 00:00 UTC).
+  const p = { start: a.toISOString().slice(0, 13) + ':00:00Z', end: b.toISOString().slice(0, 13) + ':00:00Z' };
+  const out = { debut: jour(a), fin: jour(plus(b, -1)) };
   out.total = await api('stats/total', p);
   out.pages = await api('stats/hits', { ...p, limit: 50 });
   for (const k of ['toprefs', 'locations', 'languages', 'browsers', 'systems', 'sizes', 'campaigns']) {

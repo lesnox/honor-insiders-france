@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: '17 5 * * 1'
   workflow_dispatch:
+    inputs:
+      lundi:
+        description: "Lundi de la semaine à récupérer (AAAA-MM-JJ). Vide = la semaine écoulée."
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -26,10 +31,11 @@ jobs:
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
           GOATCOUNTER_SITE: https://honor-insiders.goatcounter.com
+          LUNDI: ${{ github.event.inputs.lundi }}
         run: |
           if [ -z "$GOATCOUNTER_TOKEN" ]; then echo "Secret GOATCOUNTER_TOKEN absent : ajoute-le dans Settings > Secrets and variables > Actions."; exit 1; fi
           mkdir -p /tmp/stats
-          node outils/statistiques.mjs /tmp/stats
+          node outils/statistiques.mjs /tmp/stats "$LUNDI"
       - name: Ranger le fichier dans la branche statistiques
         run: |
           git config user.name "github-actions[bot]"
