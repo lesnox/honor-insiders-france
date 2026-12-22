@@ -576,11 +576,11 @@ articles: {
  "source": "Weibo (小绵羊说数码)"
 },
 "magic-v7-lancement-chine-mondial-2027": {
-  "titre": "Magic V7: China launch in March, then global around Q2 2027?",
+  "titre": "Magic V7: China launch in March, then global in June or July 2027?",
   "chapo": "HONOR's next foldable is taking shape: a wide format, a record battery for its class and a two-step schedule, China first in the first half, then international markets.",
   "corps": [
    {
-    "p": "Two leakers now outline the Magic V7's schedule. Digital Chat Station, one of the most reliable in the Chinese market, points to a China launch as early as March 2027, in line with CEO Li Jian's comments about a wide-screen foldable planned for March. On 21 December, leaker @rodent950 added that the global release would follow around mid-2027, in the second quarter."
+    "p": "Two leakers now outline the Magic V7's schedule. Digital Chat Station, one of the most reliable in the Chinese market, points to a China launch as early as March 2027, in line with CEO Li Jian's comments about a wide-screen foldable planned for March. On 20 December, leaker @rodent950 added that the global release would follow in June or July 2027."
    },
    {
     "h": "What's circulating"
@@ -588,7 +588,7 @@ articles: {
    {
     "ul": [
      "China launch in March 2027, in the first half",
-     "International launch around mid-2027, in the second quarter",
+     "International launch in June or July 2027",
      "A wide-format foldable: a large 7.6-inch inner screen and an outer screen of about 5.5 inches",
      "A 7,000 mAh silicon-carbon battery, billed as the largest in its class",
      "A latest-generation Snapdragon chip",
@@ -600,7 +600,7 @@ articles: {
     "h": "Our take"
    },
    {
-    "p": "Score 4 out of 5: the China date comes from Digital Chat Station and matches what HONOR's CEO has hinted, which makes it solid. The global date, however, rests on a single, less-followed leaker: treat Q2 as a trend, not a firm date. As with previous Magic V models, a release in France is likely, but nothing is confirmed."
+    "p": "Score 4 out of 5: the China date comes from Digital Chat Station and matches what HONOR's CEO has hinted, which makes it solid. The global date, however, rests on a single, less-followed leaker: treat June–July as a trend, not a firm date. As with previous Magic V models, a release in France is likely, but nothing is confirmed."
    }
   ],
   "source": "Notebookcheck"

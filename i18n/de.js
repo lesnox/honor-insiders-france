@@ -576,11 +576,11 @@ articles: {
  "source": "Weibo (小绵羊说数码)"
 },
 "magic-v7-lancement-chine-mondial-2027": {
-  "titre": "Magic V7: Marktstart in China im März, weltweit etwa im zweiten Quartal 2027?",
+  "titre": "Magic V7: Marktstart in China im März, weltweit im Juni oder Juli 2027?",
   "chapo": "HONORs nächstes Foldable nimmt Gestalt an: breites Format, ein Rekordakku für seine Klasse und ein Zeitplan in zwei Schritten – zuerst China im ersten Halbjahr, dann international.",
   "corps": [
    {
-    "p": "Zwei Leaker skizzieren nun den Zeitplan des Magic V7. Digital Chat Station, einer der zuverlässigsten auf dem chinesischen Markt, nennt einen Start in China schon im März 2027 – passend zu Aussagen von CEO Li Jian über ein Foldable mit breitem Display für März. Am 21. Dezember ergänzte der Leaker @rodent950, der weltweite Start folge etwa Mitte 2027, also im zweiten Quartal."
+    "p": "Zwei Leaker skizzieren nun den Zeitplan des Magic V7. Digital Chat Station, einer der zuverlässigsten auf dem chinesischen Markt, nennt einen Start in China schon im März 2027 – passend zu Aussagen von CEO Li Jian über ein Foldable mit breitem Display für März. Am 20. Dezember ergänzte der Leaker @rodent950, der weltweite Start folge im Juni oder Juli 2027."
    },
    {
     "h": "Was kursiert"
@@ -588,7 +588,7 @@ articles: {
    {
     "ul": [
      "Marktstart in China im März 2027, im ersten Halbjahr",
-     "Internationaler Start etwa Mitte 2027, im zweiten Quartal",
+     "Internationaler Start im Juni oder Juli 2027",
      "Ein Foldable im Breitformat: großes 7,6-Zoll-Innendisplay und Außendisplay mit etwa 5,5 Zoll",
      "Ein Silizium-Kohlenstoff-Akku mit 7.000 mAh, angeblich der größte seiner Klasse",
      "Ein Snapdragon der neuesten Generation",
@@ -600,7 +600,7 @@ articles: {
     "h": "Unsere Einschätzung"
    },
    {
-    "p": "Index 4 von 5: Das China-Datum stammt von Digital Chat Station und passt zu den Andeutungen des HONOR-CEO, was es belastbar macht. Das weltweite Datum beruht dagegen auf einem einzigen, weniger beachteten Leaker: Das zweite Quartal ist eher eine Tendenz als ein festes Datum. Wie bei den bisherigen Magic-V-Modellen ist ein Start in Frankreich wahrscheinlich, aber nicht bestätigt."
+    "p": "Index 4 von 5: Das China-Datum stammt von Digital Chat Station und passt zu den Andeutungen des HONOR-CEO, was es belastbar macht. Das weltweite Datum beruht dagegen auf einem einzigen, weniger beachteten Leaker: Juni–Juli ist eher eine Tendenz als ein festes Datum. Wie bei den bisherigen Magic-V-Modellen ist ein Start in Frankreich wahrscheinlich, aber nicht bestätigt."
    }
   ],
   "source": "Notebookcheck"

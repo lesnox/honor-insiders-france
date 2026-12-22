@@ -576,11 +576,11 @@ articles: {
  "source": "Weibo (小绵羊说数码)"
 },
 "magic-v7-lancement-chine-mondial-2027": {
-  "titre": "Magic V7: ¿lanzamiento en China en marzo y en todo el mundo hacia el segundo trimestre de 2027?",
+  "titre": "Magic V7: ¿lanzamiento en China en marzo y en todo el mundo en junio o julio de 2027?",
   "chapo": "El próximo plegable de HONOR toma forma: formato ancho, una batería récord en su categoría y un calendario en dos fases, primero China en el primer semestre y después el resto del mundo.",
   "corps": [
    {
-    "p": "Dos filtradores dibujan ya el calendario del Magic V7. Digital Chat Station, uno de los más fiables del mercado chino, apunta a un lanzamiento en China ya en marzo de 2027, en línea con lo que dijo el consejero delegado Li Jian sobre un plegable de pantalla ancha previsto para marzo. Este 21 de diciembre, el filtrador @rodent950 añade que el lanzamiento mundial llegaría hacia mediados de 2027, es decir, en el segundo trimestre."
+    "p": "Dos filtradores dibujan ya el calendario del Magic V7. Digital Chat Station, uno de los más fiables del mercado chino, apunta a un lanzamiento en China ya en marzo de 2027, en línea con lo que dijo el consejero delegado Li Jian sobre un plegable de pantalla ancha previsto para marzo. El 20 de diciembre, el filtrador @rodent950 añadió que el lanzamiento mundial llegaría en junio o julio de 2027."
    },
    {
     "h": "Lo que circula"
@@ -588,7 +588,7 @@ articles: {
    {
     "ul": [
      "Lanzamiento en China en marzo de 2027, en el primer semestre",
-     "Lanzamiento internacional hacia mediados de 2027, en el segundo trimestre",
+     "Lanzamiento internacional en junio o julio de 2027",
      "Un plegable de formato ancho: gran pantalla interior de 7,6 pulgadas y pantalla exterior de unas 5,5 pulgadas",
      "Una batería de silicio-carbono de 7000 mAh, presentada como la mayor de su categoría",
      "Un Snapdragon de última generación",
@@ -600,7 +600,7 @@ articles: {
     "h": "Nuestra opinión"
    },
    {
-    "p": "Índice 4 de 5: la fecha china viene de Digital Chat Station y encaja con lo que dejó entrever el consejero delegado de HONOR, lo que la hace sólida. La fecha mundial, en cambio, se basa en un único filtrador menos seguido: toma el segundo trimestre como una tendencia, no como una fecha firme. Como con los Magic V anteriores, es probable que llegue a Francia, pero nada está confirmado."
+    "p": "Índice 4 de 5: la fecha china viene de Digital Chat Station y encaja con lo que dejó entrever el consejero delegado de HONOR, lo que la hace sólida. La fecha mundial, en cambio, se basa en un único filtrador menos seguido: toma junio-julio como una tendencia, no como una fecha firme. Como con los Magic V anteriores, es probable que llegue a Francia, pero nada está confirmado."
    }
   ],
   "source": "Notebookcheck"

@@ -420,18 +420,18 @@ window.CONTENU = {
     {
       slug: "magic-v7-lancement-chine-mondial-2027",
       type: "rumeur",
-      titre: "Magic V7 : lancement en Chine en mars, puis dans le monde vers le deuxième trimestre 2027 ?",
+      titre: "Magic V7 : lancement en Chine en mars, puis dans le monde en juin-juillet 2027 ?",
       date: "2026-12-21",
       gamme: "Magic V",
       fiabilite: 4,
       statut: "En cours",
       chapo: "Le prochain pliant de HONOR se précise : un format large, une batterie record pour la catégorie, et un calendrier en deux temps, d'abord la Chine au premier semestre, puis l'international.",
       corps: [
-        { p: "Deux leakers dessinent désormais le calendrier du Magic V7. Digital Chat Station, l'un des plus fiables du marché chinois, annonce un lancement en Chine dès mars 2027, ce qui rejoint les propos du PDG Li Jian sur un pliant à écran large prévu pour mars. Ce 21 décembre, le leaker @rodent950 ajoute que la sortie mondiale suivrait vers le milieu de l'année 2027, soit le deuxième trimestre." },
+        { p: "Deux leakers dessinent désormais le calendrier du Magic V7. Digital Chat Station, l'un des plus fiables du marché chinois, annonce un lancement en Chine dès mars 2027, ce qui rejoint les propos du PDG Li Jian sur un pliant à écran large prévu pour mars. Le 20 décembre, le leaker @rodent950 a ajouté que la sortie mondiale suivrait en juin ou juillet 2027." },
         { h: "Ce qui circule" },
         { ul: [
           "Lancement en Chine en mars 2027, au premier semestre",
-          "Lancement international vers le milieu de 2027, au deuxième trimestre",
+          "Lancement international en juin ou juillet 2027",
           "Un pliant au format large : grand écran intérieur de 7,6 pouces et écran extérieur d'environ 5,5 pouces",
           "Une batterie silicium-carbone de 7 000 mAh, présentée comme la plus grande de sa catégorie",
           "Un Snapdragon de dernière génération",
@@ -439,7 +439,7 @@ window.CONTENU = {
           "Un dos au design proche de celui du Magic8 Pro Air"
         ] },
         { h: "Notre avis" },
-        { p: "Indice 4 sur 5 : la date chinoise vient de Digital Chat Station et colle avec ce qu'a laissé entendre le PDG de HONOR, ce qui la rend solide. La date mondiale, elle, repose sur un seul leaker moins suivi : prenez le deuxième trimestre comme une tendance, pas comme une date ferme. Comme les Magic V précédents, une sortie en France est probable, mais rien n'est confirmé." }
+        { p: "Indice 4 sur 5 : la date chinoise vient de Digital Chat Station et colle avec ce qu'a laissé entendre le PDG de HONOR, ce qui la rend solide. La date mondiale, elle, repose sur un seul leaker moins suivi : prenez juin-juillet comme une tendance, pas comme une date ferme. Comme les Magic V précédents, une sortie en France est probable, mais rien n'est confirmé." }
       ],
       source: { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Global-launch-window-leaks-for-new-premium-wide-foldable-with-record-breaking-battery.1484960.0.html" }
     },
