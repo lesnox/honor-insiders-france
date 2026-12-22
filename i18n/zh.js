@@ -278,6 +278,42 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Power 3 的电池有多少 mAh？输入数字，不要空格。"
 },
 articles: {
+"countless-moments-film-communaute-honor": {
+ "titre": "Countless moments：你们的生活、故事与回忆",
+ "chapo": "“Life is made up of countless moments.” 一部 3 分 07 秒的影片，由世界各地荣耀粉丝分享的照片和视频组成。",
+ "corps": [
+  {
+   "p": "🎬 视频中的每一个小瞬间都来自你们：你们的生活、你们的故事、你们的回忆。❤️"
+  },
+  {
+   "p": "还记得你们与荣耀社区分享的那些美丽照片和视频吗？它们终于汇聚在一起，成就了特别的作品。🎞️"
+  },
+  {
+   "h": "专为这部影片创作的音乐"
+  },
+  {
+   "p": "为了配合这些画面，这一版影片采用了专门创作的原创音乐：破晓时分轻柔的钢琴，随后在跳伞、欢聚和烟花时刻响起整支管弦乐队。🎶"
+  },
+  {
+   "p": "感谢所有让这一切成为可能的粉丝。🙏 很荣幸在深圳见到了你们中的一些人。🇨🇳"
+  },
+  {
+   "h": "你认出自己了吗？"
+  },
+  {
+   "p": "👉 请看到最后，也许你会在画面中认出自己。告诉我哪个瞬间最打动你：通过联系页面给我写信吧。"
+  },
+  {
+   "p": "如果你出现在影片中但不希望露面，也请通过联系页面告诉我，我会处理。"
+  },
+  {
+   "p": "🔔 不想错过我之后的科技内容，欢迎订阅我的 YouTube 频道 Opinion Tech 4.0。#HONOR #HONORFrance #HONORFans #CountlessMoments #Lesnox"
+  }
+ ],
+ "videos": [
+  "Countless moments，荣耀粉丝的影片（3 分 07 秒，原创音乐）"
+ ]
+},
 "pourquoi-media-de-fans-honor-insiders-france": {
  "titre": "我为什么创办一个粉丝媒体，以及我从中学到了什么",
  "chapo": "围绕我喜爱的品牌，打造一个可靠、多语言、向社区开放的网站。",

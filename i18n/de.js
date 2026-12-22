@@ -278,6 +278,42 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"countless-moments-film-communaute-honor": {
+ "titre": "Countless moments: eure Leben, eure Geschichten, eure Erinnerungen",
+ "chapo": "„Life is made up of countless moments.“ Ein Film von 3:07 Minuten aus Fotos und Videos, die HONOR-Fans aus aller Welt geteilt haben.",
+ "corps": [
+  {
+   "p": "🎬 Jeder kleine Moment in diesem Video kommt von euch: aus euren Leben, euren Geschichten und euren Erinnerungen. ❤️"
+  },
+  {
+   "p": "Erinnert ihr euch an all die schönen Fotos und Videos, die ihr mit der HONOR-Community geteilt habt? Jetzt sind sie endlich vereint und ergeben etwas Besonderes. 🎞️"
+  },
+  {
+   "h": "Musik nur für diesen Film"
+  },
+  {
+   "p": "Zu diesen Bildern gibt es Originalmusik, eigens für diese Fassung des Films komponiert: ein leises Klavier bei Tagesanbruch, dann das ganze Orchester für die Fallschirmsprünge, das Fest und das Feuerwerk. 🎶"
+  },
+  {
+   "p": "Danke an alle Fans, die das möglich machen. 🙏 Ich bin stolz, einige von euch in Shenzhen getroffen zu haben. 🇨🇳"
+  },
+  {
+   "h": "Hast du dich entdeckt?"
+  },
+  {
+   "p": "👉 Schau das Video bis zum Ende, vielleicht erkennst du dich wieder, und sag mir, welcher Moment dich am meisten berührt hat: Schreib mir über die Kontaktseite."
+  },
+  {
+   "p": "Du bist in diesem Film zu sehen und möchtest das nicht? Schreib mir ebenfalls über die Kontaktseite, ich kümmere mich darum."
+  },
+  {
+   "p": "🔔 Um meine nächsten Tech-Inhalte nicht zu verpassen, abonniere meinen YouTube-Kanal Opinion Tech 4.0. #HONOR #HONORFrance #HONORFans #CountlessMoments #Lesnox"
+  }
+ ],
+ "videos": [
+  "Countless moments, der Film der HONOR-Fans (3:07 Min., Originalmusik)"
+ ]
+},
 "pourquoi-media-de-fans-honor-insiders-france": {
  "titre": "Warum ich ein Fan-Medium gegründet habe und was ich dabei gelernt habe",
  "chapo": "Eine verlässliche, mehrsprachige und für die Community offene Seite rund um eine Marke, die ich liebe.",

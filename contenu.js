@@ -42,6 +42,52 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "countless-moments-film-communaute-honor",
+      "une": true,
+      "type": "news",
+      "titre": "Countless moments : vos vies, vos histoires, vos souvenirs",
+      "date": "2026-12-22",
+      "gamme": "Général",
+      "couverture": "videos/countless-moments/couverture.jpg",
+      "chapo": "« Life is made up of countless moments. » Un film de 3 min 07 composé des photos et vidéos partagées par les fans HONOR du monde entier.",
+      "corps": [
+        {
+          "p": "🎬 Chaque petit moment de cette vidéo vient de vous : de vos vies, de vos histoires et de vos souvenirs. ❤️"
+        },
+        {
+          "p": "Vous vous souvenez de toutes ces belles photos et vidéos que vous avez partagées avec la communauté HONOR ? Elles ont enfin été réunies pour créer quelque chose de spécial. 🎞️"
+        },
+        {
+          "h": "Une musique rien que pour ce film"
+        },
+        {
+          "p": "Pour accompagner ces images, une musique originale composée spécialement pour cette version du film : un piano discret au lever du jour, puis tout l'orchestre pour les sauts en parachute, la fête et les feux d'artifice. 🎶"
+        },
+        {
+          "p": "Merci à tous les fans qui rendent cela possible. 🙏 Je suis fier d'avoir rencontré certains d'entre vous à Shenzhen. 🇨🇳"
+        },
+        {
+          "h": "Et toi, tu t'es reconnu ?"
+        },
+        {
+          "p": "👉 Regarde la vidéo jusqu'au bout, reconnais-toi peut-être à l'écran, et dis-moi quel moment t'a le plus touché : écris-moi depuis la page Contact."
+        },
+        {
+          "p": "Tu apparais dans ce film et tu préfères ne pas y figurer ? Écris-moi aussi depuis la page Contact, et je ferai le nécessaire."
+        },
+        {
+          "p": "🔔 Pour ne rien manquer de mes prochains contenus tech, abonne-toi à ma chaîne YouTube Opinion Tech 4.0. #HONOR #HONORFrance #HONORFans #CountlessMoments #Communauté #Lesnox"
+        }
+      ],
+      "videos": [
+        {
+          "src": "videos/countless-moments/countless-moments.mp4",
+          "poster": "videos/countless-moments/couverture.jpg",
+          "legende": "Countless moments, le film des fans HONOR (3 min 07, musique originale)"
+        }
+      ]
+    },
+    {
       "slug": "pourquoi-media-de-fans-honor-insiders-france",
       "type": "news",
       "titre": "Pourquoi j’ai créé un média de fans, et ce que ça m’a appris",

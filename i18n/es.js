@@ -278,6 +278,42 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"countless-moments-film-communaute-honor": {
+ "titre": "Countless moments: vuestras vidas, vuestras historias, vuestros recuerdos",
+ "chapo": "«Life is made up of countless moments.» Una película de 3 min 07 hecha con fotos y vídeos compartidos por fans de HONOR de todo el mundo.",
+ "corps": [
+  {
+   "p": "🎬 Cada pequeño momento de este vídeo viene de vosotros: de vuestras vidas, vuestras historias y vuestros recuerdos. ❤️"
+  },
+  {
+   "p": "¿Recordáis todas esas fotos y vídeos preciosos que compartisteis con la comunidad HONOR? Por fin se han reunido para crear algo especial. 🎞️"
+  },
+  {
+   "h": "Una música solo para esta película"
+  },
+  {
+   "p": "Para acompañar estas imágenes, una música original compuesta especialmente para esta versión de la película: un piano discreto al amanecer y luego toda la orquesta para los saltos en paracaídas, la fiesta y los fuegos artificiales. 🎶"
+  },
+  {
+   "p": "Gracias a todos los fans que lo hacen posible. 🙏 Estoy orgulloso de haber conocido a algunos de vosotros en Shenzhen. 🇨🇳"
+  },
+  {
+   "h": "¿Te has reconocido?"
+  },
+  {
+   "p": "👉 Mira el vídeo hasta el final, quizá te reconozcas en pantalla, y dime qué momento te ha emocionado más: escríbeme desde la página Contacto."
+  },
+  {
+   "p": "¿Apareces en esta película y prefieres no figurar? Escríbeme también desde la página Contacto y me encargaré de ello."
+  },
+  {
+   "p": "🔔 Para no perderte mis próximos contenidos tech, suscríbete a mi canal de YouTube Opinion Tech 4.0. #HONOR #HONORFrance #HONORFans #CountlessMoments #Lesnox"
+  }
+ ],
+ "videos": [
+  "Countless moments, la película de los fans de HONOR (3 min 07, música original)"
+ ]
+},
 "pourquoi-media-de-fans-honor-insiders-france": {
  "titre": "Por qué creé un medio de fans, y lo que me ha enseñado",
  "chapo": "Construir un sitio fiable, multilingüe y abierto a la comunidad, en torno a una marca que me encanta.",

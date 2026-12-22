@@ -278,6 +278,42 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"countless-moments-film-communaute-honor": {
+ "titre": "Countless moments: your lives, your stories, your memories",
+ "chapo": "“Life is made up of countless moments.” A 3 min 07 film made of photos and videos shared by HONOR fans from around the world.",
+ "corps": [
+  {
+   "p": "🎬 Every little moment in this video comes from you: from your lives, your stories and your memories. ❤️"
+  },
+  {
+   "p": "Remember all those beautiful photos and videos you shared with the HONOR community? They have finally been brought together to create something special. 🎞️"
+  },
+  {
+   "h": "Music made just for this film"
+  },
+  {
+   "p": "To go with these images, original music composed specially for this version of the film: a quiet piano at daybreak, then the full orchestra for the skydives, the party and the fireworks. 🎶"
+  },
+  {
+   "p": "Thank you to all the fans who make this possible. 🙏 I'm proud to have met some of you in Shenzhen. 🇨🇳"
+  },
+  {
+   "h": "Did you spot yourself?"
+  },
+  {
+   "p": "👉 Watch the video to the end, you may recognise yourself on screen, and tell me which moment touched you most: write to me from the Contact page."
+  },
+  {
+   "p": "You appear in this film and would rather not? Write to me from the Contact page too, and I'll take care of it."
+  },
+  {
+   "p": "🔔 To catch my upcoming tech content, subscribe to my YouTube channel Opinion Tech 4.0. #HONOR #HONORFrance #HONORFans #CountlessMoments #Lesnox"
+  }
+ ],
+ "videos": [
+  "Countless moments, the HONOR fans' film (3 min 07, original music)"
+ ]
+},
 "pourquoi-media-de-fans-honor-insiders-france": {
  "titre": "Why I created a fan media outlet, and what it taught me",
  "chapo": "Building a reliable, multilingual site open to the community, around a brand I love.",
