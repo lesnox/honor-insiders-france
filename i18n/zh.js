@@ -278,6 +278,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Power 3 的电池有多少 mAh？输入数字，不要空格。"
 },
 articles: {
+"magic-10-robot-phone-2-capteur-1-1-12-pouce": {
+ "titre": "Magic10 与 Robot Phone 2：或将搭载 1/1.12 英寸大底主摄？",
+ "chapo": "爆料人 Teme（@RODENT950）称，未来的荣耀 Magic10 和 Robot Phone 2 可能采用 1/1.12 英寸主摄传感器。这一说法在国内已流传数周。",
+ "corps": [
+  {
+   "p": "12 月 21 日，Teme 在 X 上发布了一条很短的消息，提到 1/1.12 英寸的“super primary color”传感器，并附上 Magic10 和 Robot Phone 2 两个话题标签。他没有说明像素，也没有指明系列中的具体机型。"
+  },
+  {
+   "h": "目前流传的信息"
+  },
+  {
+   "ul": [
+    "据 Teme 称，Magic10 系列和 Robot Phone 2 将采用 1/1.12 英寸传感器",
+    "12 月初，爆料人 SmartPikachu 已提到荣耀正为 Magic10 测试同尺寸的定制 2 亿像素传感器",
+    "11 月底，另一位国内爆料人称 Robot Phone 2 有两种方案：与现款相同的 1/1.28 英寸，或 1/1.12 英寸",
+    "据称 Robot Phone 2 的量产时间尚未确定"
+   ]
+  },
+  {
+   "h": "我们的看法"
+  },
+  {
+   "p": "可信度 4/5：Teme 是知名爆料人，传感器尺寸也与此前国内的两次爆料吻合。相比之下，Magic10 的消息更可靠，Robot Phone 2 的时间表仍不明朗。荣耀尚未证实，而且测试中的元件不一定会用在最终上市的手机上。"
+  }
+ ],
+ "source": "Teme（@RODENT950）X 账号"
+},
 "countless-moments-film-communaute-honor": {
  "titre": "Countless moments：你们的生活、故事与回忆",
  "chapo": "“Life is made up of countless moments.” 一部 3 分 07 秒的影片，由世界各地荣耀粉丝分享的照片和视频组成。",

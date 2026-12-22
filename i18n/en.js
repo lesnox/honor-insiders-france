@@ -278,6 +278,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"magic-10-robot-phone-2-capteur-1-1-12-pouce": {
+ "titre": "Magic 10 and Robot Phone 2: a large 1/1.12-inch camera sensor on the way?",
+ "chapo": "Leaker Teme (@RODENT950) links a 1/1.12-inch main sensor to the upcoming Magic 10 and Robot Phone 2. The idea had already been circulating in China for several weeks.",
+ "corps": [
+  {
+   "p": "In a very short post on X on 21 December, Teme mentions 1/1.12-inch “super primary color” sensors, along with two hashtags: Magic 10 and Robot Phone 2. He gives neither the resolution nor the exact models in the range."
+  },
+  {
+   "h": "What's circulating"
+  },
+  {
+   "ul": [
+    "A 1/1.12-inch sensor for the Magic 10 series and the Robot Phone 2, according to Teme",
+    "In early December, leaker SmartPikachu was already describing a custom 200 MP sensor of this size being tested for the Magic 10",
+    "In late November, another Chinese source mentioned two options under study for the Robot Phone 2: 1/1.28 inch, as on the current model, or 1/1.12 inch",
+    "Production of the Robot Phone 2 is reportedly not scheduled yet"
+   ]
+  },
+  {
+   "h": "Our take"
+  },
+  {
+   "p": "Rated 4 out of 5: Teme is an established leaker and the sensor size matches two earlier Chinese leaks. The claim is stronger for the Magic 10 than for the Robot Phone 2, whose schedule remains unclear. HONOR has confirmed nothing, and a component under test does not always reach the phone on sale."
+  }
+ ],
+ "source": "Teme (@RODENT950) on X"
+},
 "countless-moments-film-communaute-honor": {
  "titre": "Countless moments: your lives, your stories, your memories",
  "chapo": "“Life is made up of countless moments.” A 3 min 07 film made of photos and videos shared by HONOR fans from around the world.",

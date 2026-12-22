@@ -278,6 +278,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"magic-10-robot-phone-2-capteur-1-1-12-pouce": {
+ "titre": "Magic 10 y Robot Phone 2: ¿un gran sensor fotográfico de 1/1,12 pulgadas a la vista?",
+ "chapo": "El filtrador Teme (@RODENT950) asocia un sensor principal de 1/1,12 pulgadas a los futuros Magic 10 y Robot Phone 2. La idea ya circulaba en China desde hace varias semanas.",
+ "corps": [
+  {
+   "p": "En un mensaje muy breve publicado en X el 21 de diciembre, Teme menciona sensores «super primary color» de 1/1,12 pulgadas, junto a dos etiquetas: Magic 10 y Robot Phone 2. No indica ni la resolución ni los modelos concretos de la gama."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Un sensor de 1/1,12 pulgadas para la serie Magic 10 y para el Robot Phone 2, según Teme",
+    "A principios de diciembre, el filtrador SmartPikachu ya hablaba de un sensor a medida de ese tamaño, de 200 Mpx, en pruebas para los Magic 10",
+    "A finales de noviembre, otra fuente china mencionaba dos opciones en estudio para el Robot Phone 2: 1/1,28 pulgadas, como en el modelo actual, o 1/1,12 pulgadas",
+    "La producción del Robot Phone 2 aún no estaría programada"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 4 de 5: Teme es un filtrador reconocido y el tamaño del sensor coincide con dos filtraciones chinas anteriores. La información es más sólida para los Magic 10 que para el Robot Phone 2, cuyo calendario sigue sin estar claro. HONOR no ha confirmado nada, y un componente en pruebas no siempre llega al teléfono que se vende."
+  }
+ ],
+ "source": "Teme (@RODENT950) en X"
+},
 "countless-moments-film-communaute-honor": {
  "titre": "Countless moments: vuestras vidas, vuestras historias, vuestros recuerdos",
  "chapo": "«Life is made up of countless moments.» Una película de 3 min 07 hecha con fotos y vídeos compartidos por fans de HONOR de todo el mundo.",

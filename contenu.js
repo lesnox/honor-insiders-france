@@ -42,6 +42,42 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      slug: "magic-10-robot-phone-2-capteur-1-1-12-pouce",
+      type: "rumeur",
+      titre: "Magic 10 et Robot Phone 2 : un grand capteur photo de 1/1,12 pouce en vue ?",
+      date: "2026-12-22",
+      gamme: "Magic",
+      fiabilite: 4,
+      statut: "En cours",
+      chapo: "Le leaker Teme (@RODENT950) associe un capteur principal de 1/1,12 pouce aux futurs Magic 10 et Robot Phone 2. L'idée circulait déjà en Chine depuis plusieurs semaines.",
+      corps: [
+        {
+          p: "Dans un message très court publié le 21 décembre sur X, Teme évoque des capteurs « super primary color » de 1/1,12 pouce, accompagnés de deux mots-dièse : Magic 10 et Robot Phone 2. Il ne donne ni la définition, ni les modèles précis de la gamme."
+        },
+        {
+          h: "Ce qui circule"
+        },
+        {
+          ul: [
+            "Un capteur de 1/1,12 pouce pour la série Magic 10 et pour le Robot Phone 2, selon Teme",
+            "Début décembre, le leaker SmartPikachu parlait déjà d'un capteur sur mesure de cette taille, en 200 Mpx, à l'essai pour les Magic 10",
+            "Fin novembre, une autre source chinoise évoquait deux options à l'étude pour le Robot Phone 2 : 1/1,28 pouce, comme sur le modèle actuel, ou 1/1,12 pouce",
+            "La production du Robot Phone 2 ne serait pas encore programmée"
+          ]
+        },
+        {
+          h: "Notre avis"
+        },
+        {
+          p: "Indice 4 sur 5 : Teme est un leaker reconnu et la taille du capteur recoupe deux fuites chinoises antérieures. L'information est plus solide pour les Magic 10 que pour le Robot Phone 2, dont le calendrier reste flou. HONOR n'a rien confirmé, et un composant testé n'arrive pas toujours dans le téléphone vendu."
+        }
+      ],
+      source: {
+        nom: "Teme (@RODENT950) sur X",
+        url: "https://x.com/RODENT950"
+      }
+    },
+    {
       "slug": "countless-moments-film-communaute-honor",
       "une": true,
       "type": "news",
