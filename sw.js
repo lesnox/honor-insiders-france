@@ -1,6 +1,6 @@
 /* Service worker : rend le site installable et consultable hors connexion.
    contenu.js, lettres.js et les traductions (i18n/) sont toujours recherchés en ligne d'abord, pour afficher les derniers articles. */
-const CACHE = 'insiders-v23';
+const CACHE = 'insiders-v24';
 const SHELL = ['./', 'index.html', 'contenu.js', 'manifest.webmanifest', 'images/logo-icone.svg', 'images/logo-blanc.svg', 'images/icon-192.png'];
 
 self.addEventListener('install', e => {

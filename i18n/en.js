@@ -278,6 +278,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"honor-800-format-large-ecran-dorsal": {
+ "titre": "HONOR 800: a wider screen and a second display on the back in 2027?",
+ "chapo": "Digital Chat Station mentions a 2027 “number series” in a wide format, possibly with a rear display. Chinese users see the HONOR 800 in it, but the leaker does not name the brand, so treat this with caution.",
+ "corps": [
+  {
+   "p": "In a Weibo post on 22 December, Digital Chat Station talks about a 2027 number series for which a regular phone in a wide format is reportedly being evaluated, possibly with a built-in rear display. He names no manufacturer. The link with the HONOR 800 comes from a post later shared on Coolapk and Weibo."
+  },
+  {
+   "h": "What's circulating"
+  },
+  {
+   "ul": [
+    "A bar-style phone wider than today's models, still under evaluation",
+    "A built-in rear display, described only as a possibility",
+    "The current HONOR 700 series already has a small rear screen, which fuels the comparison",
+    "According to another widely followed Weibo account, the names Honor 800 and 800 Pro Max have appeared in the GSMA database"
+   ]
+  },
+  {
+   "h": "Our take"
+  },
+  {
+   "p": "Rated 2 out of 5: Digital Chat Station is a leading leaker, but he did not mention HONOR and describes a project under study, not a decided product. Other brands also have number series. The link with the HONOR 800 is therefore a deduction: plausible, but fragile."
+  }
+ ],
+ "source": "Digital Chat Station on Weibo"
+},
 "magic-10-robot-phone-2-capteur-1-1-12-pouce": {
  "titre": "Magic 10 and Robot Phone 2: a large 1/1.12-inch camera sensor on the way?",
  "chapo": "Leaker Teme (@RODENT950) links a 1/1.12-inch main sensor to the upcoming Magic 10 and Robot Phone 2. The idea had already been circulating in China for several weeks.",
@@ -601,6 +628,12 @@ articles: {
    },
    {
     "p": "Score 4 out of 5: the China date comes from Digital Chat Station and matches what HONOR's CEO has hinted, which makes it solid. The global date, however, rests on a single, less-followed leaker: treat June–July as a trend, not a firm date. As with previous Magic V models, a release in France is likely, but nothing is confirmed."
+   },
+   {
+    "h": "Update"
+   },
+   {
+    "p": "22 December 2026: on Weibo, Digital Chat Station describes a wide foldable prototype with a 2 nm Snapdragon chip, a 7.6-inch screen, a battery of slightly over 7,000 mAh, a heavily reworked hinge meant to make the crease almost imperceptible, and 200 MP cameras. It is said to arrive after Chinese New Year. He does not name the brand, but Chinese outlet 快科技 (Kuai Technology) attributes it to HONOR's first wide foldable, and the details match what is already known about the Magic V7."
    }
   ],
   "source": "Notebookcheck"

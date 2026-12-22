@@ -278,6 +278,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"honor-800-format-large-ecran-dorsal": {
+ "titre": "HONOR 800: 2027 mit breiterem Display und zweitem Bildschirm auf der Rückseite?",
+ "chapo": "Digital Chat Station spricht von einer „Zahlenserie“ für 2027 im Breitformat, möglicherweise mit Display auf der Rückseite. Chinesische Nutzer denken an das HONOR 800, doch der Leaker nennt die Marke nicht: mit Vorsicht zu genießen.",
+ "corps": [
+  {
+   "p": "In einem Weibo-Beitrag vom 22. Dezember spricht Digital Chat Station von einer Zahlenserie für 2027, für die ein klassisches Smartphone im Breitformat geprüft werde, eventuell mit integriertem Rückdisplay. Einen Hersteller nennt er nicht. Die Verbindung zum HONOR 800 stammt aus einem Beitrag, der danach auf Coolapk und Weibo geteilt wurde."
+  },
+  {
+   "h": "Was kursiert"
+  },
+  {
+   "ul": [
+    "Ein klassisches Smartphone, breiter als heutige Modelle, noch in der Prüfphase",
+    "Ein integriertes Rückdisplay, das nur als Möglichkeit genannt wird",
+    "Die aktuelle HONOR-700-Serie hat bereits einen kleinen Bildschirm auf der Rückseite, was die Vermutung nährt",
+    "Laut einem anderen viel beachteten Weibo-Konto sind die Namen Honor 800 und 800 Pro Max in der GSMA-Datenbank aufgetaucht"
+   ]
+  },
+  {
+   "h": "Unsere Einschätzung"
+  },
+  {
+   "p": "Bewertung 2 von 5: Digital Chat Station ist ein führender Leaker, hat HONOR aber nicht genannt und beschreibt ein Projekt in Prüfung, kein beschlossenes Produkt. Auch andere Marken haben Zahlenserien. Die Verbindung zum HONOR 800 ist also eine Schlussfolgerung: plausibel, aber wackelig."
+  }
+ ],
+ "source": "Digital Chat Station auf Weibo"
+},
 "magic-10-robot-phone-2-capteur-1-1-12-pouce": {
  "titre": "Magic 10 und Robot Phone 2: Kommt ein großer Kamerasensor mit 1/1,12 Zoll?",
  "chapo": "Der Leaker Teme (@RODENT950) bringt einen Hauptsensor mit 1/1,12 Zoll mit dem kommenden Magic 10 und dem Robot Phone 2 in Verbindung. In China kursierte die Idee schon seit mehreren Wochen.",
@@ -601,6 +628,12 @@ articles: {
    },
    {
     "p": "Index 4 von 5: Das China-Datum stammt von Digital Chat Station und passt zu den Andeutungen des HONOR-CEO, was es belastbar macht. Das weltweite Datum beruht dagegen auf einem einzigen, weniger beachteten Leaker: Juni–Juli ist eher eine Tendenz als ein festes Datum. Wie bei den bisherigen Magic-V-Modellen ist ein Start in Frankreich wahrscheinlich, aber nicht bestätigt."
+   },
+   {
+    "h": "Update"
+   },
+   {
+    "p": "22. Dezember 2026: Digital Chat Station beschreibt auf Weibo den Prototyp eines breiten Foldables mit 2-nm-Snapdragon, 7,6-Zoll-Display, einem Akku mit etwas über 7.000 mAh, einem deutlich überarbeiteten Scharnier für eine kaum spürbare Falte und 200-MP-Kameras. Der Start soll nach dem chinesischen Neujahrsfest folgen. Die Marke nennt er nicht, doch das chinesische Medium 快科技 (Kuai Technology) ordnet das Gerät HONORs erstem breiten Foldable zu, und die Angaben passen zu dem, was über das Magic V7 bereits bekannt ist."
    }
   ],
   "source": "Notebookcheck"

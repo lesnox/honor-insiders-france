@@ -278,6 +278,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"honor-800-format-large-ecran-dorsal": {
+ "titre": "HONOR 800: ¿una pantalla más ancha y otra en la parte trasera en 2027?",
+ "chapo": "Digital Chat Station habla de una «serie numérica» de 2027 en formato ancho, quizá con una pantalla trasera. Usuarios chinos ven en ella el HONOR 800, pero el filtrador no cita la marca: hay que tomarlo con cautela.",
+ "corps": [
+  {
+   "p": "En un mensaje publicado en Weibo el 22 de diciembre, Digital Chat Station habla de una serie numérica de 2027 para la que se estaría estudiando un teléfono clásico de formato ancho, con una posible pantalla integrada en la parte trasera. No nombra a ningún fabricante. La relación con el HONOR 800 procede de una publicación compartida después en Coolapk y Weibo."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Un teléfono clásico más ancho que los actuales, todavía en fase de evaluación",
+    "Una pantalla trasera integrada, mencionada solo como posibilidad",
+    "La actual serie HONOR 700 ya tiene una pequeña pantalla trasera, lo que alimenta la comparación",
+    "Según otra cuenta de Weibo muy seguida, los nombres Honor 800 y 800 Pro Max habrían aparecido en la base de datos de la GSMA"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 2 de 5: Digital Chat Station es un filtrador de primer nivel, pero no ha citado a HONOR y habla de un proyecto en estudio, no de un producto decidido. Otras marcas también tienen series numéricas. La relación con el HONOR 800 es, por tanto, una deducción: plausible, pero frágil."
+  }
+ ],
+ "source": "Digital Chat Station en Weibo"
+},
 "magic-10-robot-phone-2-capteur-1-1-12-pouce": {
  "titre": "Magic 10 y Robot Phone 2: ¿un gran sensor fotográfico de 1/1,12 pulgadas a la vista?",
  "chapo": "El filtrador Teme (@RODENT950) asocia un sensor principal de 1/1,12 pulgadas a los futuros Magic 10 y Robot Phone 2. La idea ya circulaba en China desde hace varias semanas.",
@@ -601,6 +628,12 @@ articles: {
    },
    {
     "p": "Índice 4 de 5: la fecha china viene de Digital Chat Station y encaja con lo que dejó entrever el consejero delegado de HONOR, lo que la hace sólida. La fecha mundial, en cambio, se basa en un único filtrador menos seguido: toma junio-julio como una tendencia, no como una fecha firme. Como con los Magic V anteriores, es probable que llegue a Francia, pero nada está confirmado."
+   },
+   {
+    "h": "Actualización"
+   },
+   {
+    "p": "22 de diciembre de 2026: Digital Chat Station describe en Weibo un prototipo de plegable ancho con un Snapdragon de 2 nm, pantalla de 7,6 pulgadas, una batería de algo más de 7000 mAh, una bisagra muy renovada para que el pliegue sea casi imperceptible y cámaras de 200 Mpx. Llegaría después del Año Nuevo chino. No nombra la marca, pero el medio chino 快科技 (Kuai Technology) lo atribuye al primer plegable ancho de HONOR, y los datos coinciden con lo que ya se sabía del Magic V7."
    }
   ],
   "source": "Notebookcheck"

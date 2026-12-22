@@ -42,6 +42,42 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      slug: "honor-800-format-large-ecran-dorsal",
+      type: "rumeur",
+      titre: "HONOR 800 : un écran plus large et un second écran au dos en 2027 ?",
+      date: "2026-12-22",
+      gamme: "Série chiffrée",
+      fiabilite: 2,
+      statut: "En cours",
+      chapo: "Digital Chat Station évoque une « série chiffrée » de 2027 au format large, peut-être avec un écran au dos. Des internautes chinois y voient le HONOR 800, mais le leaker ne cite pas la marque : à prendre avec prudence.",
+      corps: [
+        {
+          p: "Dans un message publié sur Weibo le 22 décembre, Digital Chat Station parle d'une série chiffrée de 2027 pour laquelle un téléphone classique au format large serait à l'étude, avec éventuellement un écran intégré au dos. Il ne nomme aucun fabricant. Le rapprochement avec le HONOR 800 vient d'une publication partagée ensuite sur Coolapk et Weibo."
+        },
+        {
+          h: "Ce qui circule"
+        },
+        {
+          ul: [
+            "Un format « barre » plus large que celui des téléphones actuels, encore en phase d'évaluation",
+            "Un écran dorsal intégré, présenté comme une simple possibilité",
+            "L'actuelle série HONOR 700 a déjà un petit écran au dos, ce qui nourrit le rapprochement",
+            "Selon un autre compte Weibo très suivi, les noms Honor 800 et 800 Pro Max seraient apparus dans la base de données GSMA"
+          ]
+        },
+        {
+          h: "Notre avis"
+        },
+        {
+          p: "Indice 2 sur 5 : Digital Chat Station est un leaker de premier plan, mais il n'a pas cité HONOR et parle d'un projet à l'étude, pas d'un produit décidé. D'autres marques ont aussi des séries chiffrées. Le lien avec le HONOR 800 est donc une déduction, plausible mais fragile."
+        }
+      ],
+      source: {
+        nom: "Digital Chat Station sur Weibo",
+        url: "https://m.weibo.cn/status/Rx5hqpVwM"
+      }
+    },
+    {
       slug: "magic-10-robot-phone-2-capteur-1-1-12-pouce",
       type: "rumeur",
       titre: "Magic 10 et Robot Phone 2 : un grand capteur photo de 1/1,12 pouce en vue ?",
@@ -439,7 +475,9 @@ window.CONTENU = {
           "Un dos au design proche de celui du Magic8 Pro Air"
         ] },
         { h: "Notre avis" },
-        { p: "Indice 4 sur 5 : la date chinoise vient de Digital Chat Station et colle avec ce qu'a laissé entendre le PDG de HONOR, ce qui la rend solide. La date mondiale, elle, repose sur un seul leaker moins suivi : prenez juin-juillet comme une tendance, pas comme une date ferme. Comme les Magic V précédents, une sortie en France est probable, mais rien n'est confirmé." }
+        { p: "Indice 4 sur 5 : la date chinoise vient de Digital Chat Station et colle avec ce qu'a laissé entendre le PDG de HONOR, ce qui la rend solide. La date mondiale, elle, repose sur un seul leaker moins suivi : prenez juin-juillet comme une tendance, pas comme une date ferme. Comme les Magic V précédents, une sortie en France est probable, mais rien n'est confirmé." },
+        { h: "Mise à jour" },
+        { p: "22 décembre 2026 : Digital Chat Station décrit sur Weibo un prototype de pliant large avec une puce Snapdragon gravée en 2 nm, un écran de 7,6 pouces, une batterie d'un peu plus de 7 000 mAh, une charnière nettement revue pour rendre le pli presque imperceptible et des capteurs de 200 Mpx. Rendez-vous serait donné après le Nouvel An chinois. Il ne nomme pas la marque, mais le média chinois 快科技 (Kuai Technology) l'attribue au premier pliant large de HONOR, et ces éléments correspondent à ceux déjà connus du Magic V7." }
       ],
       source: { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Global-launch-window-leaks-for-new-premium-wide-foldable-with-record-breaking-battery.1484960.0.html" }
     },
