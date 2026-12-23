@@ -1787,7 +1787,7 @@ window.CONTENU = {
     Page de modération : https://commentaires.honor-insiders.com/moderation
   */
   commentaires: {
-    api: ""
+    api: "https://commentaires.honor-insiders.com"
   },
 
   /*
