@@ -170,6 +170,11 @@ label{font-weight:600;font-size:15px;display:grid;gap:6px}
 .redac-txt table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}.redac-txt td,.redac-txt th{border:1px solid var(--line,#ddd);padding:8px;text-align:left}
 .redac-txt pre{overflow:auto;background:var(--soft);padding:12px;border-radius:10px}
 .redac-box{margin-top:28px}.redac-box p{margin:0 0 12px}
+.coms{margin-top:44px;border-top:1px solid var(--line);padding-top:8px}.com{border-bottom:1px solid var(--line);padding:16px 0}.com p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.com-h{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}.com-h strong{overflow-wrap:anywhere}.com-h span,.com-i,.com-vide{font-size:14px;color:var(--mute)}.com-i{margin:0}.com-i a{color:var(--acc)}
+.com-s{margin-left:auto;min-height:44px;padding:0 4px;border:0;background:none;color:var(--mute);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer}.com-s:focus-visible{outline:3px solid var(--acc)}
+.com-r{margin:12px 0 0;padding:10px 14px;border-left:3px solid var(--acc);background:var(--soft);border-radius:0 10px 10px 0}
+.com-f{display:grid;gap:14px;margin-top:28px}.com-f h3{font-size:20px;margin:0}.com-f label{display:grid;gap:6px;font-weight:600;font-size:15px}.com-f textarea{resize:vertical}.com-f .btn{justify-self:start}.com-o{margin:0;min-height:24px}.com-piege{position:absolute!important;left:-9999px;width:1px!important;height:1px}.com-ok{padding:16px;border-radius:12px;background:var(--soft);font-weight:600}
 .form-rej{display:grid;gap:14px;max-width:640px}.form-rej label{display:grid;gap:6px;font-weight:600;font-size:15px}
 .form-rej input,.form-rej textarea,.form-rej select{font:inherit;font-weight:400;padding:12px 14px;border-radius:12px;border:1px solid var(--line,#ccc);background:var(--bg);color:var(--ink)}
 .form-rej .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.form-rej .chk input{margin-top:4px;width:18px;height:18px;flex:0 0 18px}
@@ -553,10 +558,11 @@ input,textarea,select{background:var(--bg)}
   </div>
 </footer>
 
-<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612221122"><\/script>');</script>
-<script src="contenu.js?v=202612221122"></script>
-<script src="lettres.js?v=202612221122"></script>
-<script src="contributions.js?v=202612221122"></script>
+<script>if(window.LANG&&window.LANG!=="fr")document.write('<script src="i18n/'+window.LANG+'.js?v=202612231247"><\/script>');</script>
+<script src="contenu.js?v=202612231247"></script>
+<script src="commentaires.js?v=202612231247"></script>
+<script src="lettres.js?v=202612231247"></script>
+<script src="contributions.js?v=202612231247"></script>
 <script>
 {
   const C = window.CONTENU || { articles: [], evenements: [] };
@@ -735,6 +741,7 @@ input,textarea,select{background:var(--bg)}
         <div class="tools-row"><div class="by"><img src="${a.contrib ? 'images/redacteur.svg' : 'images/logo-icone.svg'}" alt=""><span>${t('Par')} <strong>${a.contrib ? esc(a.auteur) : 'Julien « Lesnox » Boisseau'}</strong>${a.contrib ? ` <span class="redac-badge">${t('Rédacteur invité')}</span>` : ''}</span><span>· ${fdate(a.date)}</span><span>· ${lecture(a)} ${t('min de lecture')}</span></div><button class="btn share" id="share" type="button">${t('Partager')}</button></div>${vtop ? vfile(vtop) : a.couverture ? `<figure class="cover"${imgs.length ? ' hidden data-fallback' : ''}><img src="${esc(a.couverture)}" alt=""></figure>` : ''}${head}${extra}${ytId(a.video) ? (framed ? vcard({ id: a.video, titre: t('Voir le test en vidéo') }) : embed('https://www.youtube-nocookie.com/embed/' + ytId(a.video), a.titre)) : ''}${corps}${gal}${(a.videos || []).filter(v => v !== vtop).length ? `<h2>${t('En vidéo')}</h2>` : ''}${(a.videos || []).filter(v => v && ytId(v.youtube)).map(v => `<figure class="cover">${framed ? vcard({ id: v.youtube, titre: v.legende || a.titre }) : embed('https://www.youtube-nocookie.com/embed/' + v.youtube, v.legende || a.titre)}${v.legende ? `<figcaption style="font-size:14px;color:var(--mute);margin-top:6px">${esc(v.legende)}</figcaption>` : ''}</figure>`).join('')}${(a.videos || []).filter(v => v && v.src && !ytId(v.youtube) && v !== vtop).map(vfile).join('')}
         ${a.contrib ? `<div class="box redac-box"><p>${t('Cet article a été écrit par')} <strong>${esc(a.auteur)}</strong>, ${t('membre de la communauté HONOR Insiders France, et relu avant publication.')}</p><a class="btn" href="#rejoindre">${t('Toi aussi, deviens rédacteur')}</a></div>` : ''}
         ${a.source ? `<p class="source">${t('Source')} : <a href="${esc(safeUrl(a.source.url))}" target="_blank" rel="noopener">${esc(a.source.nom)}</a></p>` : ''}
+        ${(C.commentaires || {}).api ? '<section class="coms" id="coms" style="padding-bottom:0"></section>' : ''}
         ${(() => { const r = arts.filter(x => x !== a && (x.type === a.type || x.gamme === a.gamme)).slice(0, 3); return r.length ? `<div class="related"><h2 style="font-size:22px;margin:0 0 18px">${t('À lire aussi')}</h2><div class="grid">${r.map(card).join('')}</div></div>` : ''; })()}
         <p style="margin-top:32px"><a href="#${a.type === 'rumeur' ? 'rumeurs' : (a.type === 'test' || a.type === 'comparatif') ? 'tests' : a.type === 'guide' ? 'guides' : 'news'}" style="color:var(--acc);font-weight:600">← ${t('Retour à la rubrique')}</a></p>
       </div></article>`;
@@ -838,6 +845,7 @@ input,textarea,select{background:var(--bg)}
         <h2>${t('Propriété des contenus')}</h2><p>${t('Les textes, tests et photos signés Lesnox sont la propriété de leur auteur. Certaines photos d\'événements proviennent des photographes officiels de HONOR et sont reproduites avec mention de leur origine.')}</p>
         <h2>${t('Formulaire de contact et données personnelles')}</h2><p>${t('Les messages envoyés depuis le formulaire de contact transitent par le service Web3Forms, qui les transmet par e-mail à l\'éditeur ; une vérification anti-robot (hCaptcha) est effectuée avant l\'envoi. Les données (nom, e-mail, message) servent uniquement à répondre et ne sont ni revendues ni utilisées à d\'autres fins. Pour les faire supprimer, écris à l\'adresse ci-dessus.')}</p>
         <h2>${t('Articles des rédacteurs invités')}</h2><p>${t('Les articles signés d\'un autre nom que Lesnox sont écrits par des membres de la communauté, relus avant publication, et restent la propriété de leurs auteurs. Les candidatures envoyées depuis la page « Devenir rédacteur » transitent, comme le formulaire de contact, par Web3Forms et hCaptcha ; elles servent uniquement à étudier la candidature et sont supprimées si elle n\'aboutit pas.')}</p>
+        ${(C.commentaires || {}).api ? `<h2>${t('Commentaires')}</h2><p>${t('Les commentaires sont relus avant publication et peuvent être refusés ou retirés. Le pseudo, le texte et la date sont enregistrés chez Cloudflare, Inc. et restent en ligne avec l\'article ; aucun e-mail n\'est demandé. L\'adresse IP n\'est pas conservée dans la base : seule une empreinte illisible est gardée 24 heures environ, contre les envois abusifs. Un contrôle anti-robot (Cloudflare Turnstile) se charge quand tu commences à écrire. Pour faire retirer un commentaire, écris à l\'adresse ci-dessus.')}</p>` : ''}
         <h2>${t('Cookies')}</h2><p>${t('Ce site ne dépose aucun cookie publicitaire ni de mesure d\'audience. La fréquentation est mesurée avec GoatCounter, sans cookie et sans collecte de données personnelles : seuls des chiffres anonymes sont gardés (pages vues, site d\'origine, pays, type d\'appareil). Les vidéos YouTube sont intégrées en mode « confidentialité renforcée » (youtube-nocookie.com).')}</p>${LANG !== 'fr' ? `<p class="fr-only">${t('Ces mentions sont une traduction : seule la version française fait foi.')}</p>` : ''}</div></div>`;
     },
     videos() {
@@ -956,6 +964,9 @@ input,textarea,select{background:var(--bg)}
     }
     const a = h.startsWith('article-') ? arts.find(x => x.slug === h.slice(8)) : null;
     document.title = a ? a.titre + ' · HONOR Insiders France' : 'HONOR Insiders France';
+    const coms = document.getElementById('coms');
+    if (coms && a && !framed && window.monterCommentaires) monterCommentaires(coms, { api: C.commentaires.api, slug: a.slug, t, lang: LANG });
+    else if (coms) coms.remove();
     window.scrollTo(0, 0);
     document.querySelectorAll('[data-show]').forEach(diaporama);
     setTimeout(() => { const fb = document.querySelector('[data-fallback]'); if (fb && !document.querySelector('.gallery figure')) fb.hidden = false; }, 2500);

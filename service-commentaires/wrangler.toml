@@ -1,0 +1,25 @@
+# Service de commentaires de HONOR Insiders France (Cloudflare Workers + base SQLite intégrée).
+# La base est créée automatiquement au premier déploiement ; ses tables aussi.
+name = "honor-insiders-commentaires"
+main = "src/worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+preview_urls = false
+keep_vars = true   # garde les réglages saisis dans le tableau de bord Cloudflare
+
+[[routes]]
+pattern = "commentaires.honor-insiders.com"
+custom_domain = true
+
+[[durable_objects.bindings]]
+name = "SERVICE"
+class_name = "Commentaires"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Commentaires"]
+
+# À saisir dans Cloudflare (Settings > Variables and Secrets), jamais dans ce dépôt public :
+#   MOT_DE_PASSE        (Secret) : mot de passe de la page de modération, 12 caractères minimum
+#   TURNSTILE_SECRET    (Secret) : clé secrète du contrôle anti-robot Turnstile
+#   TURNSTILE_SITEKEY   (Text)   : clé de site Turnstile (publique)

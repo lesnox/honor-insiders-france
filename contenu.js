@@ -1783,6 +1783,14 @@ window.CONTENU = {
   },
 
   /*
+    COMMENTAIRES : adresse du service (dossier service-commentaires/). Vide = pas d'espace commentaires sur le site.
+    Page de modération : https://commentaires.honor-insiders.com/moderation
+  */
+  commentaires: {
+    api: ""
+  },
+
+  /*
     NEWSLETTER « La quinzaine HONOR » (Brevo) : colle ici l'adresse d'envoi de ton formulaire Brevo
     (elle ressemble à https://xxxxxxxx.sibforms.com/serve/MUIF...). Tant qu'elle est vide,
     le formulaire affiche « Les inscriptions ouvrent très bientôt ».
