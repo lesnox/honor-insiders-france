@@ -301,6 +301,64 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"film-fan-festival-honor-2026": {
+ "titre": "HONOR Fan Festival 2026: der Film, der Fans aus aller Welt vereint",
+ "chapo": "Proben, Lachen am Strand und ein Finale auf der Bühne: HONOR zeigt im Film, was hinter den Kulissen seines Fanfests in Shenzhen geschah. 2 Min. 40, am besten mit Ton.",
+ "corps": [
+  {
+   "p": "Ich war dabei, und dieser offizielle Film fängt die Stimmung gut ein. Er begleitet Fans aus mehreren Ländern während der Creator-Gala und des Cashew-Fests in Shenzhen. Der Slogan der Veranstaltung steht groß auf der Bühne: „Wage zu denken, wage anders zu sein“."
+  },
+  {
+   "h": "150.000 km, um zusammenzukommen"
+  },
+  {
+   "p": "So weit sind die Fans dem Film zufolge insgesamt gereist. Das entspricht mehr als dreieinhalb Erdumrundungen. Verschiedene Sprachen, dieselbe Leidenschaft: Das ist der rote Faden des Videos."
+  },
+  {
+   "img": "videos/fan-festival-2026/plage.jpg",
+   "legende": "Die Fans am Strand von Shenzhen (Bild aus dem Film)"
+  },
+  {
+   "h": "Vier Fans erzählen ihre Geschichte"
+  },
+  {
+   "ul": [
+    "Zec (Portugal), Admin der weltweiten HONOR-Facebook-Community, Fan seit 2.920 Tagen, also acht Jahren: Seine Geschichte beginnt mit einem HONOR 9. Er zeigt das Foto eines Ortes, von dem er träumte und den er besucht hat.",
+    "Phuc Nguyen (Vietnam), Admin der HONOR-Community in Vietnam, 2.190 Tage: Was ihn antreibt, ist schlicht die Leidenschaft.",
+    "Leon (Malaysia), Fotograf und Vlogger, 2.920 Tage: Er entschied sich wegen des Preis-Leistungs-Verhältnisses für HONOR, dann wegen der Kamera und ihrer lebendigen Farben.",
+    "Kavin (Indien), Gründer der weltweiten HONOR-Reddit-Community, 4.085 Tage, also mehr als elf Jahre: Für ihn geht es nicht nur um Produkte oder Handys, „es ist eine Familie“."
+   ]
+  },
+  {
+   "h": "Drei Proben, dann die Bühne"
+  },
+  {
+   "p": "Der Film hat seine eigene kleine Spannung: Die Fans studieren gemeinsam ein Lied ein. Erste Probe, erste Begegnung. Zweite Probe am Strand, und die Gruppe findet ihren Rhythmus. Dritte Probe im großen Saal, dann das Finale vor Publikum, mit erhobenen Armen. Wer genau hinsieht, entdeckt auf dem Teleprompter den Text von „We Are the Champions“."
+  },
+  {
+   "h": "Ein selbst gemachtes Andenken"
+  },
+  {
+   "p": "Zwischen den Proben wurde gebastelt: Reisefotos, aufgeklebt wie auf einem Filmstreifen, Zeichnungen, Sticker und kurze Botschaften mit Goldstift. Danach posieren die Gruppen stolz mit ihren Plakaten."
+  },
+  {
+   "img": "videos/fan-festival-2026/atelier.jpg",
+   "legende": "Die Plakate der Fans aus dem Workshop (Bild aus dem Film)"
+  },
+  {
+   "h": "Bis bald"
+  },
+  {
+   "p": "Der Film endet mit einem riesigen Familienfoto im Saal und einem handgeschriebenen „See you again“. Wer den Tag in Fotos nacherleben möchte, findet meine Reportage über das Cashew-Fest im Bereich Events."
+  },
+  {
+   "p": "Welcher Moment hat dir am besten gefallen? Schreib es direkt hier unten in die Kommentare. Wenn du im Film vorkommst und hier nicht gezeigt werden möchtest, schreib mir über die Kontaktseite."
+  }
+ ],
+ "videos": [
+  "HONOR Fan Festival 2026, hinter den Kulissen (2 Min. 40, Englisch mit Untertiteln). Video: HONOR"
+ ]
+},
 "honor-800-format-large-ecran-dorsal": {
  "titre": "HONOR 800: 2027 mit breiterem Display und zweitem Bildschirm auf der Rückseite?",
  "chapo": "Digital Chat Station spricht von einer „Zahlenserie“ für 2027 im Breitformat, möglicherweise mit Display auf der Rückseite. Chinesische Nutzer denken an das HONOR 800, doch der Leaker nennt die Marke nicht: mit Vorsicht zu genießen.",

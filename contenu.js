@@ -42,6 +42,74 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "film-fan-festival-honor-2026",
+      "une": true,
+      "type": "news",
+      "titre": "Fan Festival HONOR 2026 : le film qui réunit les fans du monde entier",
+      "date": "2026-12-23",
+      "gamme": "Général",
+      "couverture": "videos/fan-festival-2026/couverture.jpg",
+      "chapo": "Répétitions, fous rires sur la plage et final sur scène : HONOR a mis en images les coulisses de sa fête des fans à Shenzhen. 2 min 40 à regarder avec le son.",
+      "corps": [
+        {
+          "p": "J'y étais, et ce film officiel résume bien l'ambiance. On y suit des fans venus de plusieurs pays pendant le gala des créateurs et la fête des noix de cajou, à Shenzhen. Le slogan de l'événement s'affiche en grand sur la scène : « Oser penser, oser être différent »."
+        },
+        {
+          "h": "150 000 km pour se retrouver"
+        },
+        {
+          "p": "C'est la distance totale parcourue par les fans, selon le film. Cela représente plus de trois fois et demie le tour de la Terre. Des langues différentes, mais la même passion : c'est le fil rouge de la vidéo."
+        },
+        {
+          "img": "videos/fan-festival-2026/plage.jpg",
+          "legende": "Les fans réunis sur la plage de Shenzhen (image extraite du film)"
+        },
+        {
+          "h": "Quatre fans racontent leur histoire"
+        },
+        {
+          "ul": [
+            "Zec (Portugal), administrateur de la communauté Facebook mondiale de HONOR, fan depuis 2 920 jours, soit huit ans : son histoire commence avec un HONOR 9. Il montre la photo d'un lieu dont il rêvait et qu'il est allé voir.",
+            "Phuc Nguyen (Vietnam), administrateur de la communauté HONOR Vietnam, 2 190 jours : ce qui le fait avancer, c'est simplement la passion.",
+            "Leon (Malaisie), photographe et vlogueur, 2 920 jours : il a choisi HONOR pour son rapport qualité-prix, puis pour l'appareil photo et ses couleurs pleines de vie.",
+            "Kavin (Inde), fondateur de la communauté Reddit mondiale de HONOR, 4 085 jours, soit plus de onze ans : pour lui, il ne s'agit pas seulement de produits ou de téléphones, « c'est une famille »."
+          ]
+        },
+        {
+          "h": "Trois répétitions, puis la scène"
+        },
+        {
+          "p": "Le film a aussi son petit suspense : les fans préparent ensemble une chanson. Première répétition, première rencontre. Deuxième répétition sur la plage, et le groupe trouve son rythme. Troisième répétition dans la grande salle, avant le final devant le public, bras levés. En regardant bien, on aperçoit sur le prompteur les paroles de « We Are the Champions »."
+        },
+        {
+          "h": "Un souvenir fait à la main"
+        },
+        {
+          "p": "Entre deux répétitions, place à l'atelier : photos de voyage collées comme sur une pellicule de cinéma, dessins, autocollants et petits mots écrits au feutre doré. Les groupes posent ensuite fièrement avec leurs affiches."
+        },
+        {
+          "img": "videos/fan-festival-2026/atelier.jpg",
+          "legende": "Les affiches créées par les fans pendant l'atelier (image extraite du film)"
+        },
+        {
+          "h": "À bientôt"
+        },
+        {
+          "p": "Le film se termine par une photo de famille géante dans la salle et un « See you again » écrit à la main. Pour revivre la journée en photos, retrouvez mon reportage sur la fête des noix de cajou dans la rubrique Événements."
+        },
+        {
+          "p": "Et vous, quel moment vous a le plus plu ? Dites-le en commentaire, juste en dessous. Si vous apparaissez dans le film et préférez ne pas y figurer ici, écrivez-moi depuis la page Contact."
+        }
+      ],
+      "videos": [
+        {
+          "src": "videos/fan-festival-2026/fan-festival-honor-2026.mp4",
+          "poster": "videos/fan-festival-2026/couverture.jpg",
+          "legende": "Fan Festival HONOR 2026, les coulisses (2 min 40, en anglais sous-titré). Vidéo : HONOR"
+        }
+      ]
+    },
+    {
       slug: "honor-800-format-large-ecran-dorsal",
       type: "rumeur",
       titre: "HONOR 800 : un écran plus large et un second écran au dos en 2027 ?",

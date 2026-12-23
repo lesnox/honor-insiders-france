@@ -301,6 +301,64 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"film-fan-festival-honor-2026": {
+ "titre": "HONOR Fan Festival 2026: the film that brings fans together from around the world",
+ "chapo": "Rehearsals, laughter on the beach and a finale on stage: HONOR has filmed the behind-the-scenes of its fan festival in Shenzhen. 2 min 40 to watch with the sound on.",
+ "corps": [
+  {
+   "p": "I was there, and this official film captures the mood well. It follows fans from several countries during the creators' gala and the Cashew Festival in Shenzhen. The event's slogan fills the stage: “Dare to think, dare to be different”."
+  },
+  {
+   "h": "150,000 km to be together"
+  },
+  {
+   "p": "That is the total distance travelled by the fans, according to the film. It amounts to more than three and a half times around the Earth. Different languages, the same passion: that is the video's common thread."
+  },
+  {
+   "img": "videos/fan-festival-2026/plage.jpg",
+   "legende": "The fans gathered on the beach in Shenzhen (still from the film)"
+  },
+  {
+   "h": "Four fans tell their story"
+  },
+  {
+   "ul": [
+    "Zec (Portugal), admin of HONOR's global Facebook community, a fan for 2,920 days, or eight years: his story starts with an HONOR 9. He shows the photo of a place he dreamed of and went to see.",
+    "Phuc Nguyen (Vietnam), admin of the HONOR Vietnam community, 2,190 days: what keeps him going is simply passion.",
+    "Leon (Malaysia), photographer and vlogger, 2,920 days: he chose HONOR for its value for money, then for the camera and its lively colours.",
+    "Kavin (India), founder of HONOR's global Reddit community, 4,085 days, or more than eleven years: for him it is not just about products or phones, “it's a family”."
+   ]
+  },
+  {
+   "h": "Three rehearsals, then the stage"
+  },
+  {
+   "p": "The film has its own little suspense: the fans are preparing a song together. First rehearsal, first encounter. Second rehearsal on the beach, and the group finds its rhythm. Third rehearsal in the main hall, before the finale in front of the audience, arms in the air. Look closely and you can spot the lyrics of “We Are the Champions” on the teleprompter."
+  },
+  {
+   "h": "A handmade souvenir"
+  },
+  {
+   "p": "Between rehearsals, it was workshop time: travel photos glued like frames on a film reel, drawings, stickers and short messages written in gold marker. The groups then pose proudly with their posters."
+  },
+  {
+   "img": "videos/fan-festival-2026/atelier.jpg",
+   "legende": "The posters made by the fans during the workshop (still from the film)"
+  },
+  {
+   "h": "See you soon"
+  },
+  {
+   "p": "The film ends with a giant family photo in the hall and a handwritten “See you again”. To relive the day in pictures, see my report on the Cashew Festival in the Events section."
+  },
+  {
+   "p": "Which moment did you like best? Tell us in the comments, just below. If you appear in the film and would rather not be shown here, write to me from the Contact page."
+  }
+ ],
+ "videos": [
+  "HONOR Fan Festival 2026, behind the scenes (2 min 40, English with subtitles). Video: HONOR"
+ ]
+},
 "honor-800-format-large-ecran-dorsal": {
  "titre": "HONOR 800: a wider screen and a second display on the back in 2027?",
  "chapo": "Digital Chat Station mentions a 2027 “number series” in a wide format, possibly with a rear display. Chinese users see the HONOR 800 in it, but the leaker does not name the brand, so treat this with caution.",
