@@ -1,0 +1,30 @@
+# Installe ou met à jour le service de commentaires chez Cloudflare.
+# À lancer à la main : onglet Actions > Installer les commentaires > Run workflow.
+# Demande un secret GitHub nommé CLOUDFLARE_API_TOKEN (modèle Cloudflare « Edit Cloudflare Workers »).
+name: Installer les commentaires
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: commentaires
+jobs:
+  installer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: service-commentaires
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Installer chez Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::error::Le secret CLOUDFLARE_API_TOKEN manque dans les réglages GitHub."; exit 1; fi
+          npx wrangler deploy
