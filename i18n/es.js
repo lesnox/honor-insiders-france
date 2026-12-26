@@ -301,6 +301,144 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"joyeux-noel-fans-honor-2026": {
+ "titre": "¡Feliz Navidad a todos los fans de HONOR!",
+ "chapo": "De Shenzhen a Francia, gracias a esta comunidad que hace tan bonita la pasión. Os deseo unas felices fiestas.",
+ "corps": [
+  {
+   "p": "A quienes leéis estas líneas en Francia o en la otra punta del mundo: ¡feliz Navidad! 🎄"
+  },
+  {
+   "p": "Este final de año ha sido un poco mágico para mí. En Shenzhen conocí a fans de muchos países; reímos, charlamos y compartimos la misma pasión. Y nació este sitio, ya con vuestras primeras visitas. Gracias. ❤️"
+  },
+  {
+   "h": "Mis deseos para vosotros"
+  },
+  {
+   "ul": [
+    "Tiempo con las personas que queréis",
+    "Fotos bonitas para guardar mucho tiempo, hechas con el último Magic o con un viejo HONOR que nunca os ha fallado",
+    "Y muchos anacardos bajo el árbol 🥜"
+   ]
+  },
+  {
+   "p": "¿Habéis hecho una foto de Navidad con vuestro HONOR o encontrado un teléfono nuevo al pie del árbol? Contadlo en los comentarios, justo debajo."
+  },
+  {
+   "p": "Nos vemos en 2027: habrá más rumores, análisis y bonitos encuentros. Cuidaos mucho. ✨"
+  },
+  {
+   "p": "Julien, alias Lesnox"
+  }
+ ]
+},
+"magic-v7-bloc-photo-batterie-record-pli": {
+ "titre": "Magic V7: ¿la mayor batería de los plegables y un pliegue casi invisible?",
+ "chapo": "Fixed Focus Digital da nuevos detalles sobre el plegable ancho de HONOR. Un responsable de la marca reaccionó al rumor de la batería sin contradecirlo.",
+ "corps": [
+  {
+   "p": "El 25 de diciembre, el filtrador chino Fixed Focus Digital (定焦数码) describió en Weibo un plegable de formato ancho al que solo llama con la letra «h». Los detalles coinciden con el futuro Magic V7. Al día siguiente, Guan Haitao, un responsable de HONOR, retomó la etiqueta sobre la batería récord y añadió que seguramente no había ninguna duda."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Un módulo de cámaras en la línea del Magic8 Pro Air",
+    "La mayor batería del sector en un plegable; Digital Chat Station hablaba de algo más de 7000 mAh el 22 de diciembre",
+    "Un pliegue comparable al de un modelo «X8», o incluso casi inexistente",
+    "Según Teme (@RODENT950), HONOR ha empezado a adaptar sus aplicaciones a los plegables anchos"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 4 de 5: el filtrador es reconocido, sus datos coinciden con filtraciones anteriores y un responsable de HONOR comentó la batería con seguridad. Aun así, no es un anuncio: ni la capacidad exacta ni el nombre Magic V7 están confirmados."
+  }
+ ],
+ "source": "Weibo (Fixed Focus Digital)"
+},
+"robot-phone-2-sortie-juin-aout-2027": {
+ "titre": "Robot Phone 2: ¿lanzamiento entre junio y agosto de 2027?",
+ "chapo": "El filtrador Teme (@RODENT950) da una ventana de lanzamiento para el sucesor del Robot Phone y promete una evolución de verdad.",
+ "corps": [
+  {
+   "p": "El 24 de diciembre, Teme publicó en X el calendario de un dispositivo que llama «Alpha II», con la etiqueta del Robot Phone de HONOR. El día anterior, otro filtrador chino, 旺仔百事通, también había mencionado una segunda generación, aunque con una fecha algo más cercana."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Un lanzamiento entre junio y agosto de 2027, según Teme",
+    "Un lanzamiento previsto de forma provisional para el segundo trimestre de 2027, según 旺仔百事通, citado por IT之家",
+    "Una mejora importante que corregiría muchos puntos débiles del primer modelo",
+    "Nuevas tecnologías desarrolladas por HONOR"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 4 de 5: dos filtradores anuncian un sucesor para 2027 y coinciden en los defectos corregidos. Las fechas se cruzan en junio, pero siguen siendo provisionales. A finales de noviembre, otra fuente decía que la producción aún no estaba programada."
+  }
+ ],
+ "source": "Teme (@RODENT950) en X"
+},
+"honor-800-format-large-valide": {
+ "titre": "HONOR 800: el modelo de pantalla ancha estaría decidido",
+ "chapo": "Fixed Focus Digital afirma esta vez con todas las letras que la serie HONOR 800 tendrá un modelo de formato ancho.",
+ "corps": [
+  {
+   "p": "El 22 de diciembre, Digital Chat Station hablaba de una serie numérica de formato ancho sin nombrar la marca. El 26 de diciembre, Fixed Focus Digital (定焦数码) fue mucho más claro en Weibo: el formato ancho estaría decidido para la «honor 800 series»."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Un modelo ancho, no plegable, en la serie HONOR 800",
+    "Los modelos clásicos seguirían en el catálogo, según el medio chino 快科技",
+    "Una pantalla trasera seguiría siendo posible, según el mensaje anterior de Digital Chat Station",
+    "Una presentación probable en el primer semestre de 2027, con tres modelos, según Huawei Central"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 4 de 5: el filtrador es reconocido y nombra directamente la serie HONOR 800, lo que refuerza la pista del 22 de diciembre. Las especificaciones siguen sin conocerse. También es pronto para saber si se trata del teléfono de 6,39 pulgadas del que hablan otras filtraciones."
+  }
+ ],
+ "source": "Weibo (Fixed Focus Digital)"
+},
+"honor-recharge-sans-fil-magnetique-fevrier-2027": {
+ "titre": "¿Un HONOR de gama alta con carga magnética ya en febrero de 2027?",
+ "chapo": "¿Imanes en la parte trasera, como en el iPhone, para un próximo gama alta de HONOR? La pista es muy frágil: el filtrador no nombró la marca.",
+ "corps": [
+  {
+   "p": "El 22 de diciembre, Fixed Focus Digital mencionó en Weibo un Android de gama alta con imanes para la carga inalámbrica. Android Authority lo atribuye a HONOR, pero el mensaje original no cita a ningún fabricante, y algunos usuarios chinos piensan más bien en OPPO."
+  },
+  {
+   "h": "Lo que circula"
+  },
+  {
+   "ul": [
+    "Dos anillos magnéticos en la parte trasera, uno interior y otro exterior",
+    "Un lanzamiento previsto para finales de febrero de 2027",
+    "Ningún nombre de modelo; Android Authority imagina que podría ser el Magic V7"
+   ]
+  },
+  {
+   "h": "Nuestra opinión"
+  },
+  {
+   "p": "Índice 1 de 5: la información viene de un filtrador conocido, pero nada en su mensaje apunta a HONOR. La compartimos para ser completos y hay que tomarla con mucha cautela."
+  }
+ ],
+ "source": "Android Authority (Fixed Focus Digital)"
+},
 "film-fan-festival-honor-2026": {
  "titre": "Fan Festival HONOR 2026: la película que reúne a fans de todo el mundo",
  "chapo": "Ensayos, risas en la playa y un final sobre el escenario: HONOR ha filmado los entresijos de su fiesta de fans en Shenzhen. 2 min 40 para ver con sonido.",
@@ -382,7 +520,9 @@ articles: {
   },
   {
    "p": "Índice 2 de 5: Digital Chat Station es un filtrador de primer nivel, pero no ha citado a HONOR y habla de un proyecto en estudio, no de un producto decidido. Otras marcas también tienen series numéricas. La relación con el HONOR 800 es, por tanto, una deducción: plausible, pero frágil."
-  }
+  },
+   { "h": "Actualización" },
+   { "p": "26 de diciembre de 2026: Fixed Focus Digital afirma a su vez, nombrando esta vez la serie HONOR 800, que el formato ancho estaría decidido. La pista gana mucha solidez; la pantalla trasera sigue siendo solo una posibilidad." }
  ],
  "source": "Digital Chat Station en Weibo"
 },
@@ -573,7 +713,9 @@ articles: {
   },
   {
    "p": "Fiabilidad 3 sobre 5: dos filtradores seguidos describen el mismo dispositivo con cifras que coinciden, lo que da credibilidad al proyecto. Pero se trata de un prototipo de ingeniería: chip, batería y cámaras aún pueden cambiar, y su vínculo con la serie Magic es solo una suposición."
-  }
+  },
+   { "h": "Actualización" },
+   { "p": "26 de diciembre de 2026: Digital Chat Station menciona en Weibo un prototipo ancho de 6,39 pulgadas con pantalla OLED de BOE y un chip de 2 nm. No nombra a HONOR, pero el medio chino IT之家 se lo atribuye. Además, según el filtrador 郭丶静, citado por Huawei Central, el lanzamiento se retrasaría al segundo trimestre de 2027." }
  ],
  "source": "CNMO (Fixed Focus Digital)"
 },
