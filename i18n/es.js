@@ -301,6 +301,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"magic-10-ultra-grand-angle-200-mpx": {
+  "titre": "Magic 10: ¿un ultra gran angular de 200 Mpx en pruebas?",
+  "chapo": "El filtrador SmartPikachu afirma que dos fabricantes prueban un ultra gran angular de 200 Mpx, y el único nombre que deja caer es el del Magic 10. Una pista creíble, pero todavía en fase de pruebas.",
+  "corps": [
+    {
+      "p": "El 23 de diciembre, SmartPikachu (智慧皮卡丘) escribió en Weibo que otros dos fabricantes estaban probando un sensor de 200 Mpx para el ultra gran angular. La frase no nombra ninguna marca, pero va seguida de la etiqueta «HONOR Magic 10». GSMArena y otros medios ven en ello el futuro Magic 10 Pro Max."
+    },
+    {
+      "h": "Lo que circula"
+    },
+    {
+      "ul": [
+        "Un sensor ultra gran angular de 200 Mpx en pruebas en dos fabricantes, entre ellos probablemente HONOR; se desconoce el segundo",
+        "A finales de noviembre, Digital Chat Station ya hablaba de tres sensores de 200 Mpx para el Magic 10 Pro Max, incluido un ultra gran angular de 1/1,5 pulgadas",
+        "Sería un cambio notable frente al ultra gran angular de 50 Mpx del Magic9 Pro Max",
+        "Según GSMArena, solo un teléfono a la venta hoy ofrece un ultra gran angular de 200 Mpx: el Oppo Find X10 Pro Max"
+      ]
+    },
+    {
+      "h": "Nuestra opinión"
+    },
+    {
+      "p": "Índice 3 de 5: dos filtradores reconocidos apuntan en la misma dirección con un mes de diferencia. Pero aquí el vínculo con HONOR depende solo de una etiqueta, no se cita el modelo exacto y un sensor en pruebas no siempre llega al teléfono que se vende."
+    }
+  ],
+  "source": "GSMArena (SmartPikachu, Weibo)"
+},
 "joyeux-noel-fans-honor-2026": {
  "titre": "¡Feliz Navidad a todos los fans de HONOR!",
  "chapo": "De Shenzhen a Francia, gracias a esta comunidad que hace tan bonita la pasión. Os deseo unas felices fiestas.",

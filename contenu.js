@@ -42,6 +42,42 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "magic-10-ultra-grand-angle-200-mpx",
+      "type": "rumeur",
+      "titre": "Magic 10 : un ultra grand-angle de 200 Mpx à l'essai ?",
+      "date": "2026-12-26",
+      "gamme": "Magic",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "Le leaker SmartPikachu affirme que deux fabricants testent un ultra grand-angle de 200 Mpx, et le seul nom qu'il glisse est celui du Magic 10. Une piste crédible, mais encore au stade des essais.",
+      "corps": [
+        {
+          "p": "Le 23 décembre, SmartPikachu (智慧皮卡丘) a écrit sur Weibo que deux fabricants de plus testaient un capteur de 200 Mpx pour l'ultra grand-angle. Sa phrase ne nomme aucune marque, mais elle est suivie du mot-dièse « HONOR Magic 10 ». GSMArena et d'autres médias y voient le futur Magic 10 Pro Max."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un capteur ultra grand-angle de 200 Mpx en test chez deux fabricants, dont probablement HONOR ; le second reste inconnu",
+            "Fin novembre, Digital Chat Station évoquait déjà trois capteurs de 200 Mpx pour le Magic 10 Pro Max, dont un ultra grand-angle de 1/1,5 pouce",
+            "Ce serait un net changement par rapport à l'ultra grand-angle de 50 Mpx du Magic9 Pro Max",
+            "Selon GSMArena, un seul téléphone vendu aujourd'hui propose un ultra grand-angle de 200 Mpx : l'Oppo Find X10 Pro Max"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : deux leakers reconnus vont dans le même sens à un mois d'intervalle. Mais le lien avec HONOR ne tient ici qu'à un mot-dièse, le modèle exact n'est pas cité, et un capteur à l'essai n'arrive pas toujours dans le téléphone vendu."
+        }
+      ],
+      "source": {
+        "nom": "GSMArena (SmartPikachu, Weibo)",
+        "url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php"
+      }
+    },
+    {
       "slug": "joyeux-noel-fans-honor-2026",
       "type": "news",
       "titre": "Joyeux Noël à tous les fans HONOR !",

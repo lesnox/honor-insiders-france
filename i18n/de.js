@@ -301,6 +301,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"magic-10-ultra-grand-angle-200-mpx": {
+  "titre": "Magic 10: Wird eine Ultraweitwinkelkamera mit 200 MP getestet?",
+  "chapo": "Laut dem Leaker SmartPikachu testen zwei Hersteller eine Ultraweitwinkelkamera mit 200 MP, und der einzige Name, den er fallen lässt, ist das Magic 10. Eine glaubwürdige Spur, aber noch im Teststadium.",
+  "corps": [
+    {
+      "p": "Am 23. Dezember schrieb SmartPikachu (智慧皮卡丘) auf Weibo, dass zwei weitere Hersteller einen 200-MP-Sensor für das Ultraweitwinkel testen. Der Satz selbst nennt keine Marke, darauf folgt aber der Hashtag „HONOR Magic 10“. GSMArena und andere Medien beziehen das auf das künftige Magic 10 Pro Max."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Ein Ultraweitwinkelsensor mit 200 MP im Test bei zwei Herstellern, darunter vermutlich HONOR; der zweite ist unbekannt",
+        "Ende November sprach Digital Chat Station bereits von drei 200-MP-Sensoren für das Magic 10 Pro Max, darunter ein Ultraweitwinkel mit 1/1,5 Zoll",
+        "Das wäre eine deutliche Veränderung gegenüber dem 50-MP-Ultraweitwinkel des Magic9 Pro Max",
+        "Laut GSMArena bietet derzeit nur ein erhältliches Smartphone ein Ultraweitwinkel mit 200 MP: das Oppo Find X10 Pro Max"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 3 von 5: Zwei anerkannte Leaker weisen im Abstand von einem Monat in dieselbe Richtung. Der Bezug zu HONOR beruht hier aber nur auf einem Hashtag, das genaue Modell wird nicht genannt, und ein getesteter Sensor landet nicht immer im fertigen Smartphone."
+    }
+  ],
+  "source": "GSMArena (SmartPikachu, Weibo)"
+},
 "joyeux-noel-fans-honor-2026": {
  "titre": "Frohe Weihnachten an alle HONOR-Fans!",
  "chapo": "Von Shenzhen bis Frankreich: Danke an diese Community, die unsere Leidenschaft so schön macht. Ich wünsche euch wunderbare Feiertage.",

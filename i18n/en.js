@@ -301,6 +301,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"magic-10-ultra-grand-angle-200-mpx": {
+  "titre": "Magic 10: is a 200 MP ultrawide camera being tested?",
+  "chapo": "Leaker SmartPikachu says two manufacturers are testing a 200 MP ultrawide camera, and the only name he drops is the Magic 10. A credible lead, but still at the testing stage.",
+  "corps": [
+    {
+      "p": "On 23 December, SmartPikachu (智慧皮卡丘) wrote on Weibo that two more manufacturers were testing a 200 MP sensor for the ultrawide camera. The sentence itself names no brand, but it is followed by the hashtag “HONOR Magic 10”. GSMArena and other outlets take it to mean the future Magic 10 Pro Max."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A 200 MP ultrawide sensor in testing at two manufacturers, probably including HONOR; the second one is unknown",
+        "In late November, Digital Chat Station was already talking about three 200 MP sensors for the Magic 10 Pro Max, including a 1/1.5-inch ultrawide",
+        "It would be a clear change from the 50 MP ultrawide on the Magic9 Pro Max",
+        "According to GSMArena, only one phone on sale today has a 200 MP ultrawide: the Oppo Find X10 Pro Max"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 3 out of 5: two recognised leakers point the same way, a month apart. But here the link to HONOR rests on a single hashtag, the exact model isn't mentioned, and a sensor being tested doesn't always make it into the phone you can buy."
+    }
+  ],
+  "source": "GSMArena (SmartPikachu, Weibo)"
+},
 "joyeux-noel-fans-honor-2026": {
  "titre": "Merry Christmas to all HONOR fans!",
  "chapo": "From Shenzhen to France, thank you to this community that makes the passion so beautiful. I wish you all very happy holidays.",
