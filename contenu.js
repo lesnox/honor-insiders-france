@@ -118,7 +118,7 @@ window.CONTENU = {
       "type": "rumeur",
       "titre": "Magic V7 : la plus grosse batterie des pliants et un pli presque invisible ?",
       "date": "2026-12-26",
-      "gamme": "Pliables (Magic V)",
+      "gamme": "Magic V",
       "fiabilite": 4,
       "statut": "En cours",
       "chapo": "Fixed Focus Digital donne de nouveaux détails sur le pliant large de HONOR. Un responsable de la marque a réagi à la rumeur sur la batterie, sans la contredire.",
