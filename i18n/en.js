@@ -301,6 +301,115 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"honor-800-pro-max-base-gsma": {
+  "titre": "HONOR 800 Pro Max: is the number series getting its first “Pro Max”?",
+  "chapo": "An HONOR 800 and an HONOR 800 Pro Max have appeared in the GSMA's IMEI database. Two well-known leakers add a big battery and a rear display, though it isn't clear which model they mean.",
+  "corps": [
+    {
+      "p": "On 27 December, Gizmochina spotted two unreleased phones in the GSMA database, which records mobile IMEI numbers: the HONOR 800 and the HONOR 800 Pro Max. The same day, SmartPikachu (智慧皮卡丘) said on Weibo that the HONOR 800 series would get a “Pro Max” too. A day earlier, Teme (@RODENT950) had mentioned a wide, non-folding phone that might join the 800 series."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "Two registered model numbers: LIN-NX9 for the HONOR 800 and LNP-NX9 for the HONOR 800 Pro Max; the NX9 suffix usually denotes international versions",
+        "No sign of an HONOR 800 Pro in the database so far",
+        "According to SmartPikachu, the series is testing a rear display, a wide format, a battery of around 8,000 mAh, an ultrasonic fingerprint reader and new AI interactions",
+        "According to Teme, the wide phone would have a 200 MP triple camera, around 8,000 mAh, a secondary screen like the HONOR 700 and a Snapdragon 8 Elite series chip"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 4 out of 5: a GSMA database entry is a solid sign for both names, and SmartPikachu points the same way. The specs are less certain: these are prototypes, and Teme himself says his wide phone “might” belong to the 800 series. Nor is there any proof that the Pro Max is that wide model."
+    }
+  ],
+  "source": "Gizmochina (GSMA IMEI database)"
+},
+"honor-pliant-large-batterie-6940-mah-mwc-2027": {
+  "titre": "HONOR's wide foldable: a certified 6,940 mAh battery and a date at MWC 2027?",
+  "chapo": "The battery of HONOR's first wide foldable has reportedly been certified in China. A company executive responded by inviting people to MWC.",
+  "corps": [
+    {
+      "p": "On 28 December, Digital Chat Station (数码闲聊站) wrote on Weibo that the battery of HONOR's wide foldable, often called the Magic V7, had passed certification. A few hours later, Guan Haitao, HONOR's chief marketing officer, reshared a post on the subject with an invitation to come and try the device at MWC."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "Two cells of 4,790 and 2,150 mAh, for a rated capacity of 6,940 mAh and a typical capacity above 7,000 mAh",
+        "Screen proportions close to the iPhone Duo's, with a far larger battery and a much less visible crease",
+        "A release in China in February or March 2027",
+        "A name still under discussion at HONOR: “Magic V7” is therefore not a given",
+        "According to Chinese outlet 快科技, MWC 2027 runs from 1 to 4 March in Barcelona"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 4 out of 5: the leaker is well established, the figures are precise and Guan Haitao's message makes an MWC appearance very likely. But HONOR has not made the capacity, the name or the release date official, and we have not seen the certification document itself. A showing in Barcelona says nothing about sales in Europe either: Teme was talking about June or July 2027 for the international launch."
+    }
+  ],
+  "source": "Weibo (Digital Chat Station)"
+},
+"honor-win-pc-gamer-nouveau-modele-licence": {
+  "titre": "HONOR WIN gaming laptop: is a new model coming, with a licensed edition?",
+  "chapo": "SmartPikachu says HONOR is pressing on with its gaming PC projects, but that costs are a problem. The post is short and gives very few details.",
+  "corps": [
+    {
+      "p": "HONOR launched its first WIN gaming laptops in China in April 2026. On 27 December, SmartPikachu (智慧皮卡丘) said on Weibo that work on gaming PCs was continuing, with the hashtag “HONOR WIN gaming laptop”."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "New gaming PCs are reportedly still in development",
+        "Costs are said to be hard to keep down",
+        "A tie-in with a licensed franchise, probably from gaming or pop culture, is reportedly planned",
+        "Matching accessories would round out the range",
+        "No name, no specs, no date"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 3 out of 5: the leaker is well known and follows HONOR closely, but he is the only one talking about it. HONOR appears only in the hashtag, and excessive costs can delay or change a project."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"honor-x90-pro-max-prix-2199-yuans": {
+  "titre": "HONOR X90 Pro Max: priced from 2,199 yuan?",
+  "chapo": "A small Weibo account claims the X90 Pro Max will start at 2,199 yuan. No source is given, so treat this with great caution.",
+  "corps": [
+    {
+      "p": "HONOR will unveil the X90 Pro Max in China on 4 January 2027 but has not announced its price yet. On 27 December, the Weibo account 小绵羊说数码 mentioned a starting price, which other accounts then repeated almost word for word."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A starting price of 2,199 yuan in China, with no mention of the memory version",
+        "Another Weibo account speaks more vaguely of a phone at around 2,000 yuan",
+        "Five versions are listed on the HONOR store, from 8 + 128 GB to 12 + 512 GB, without prices"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 1 out of 5: the source is little known and does not say where the figure comes from, and the other posts are just copies of the same text. The ballpark is plausible for this range, nothing more. We'll know on 4 January."
+    }
+  ],
+  "source": "Weibo (小绵羊说数码)"
+},
 "magic-10-ultra-grand-angle-200-mpx": {
   "titre": "Magic 10: is a 200 MP ultrawide camera being tested?",
   "chapo": "Leaker SmartPikachu says two manufacturers are testing a 200 MP ultrawide camera, and the only name he drops is the Magic 10. A credible lead, but still at the testing stage.",
@@ -742,7 +851,9 @@ articles: {
    "p": "Reliability 3 out of 5: two followed leakers describe the same device with matching figures, which makes the project credible. But this is an engineering prototype: the chip, battery and cameras may still change, and the link to the Magic series is only an assumption."
   },
    { "h": "Update" },
-   { "p": "26 December 2026: on Weibo, Digital Chat Station mentions a wide 6.39-inch prototype with a BOE OLED screen and a 2 nm chip. He does not name HONOR, but Chinese outlet IT之家 attributes it to the brand. Separately, according to leaker 郭丶静, relayed by Huawei Central, the launch would slip to the second quarter of 2027." }
+   { "p": "26 December 2026: on Weibo, Digital Chat Station mentions a wide 6.39-inch prototype with a BOE OLED screen and a 2 nm chip. He does not name HONOR, but Chinese outlet IT之家 attributes it to the brand. Separately, according to leaker 郭丶静, relayed by Huawei Central, the launch would slip to the second quarter of 2027." },
+   { "h": "Update" },
+   { "p": "28 December 2026: according to blogger 关同学GiM, quoted on 26 December by the Weibo account 数码叭叭叭, the launch is a little over four months away, which would point to late April or early May 2027. He also doubts the 9,000 mAh figure and, judging by the phone's thickness, guesses at 7,500 to 8,000 mAh. This is a single estimate, to be taken with caution." }
  ],
  "source": "CNMO (Fixed Focus Digital)"
 },
@@ -770,7 +881,9 @@ articles: {
   },
   {
    "p": "Score 4 out of 5: Digital Chat Station is a recognised leaker and a 3C certification backs up the battery capacity. The link between this cell and the X90 Pro Max is still a deduction, though, and the launch date rests on an anonymous source."
-  }
+  },
+   { "h": "Update" },
+   { "p": "28 December 2026: on its official Weibo account, HONOR confirms the 13,500 mAh battery, the wide 7-inch screen and the X90 Pro Max launch on 4 January 2027 at 2:30 pm Beijing time. The rumour is therefore marked as confirmed on these points. The chip, 90 W charging and price have yet to be made official." }
  ],
  "source": "tech-ish (Digital Chat Station, 3C certification)"
 },
@@ -796,7 +909,9 @@ articles: {
   },
   {
    "p": "Score 2 out of 5: the chip claim rests on a single, little-followed blogger and contradicts another leak. Only the battery and charging are corroborated. Caution until the official spec sheet."
-  }
+  },
+   { "h": "Update" },
+   { "p": "28 December 2026: Digital Chat Station, a well-established leaker, now also names the Dimensity 7550 Elite and an 18.8:9 screen. The MediaTek lead is becoming much stronger. HONOR has made the 13,500 mAh battery and a 7-inch screen official, but not the chip yet: the answer comes on 4 January." }
  ],
  "source": "Weibo (via 暨南数码 and 黄海峰看科技)"
 },
