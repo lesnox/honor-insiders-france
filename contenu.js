@@ -42,6 +42,80 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "honor-win-3-ecran-large-ventilateur",
+      "type": "rumeur",
+      "titre": "HONOR WIN 3 : un écran large et un ventilateur pour le prochain téléphone gamer ?",
+      "date": "2026-12-29",
+      "gamme": "Général",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "SmartPikachu affirme que HONOR évalue un téléphone gamer au format large, avec ventilateur intégré. Le projet en serait encore au stade de l'étude.",
+      "corps": [
+        {
+          "p": "Le 29 décembre, SmartPikachu (智慧皮卡丘) a publié sur Weibo un message d'une ligne, accompagné du mot-dièse « Honor Win3 » : un écran large et plat associé à un ventilateur serait en cours d'évaluation. Début décembre, le même leaker disait déjà que la série WIN 3 existerait en deux formats, classique et large."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un écran plat au format large, plus trapu que celui des téléphones actuels",
+            "Un ventilateur intégré pour refroidir la puce pendant les longues parties",
+            "Deux formats dans la gamme, un classique et un large, selon son message du 5 décembre",
+            "Une version large attendue au troisième trimestre 2027, selon Huawei Central",
+            "Ni taille d'écran, ni puce, ni batterie, ni prix pour l'instant"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : SmartPikachu est un leaker connu et ses deux messages vont dans le même sens. Mais il est seul à en parler, HONOR n'est cité que par le mot-dièse et « en évaluation » veut dire que rien n'est décidé. Les WIN 2 datent d'octobre 2026 : la suite n'est sans doute pas pour tout de suite."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (SmartPikachu)",
+        "url": "https://m.weibo.cn/status/RyaSGxCg8"
+      }
+    },
+    {
+      "slug": "pliant-large-honor-image-teme-mwc-2027",
+      "type": "rumeur",
+      "titre": "Pliant large HONOR : Teme en montre-t-il déjà le design ?",
+      "date": "2026-12-29",
+      "gamme": "Magic V",
+      "fiabilite": 2,
+      "statut": "En cours",
+      "chapo": "Le leaker Teme (@RODENT950) a publié l'image d'un pliant large siglé HONOR, avec pour seule légende « MWC27 ». L'origine du visuel est inconnue : à prendre avec prudence.",
+      "corps": [
+        {
+          "p": "Le 28 décembre, quelques heures après l'invitation de Guan Haitao, directeur marketing de HONOR, à venir essayer le pliant au MWC, Teme (@RODENT950) a posté sur X un visuel de pliant large. On y voit l'appareil ouvert, côté extérieur. Il ne dit pas s'il s'agit d'un rendu officiel, d'une création de fan ou d'une image générée."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un appareil court et large, avec un dos blanc et le logo HONOR en bas",
+            "Un bloc photo horizontal en forme de pilule, qui réunit une ouverture ronde et une ouverture allongée",
+            "Un écran extérieur aux bords fins, avec une caméra dans un poinçon centré en haut",
+            "Une seule indication écrite : « MWC27 », le salon de Barcelone prévu début mars 2027",
+            "Le 25 décembre, Fixed Focus Digital parlait d'un bloc photo aligné sur celui du Magic8 Pro Air"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 2 sur 5 : Teme est un leaker reconnu pour HONOR, mais une image sans explication ne vaut pas une information précise, et aucune autre source ne la confirme. La présence du pliant au MWC, elle, est bien plus crédible depuis le message de Guan Haitao. Ne prends pas ce dessin pour le design final."
+        }
+      ],
+      "source": {
+        "nom": "X (Teme, @RODENT950)",
+        "url": "https://x.com/RODENT950/status/2137605299909640367"
+      }
+    },
+    {
       "slug": "honor-800-pro-max-base-gsma",
       "type": "rumeur",
       "titre": "HONOR 800 Pro Max : la série chiffrée aurait droit à son premier « Pro Max »",
@@ -785,7 +859,9 @@ window.CONTENU = {
         },
         {
           "p": "28 décembre 2026 : HONOR confirme sur son compte Weibo officiel la batterie de 13 500 mAh, l'écran de 7 pouces au format large et la présentation du X90 Pro Max le 4 janvier 2027 à 14 h 30 (heure de Pékin). La rumeur passe donc en « Confirmée » sur ces points. La puce, la charge de 90 W et le prix restent à officialiser."
-        }
+        },
+        { "h": "Mise à jour" },
+        { "p": "29 décembre 2026 : HONOR confirme aussi, sur son compte Weibo officiel, la charge rapide de 90 W, et annonce une charge inversée de 30 W ainsi qu'une batterie conçue pour durer 8 ans. Il reste à connaître la puce et le prix." }
       ],
       "source": {
         "nom": "tech-ish (Digital Chat Station, certification 3C)",

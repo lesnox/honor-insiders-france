@@ -301,6 +301,62 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"honor-win-3-ecran-large-ventilateur": {
+  "titre": "HONOR WIN 3: a wide screen and a fan for the next gaming phone?",
+  "chapo": "SmartPikachu says HONOR is evaluating a wide-format gaming phone with a built-in fan. The project is reportedly still being studied.",
+  "corps": [
+    {
+      "p": "On 29 December, SmartPikachu (智慧皮卡丘) published a one-line post on Weibo with the hashtag “Honor Win3”: a wide, flat screen paired with a fan is reportedly under evaluation. In early December, the same leaker had already said the WIN 3 series would come in two formats, regular and wide."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A flat, wide-format screen, squatter than those on today's phones",
+        "A built-in fan to cool the chip during long gaming sessions",
+        "Two formats in the range, one regular and one wide, according to his 5 December post",
+        "A wide version expected in the third quarter of 2027, according to Huawei Central",
+        "No screen size, chip, battery or price so far"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 3 out of 5: SmartPikachu is a well-known leaker and his two posts point the same way. But he is the only one talking about it, HONOR is named only in the hashtag, and “under evaluation” means nothing has been decided. The WIN 2 phones date from October 2026, so a follow-up is probably some way off."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"pliant-large-honor-image-teme-mwc-2027": {
+  "titre": "HONOR's wide foldable: is Teme already showing the design?",
+  "chapo": "Leaker Teme (@RODENT950) has posted an image of a wide foldable bearing the HONOR logo, captioned simply “MWC27”. Where the picture comes from is unknown, so treat it with caution.",
+  "corps": [
+    {
+      "p": "On 28 December, a few hours after HONOR marketing chief Guan Haitao invited people to try the foldable at MWC, Teme (@RODENT950) posted a picture of a wide foldable on X. It shows the device open, seen from the outside. He does not say whether it is an official render, a fan concept or a generated image."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A short, wide device with a white back and the HONOR logo at the bottom",
+        "A horizontal, pill-shaped camera block combining one round and one elongated opening",
+        "A slim-bezelled cover screen with a centred punch-hole camera at the top",
+        "A single written clue: “MWC27”, the Barcelona show due in early March 2027",
+        "On 25 December, Fixed Focus Digital described a camera block in line with the Magic8 Pro Air's"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 2 out of 5: Teme is a recognised HONOR leaker, but an unexplained image is not the same as precise information, and no other source backs it up. The foldable's presence at MWC, on the other hand, is far more credible since Guan Haitao's post. Don't take this picture for the final design."
+    }
+  ],
+  "source": "X (Teme, @RODENT950)"
+},
 "honor-800-pro-max-base-gsma": {
   "titre": "HONOR 800 Pro Max: is the number series getting its first “Pro Max”?",
   "chapo": "An HONOR 800 and an HONOR 800 Pro Max have appeared in the GSMA's IMEI database. Two well-known leakers add a big battery and a rear display, though it isn't clear which model they mean.",
@@ -883,7 +939,9 @@ articles: {
    "p": "Score 4 out of 5: Digital Chat Station is a recognised leaker and a 3C certification backs up the battery capacity. The link between this cell and the X90 Pro Max is still a deduction, though, and the launch date rests on an anonymous source."
   },
    { "h": "Update" },
-   { "p": "28 December 2026: on its official Weibo account, HONOR confirms the 13,500 mAh battery, the wide 7-inch screen and the X90 Pro Max launch on 4 January 2027 at 2:30 pm Beijing time. The rumour is therefore marked as confirmed on these points. The chip, 90 W charging and price have yet to be made official." }
+   { "p": "28 December 2026: on its official Weibo account, HONOR confirms the 13,500 mAh battery, the wide 7-inch screen and the X90 Pro Max launch on 4 January 2027 at 2:30 pm Beijing time. The rumour is therefore marked as confirmed on these points. The chip, 90 W charging and price have yet to be made official." },
+        { "h": "Update" },
+        { "p": "29 December 2026: HONOR has also confirmed 90 W fast charging on its official Weibo account, and announced 30 W reverse charging and a battery built to last 8 years. The chip and the price are still unknown." }
  ],
  "source": "tech-ish (Digital Chat Station, 3C certification)"
 },

@@ -301,6 +301,62 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"honor-win-3-ecran-large-ventilateur": {
+  "titre": "HONOR WIN 3: breites Display und Lüfter für das nächste Gaming-Handy?",
+  "chapo": "Laut SmartPikachu prüft HONOR ein Gaming-Smartphone im Breitformat mit eingebautem Lüfter. Das Projekt soll sich noch in der Prüfphase befinden.",
+  "corps": [
+    {
+      "p": "Am 29. Dezember veröffentlichte SmartPikachu (智慧皮卡丘) auf Weibo einen einzeiligen Beitrag mit dem Hashtag „Honor Win3“: Ein breites, flaches Display in Kombination mit einem Lüfter werde derzeit geprüft. Schon Anfang Dezember hatte derselbe Leaker geschrieben, die WIN-3-Reihe werde es in zwei Formaten geben, klassisch und breit."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Ein flaches Display im Breitformat, gedrungener als bei heutigen Smartphones",
+        "Ein eingebauter Lüfter, der den Chip bei langen Spielrunden kühlt",
+        "Zwei Formate in der Reihe, ein klassisches und ein breites, laut seinem Beitrag vom 5. Dezember",
+        "Eine breite Version, die laut Huawei Central im dritten Quartal 2027 erwartet wird",
+        "Bisher keine Angaben zu Displaygröße, Chip, Akku oder Preis"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 3 von 5: SmartPikachu ist ein bekannter Leaker, und seine beiden Beiträge passen zusammen. Er steht damit aber allein da, HONOR wird nur im Hashtag genannt, und „in Prüfung“ heißt, dass noch nichts entschieden ist. Die WIN-2-Modelle stammen vom Oktober 2026, der Nachfolger dürfte also noch auf sich warten lassen."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"pliant-large-honor-image-teme-mwc-2027": {
+  "titre": "Breites HONOR-Foldable: Zeigt Teme bereits das Design?",
+  "chapo": "Der Leaker Teme (@RODENT950) hat das Bild eines breiten Foldables mit HONOR-Logo veröffentlicht, einziger Text: „MWC27“. Die Herkunft des Bildes ist unbekannt, daher ist Vorsicht geboten.",
+  "corps": [
+    {
+      "p": "Am 28. Dezember, wenige Stunden nachdem HONOR-Marketingchef Guan Haitao dazu eingeladen hatte, das Foldable auf dem MWC auszuprobieren, postete Teme (@RODENT950) auf X das Bild eines breiten Foldables. Es zeigt das geöffnete Gerät von außen. Ob es sich um ein offizielles Rendering, einen Fan-Entwurf oder ein generiertes Bild handelt, sagt er nicht."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Ein kurzes, breites Gerät mit weißer Rückseite und HONOR-Logo am unteren Rand",
+        "Ein waagerechter, pillenförmiger Kamerablock mit einer runden und einer länglichen Öffnung",
+        "Ein Außendisplay mit schmalen Rändern und mittig oben platzierter Punch-Hole-Kamera",
+        "Ein einziger schriftlicher Hinweis: „MWC27“, die Messe in Barcelona Anfang März 2027",
+        "Am 25. Dezember sprach Fixed Focus Digital von einem Kamerablock nach Art des Magic8 Pro Air"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 2 von 5: Teme ist als HONOR-Leaker anerkannt, doch ein Bild ohne Erklärung ersetzt keine konkrete Information, und keine andere Quelle bestätigt es. Dass das Foldable auf dem MWC zu sehen sein wird, ist seit dem Beitrag von Guan Haitao dagegen deutlich glaubwürdiger. Halte dieses Bild nicht für das endgültige Design."
+    }
+  ],
+  "source": "X (Teme, @RODENT950)"
+},
 "honor-800-pro-max-base-gsma": {
   "titre": "HONOR 800 Pro Max: Bekommt die Zahlenserie ihr erstes „Pro Max“?",
   "chapo": "Ein HONOR 800 und ein HONOR 800 Pro Max sind in der IMEI-Datenbank der GSMA aufgetaucht. Zwei bekannte Leaker ergänzen einen großen Akku und ein Display auf der Rückseite, doch welches Modell gemeint ist, bleibt offen.",
@@ -883,7 +939,9 @@ articles: {
    "p": "Index 4 von 5: Digital Chat Station ist ein anerkannter Leaker, und eine 3C-Zertifizierung stützt die Akkukapazität. Die Verbindung zwischen dieser Zelle und dem X90 Pro Max bleibt aber eine Schlussfolgerung, und der Termin beruht auf einer anonymen Quelle."
   },
    { "h": "Update" },
-   { "p": "28. Dezember 2026: HONOR bestätigt auf seinem offiziellen Weibo-Account den 13.500-mAh-Akku, das breite 7-Zoll-Display und die Vorstellung des X90 Pro Max am 4. Januar 2027 um 14:30 Uhr (Pekinger Zeit). In diesen Punkten gilt das Gerücht damit als bestätigt. Chip, 90-W-Laden und Preis sind noch nicht offiziell." }
+   { "p": "28. Dezember 2026: HONOR bestätigt auf seinem offiziellen Weibo-Account den 13.500-mAh-Akku, das breite 7-Zoll-Display und die Vorstellung des X90 Pro Max am 4. Januar 2027 um 14:30 Uhr (Pekinger Zeit). In diesen Punkten gilt das Gerücht damit als bestätigt. Chip, 90-W-Laden und Preis sind noch nicht offiziell." },
+        { "h": "Update" },
+        { "p": "29. Dezember 2026: HONOR bestätigt auf seinem offiziellen Weibo-Account nun auch das Schnellladen mit 90 W und kündigt umgekehrtes Laden mit 30 W sowie einen auf 8 Jahre ausgelegten Akku an. Offen sind noch Chip und Preis." }
  ],
  "source": "tech-ish (Digital Chat Station, 3C-Zertifizierung)"
 },
