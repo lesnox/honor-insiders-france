@@ -301,6 +301,114 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"pliant-large-honor-sans-camera-sous-ecran": {
+  "titre": "HONOR's wide foldable: no under-display camera, unlike the iPhone Duo?",
+  "chapo": "SmartPikachu says the Chinese wide foldables he has come across don't adopt the iPhone Duo's under-display camera. He tags his post with HONOR's model.",
+  "corps": [
+    {
+      "p": "On 30 December, SmartPikachu (智慧皮卡丘) posted a single sentence on Weibo with the hashtag “HONOR wide foldable”. According to him, none of the Chinese wide foldables seen so far follows Apple in hiding the camera under the screen."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "No under-display camera on the Chinese wide foldables the leaker knows of at this stage",
+        "HONOR is named only in the hashtag: the sentence covers Chinese brands as a whole",
+        "He doesn't say whether he means the inner or outer screen, or what is used instead",
+        "The image Teme posted on 28 December showed a plain punch hole on the outer screen, but its origin is still unknown"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 3 out of 5: SmartPikachu is a well-known leaker and the hashtag clearly points to HONOR's foldable. But he is the only one saying it, he speaks in general terms and only about what he has seen “so far”. We'll probably find out at MWC in early March 2027."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"honor-x90-pro-max-ia-anti-arnaque": {
+  "titre": "HONOR X90 Pro Max: an AI anti-scam feature built into the system?",
+  "chapo": "A few days before the 4 January launch, Digital Chat Station mentions system-level AI protection against scams. He presents it as hearsay.",
+  "corps": [
+    {
+      "p": "The X90 Pro Max is official and will be unveiled in China on 4 January 2027. In a Weibo post on 28 December, Digital Chat Station (数码闲聊站) adds two details HONOR hasn't highlighted so far. Huawei Central picked up the story the same day."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "AI anti-scam protection built into the system and described as the most advanced in the industry",
+        "According to Huawei Central, it would target unwanted calls and messages, scams and deepfakes; the original post doesn't go into that detail",
+        "A 13,500 mAh battery that is fully usable, with no locked capacity",
+        "A Dimensity 7550 Elite chip, already mentioned in other leaks"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 3 out of 5: Digital Chat Station is a recognised leaker, but he himself writes “I've heard” about the anti-scam feature, and “the most advanced in the industry” sounds like a slogan. We also don't know whether it would exist outside China. Answer on 4 January."
+    }
+  ],
+  "source": "Weibo (Digital Chat Station)"
+},
+"honor-power-3-prix-3000-yuans": {
+  "titre": "HONOR Power 3: a starting price of around 3,000 yuan?",
+  "chapo": "Chinese websites mention a price close to or above 3,000 yuan for the Power 3. No leaker is named: shaky information, to be treated with caution.",
+  "corps": [
+    {
+      "p": "HONOR opens Power 3 pre-orders on 14 January 2027 but has said nothing about the price. On 30 December, an article on the Chinese platform SMZDM mentioned a rumoured price “starting with a 3”, noting that it is unconfirmed."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A starting price that would cross the 3,000 yuan mark, according to SMZDM articles dated 25 and 30 December",
+        "A lower estimate, 2,999 yuan, was already circulating in mid-December",
+        "The Power 2 started at 2,699 yuan, so this would be an increase",
+        "China's national purchase subsidies will no longer cover phones in 2027, which could affect the price buyers actually pay"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 2 out of 5: the ballpark is plausible for a Power 2 successor, but nobody cites a precise source and the figures differ slightly. Caution is in order, especially as a Chinese price says nothing about a possible price in France."
+    }
+  ],
+  "source": "SMZDM (值得买)"
+},
+"honor-watch-7-lancement-proche": {
+  "titre": "HONOR Watch 7: a new smartwatch coming soon?",
+  "chapo": "A little-followed Weibo account claims the HONOR Watch 7 is coming soon. Single source, no evidence and one detail that doesn't add up: treat it with great caution.",
+  "corps": [
+    {
+      "p": "On 29 December, blogger 小小小才神 (about 54,000 followers) wrote on Weibo that the “HONOR Watch 7” would launch soon. He is surprised that the brand is skipping the sixth generation."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A watch called HONOR Watch 7, said to be close to release",
+        "A direct jump to the seventh generation, according to him",
+        "Yet another Weibo post from the same day mentions a HONOR Watch 6 Plus, given away with the Robot Phone",
+        "No date, price, image or specs"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 1 out of 5: this is an isolated, unsourced post, and we found no other outlet or leaker to back it up. The idea of a “skipped” sixth generation sits badly with the mention of a Watch 6 Plus. We're reporting it for completeness, without giving it any particular credit."
+    }
+  ],
+  "source": "Weibo (小小小才神)"
+},
 "honor-win-3-ecran-large-ventilateur": {
   "titre": "HONOR WIN 3: a wide screen and a fan for the next gaming phone?",
   "chapo": "SmartPikachu says HONOR is evaluating a wide-format gaming phone with a built-in fan. The project is reportedly still being studied.",
@@ -1021,7 +1129,9 @@ articles: {
   },
   {
    "p": "Score 1 out of 5: this is isolated noise from an unknown source with nothing verifiable. We're passing it on for completeness, but these figures may well never be confirmed."
-  }
+  },
+   { "h": "Update" },
+   { "p": "30 December 2026: on 29 December the same Weibo account posted different figures: a starting price of 5,499 yuan, a 10,000 mAh battery, three 200 MP sensors, a variable aperture and 100 W charging, wired and wireless. It still cites no source. Claims that change from one post to the next confirm the score of 1 out of 5." }
  ],
  "source": "Weibo (小绵羊说数码)"
 },

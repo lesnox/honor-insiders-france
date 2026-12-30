@@ -42,6 +42,150 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "pliant-large-honor-sans-camera-sous-ecran",
+      "type": "rumeur",
+      "titre": "Pliant large HONOR : pas de caméra cachée sous l'écran, contrairement à l'iPhone Duo ?",
+      "date": "2026-12-30",
+      "gamme": "Magic V",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "SmartPikachu affirme que les pliants larges chinois qu'il a pu approcher ne reprennent pas la caméra sous l'écran de l'iPhone Duo. Il associe son message à celui de HONOR.",
+      "corps": [
+        {
+          "p": "Le 30 décembre, SmartPikachu (智慧皮卡丘) a publié sur Weibo une phrase accompagnée du mot-dièse « pliant large HONOR ». Selon lui, aucun des pliants larges chinois vus jusqu'ici ne suit Apple sur la caméra dissimulée sous l'écran."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Pas de caméra sous l'écran sur les pliants larges chinois connus du leaker à ce stade",
+            "HONOR n'est cité que par le mot-dièse : la phrase vise l'ensemble des marques chinoises",
+            "Il ne précise pas s'il parle de l'écran intérieur ou extérieur, ni de la solution retenue à la place",
+            "L'image publiée par Teme le 28 décembre montrait un simple poinçon sur l'écran extérieur, mais son origine reste inconnue"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : SmartPikachu est un leaker connu et le mot-dièse vise clairement le pliant de HONOR. Mais il est seul à le dire, il parle de façon générale et se limite à ce qu'il a vu « pour l'instant ». Réponse probable au MWC, début mars 2027."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (SmartPikachu)",
+        "url": "https://m.weibo.cn/status/RyiH6AHY7"
+      }
+    },
+    {
+      "slug": "honor-x90-pro-max-ia-anti-arnaque",
+      "type": "rumeur",
+      "titre": "HONOR X90 Pro Max : une IA anti-arnaque intégrée au système ?",
+      "date": "2026-12-30",
+      "gamme": "Série chiffrée",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "À quelques jours de la présentation du 4 janvier, Digital Chat Station évoque une protection par IA contre les arnaques, au niveau du système. Il en parle comme d'un ouï-dire.",
+      "corps": [
+        {
+          "p": "Le X90 Pro Max est officiel et sera présenté en Chine le 4 janvier 2027. Dans un message Weibo du 28 décembre, Digital Chat Station (数码闲聊站) ajoute deux détails que HONOR n'a pas mis en avant jusqu'ici. Huawei Central a relayé l'information le même jour."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Une protection anti-arnaque par IA, intégrée au système et décrite comme la plus poussée du secteur",
+            "Selon Huawei Central, elle viserait les appels et messages indésirables, les escroqueries et les deepfakes ; le message d'origine n'entre pas dans ces détails",
+            "Une batterie de 13 500 mAh utilisable en totalité, sans part de capacité bridée",
+            "Une puce Dimensity 7550 Elite, déjà évoquée par d'autres fuites"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : Digital Chat Station est un leaker reconnu, mais il écrit lui-même « j'ai entendu dire » pour la fonction anti-arnaque, et « la plus poussée du secteur » sent le slogan. On ne sait pas non plus si elle existerait hors de Chine. Réponse le 4 janvier."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (Digital Chat Station)",
+        "url": "https://m.weibo.cn/status/Ry1LW9xaF"
+      }
+    },
+    {
+      "slug": "honor-power-3-prix-3000-yuans",
+      "type": "rumeur",
+      "titre": "HONOR Power 3 : un prix de départ autour de 3 000 yuans ?",
+      "date": "2026-12-30",
+      "gamme": "Power",
+      "fiabilite": 2,
+      "statut": "En cours",
+      "chapo": "Des sites chinois évoquent un tarif proche ou au-dessus de 3 000 yuans pour le Power 3. Aucun leaker n'est nommé : une info fragile, à prendre avec prudence.",
+      "corps": [
+        {
+          "p": "HONOR ouvre les précommandes du Power 3 le 14 janvier 2027, mais n'a rien dit du prix. Le 30 décembre, un article publié sur la plateforme chinoise SMZDM évoque une rumeur de tarif « commençant par un 3 », en précisant qu'elle n'est pas confirmée."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un prix de départ qui passerait la barre des 3 000 yuans, selon les articles SMZDM des 25 et 30 décembre",
+            "Une estimation plus basse, 2 999 yuans, circulait déjà mi-décembre",
+            "Le Power 2 débutait à 2 699 yuans : ce serait donc une hausse",
+            "Les aides nationales chinoises à l'achat ne couvriront plus les téléphones en 2027, ce qui pourrait peser sur le prix réellement payé"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 2 sur 5 : l'ordre de grandeur est plausible pour un successeur du Power 2, mais personne ne cite de source précise et les chiffres se contredisent légèrement. Prudence, donc, d'autant qu'un prix chinois ne dit rien d'un éventuel tarif en France."
+        }
+      ],
+      "source": {
+        "nom": "SMZDM (值得买)",
+        "url": "https://post.smzdm.com/p/a955x8oo/"
+      }
+    },
+    {
+      "slug": "honor-watch-7-lancement-proche",
+      "type": "rumeur",
+      "titre": "HONOR Watch 7 : une nouvelle montre bientôt annoncée ?",
+      "date": "2026-12-30",
+      "gamme": "Montres et audio",
+      "fiabilite": 1,
+      "statut": "En cours",
+      "chapo": "Un compte Weibo peu suivi affirme que la HONOR Watch 7 arrive bientôt. Source unique, aucune preuve, et un détail qui cloche : à prendre avec beaucoup de prudence.",
+      "corps": [
+        {
+          "p": "Le 29 décembre, le blogueur 小小小才神 (environ 54 000 abonnés) a écrit sur Weibo que la « HONOR Watch 7 » serait lancée prochainement. Il s'étonne que la marque saute la sixième génération."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Une montre nommée HONOR Watch 7, dont la sortie serait proche",
+            "Un passage direct à la septième génération, selon lui",
+            "Un autre message Weibo du même jour mentionne pourtant une HONOR Watch 6 Plus, offerte avec le Robot Phone",
+            "Ni date, ni prix, ni image, ni fiche technique"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 1 sur 5 : c'est un message isolé, sans source, et nous n'avons trouvé aucun autre média ni leaker pour le confirmer. L'idée d'une sixième génération « sautée » s'accorde mal avec la mention d'une Watch 6 Plus. Nous le signalons pour être complets, sans y accorder de crédit particulier."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (小小小才神)",
+        "url": "https://m.weibo.cn/status/RycUHEZkc"
+      }
+    },
+    {
       "slug": "honor-win-3-ecran-large-ventilateur",
       "type": "rumeur",
       "titre": "HONOR WIN 3 : un écran large et un ventilateur pour le prochain téléphone gamer ?",
@@ -972,7 +1116,9 @@ window.CONTENU = {
         },
         {
           "p": "Indice 1 sur 5 : c'est un bruit isolé, d'une source inconnue et sans élément vérifiable. Nous le relayons pour être complets, mais ces chiffres peuvent très bien ne jamais se confirmer."
-        }
+        },
+        { "h": "Mise à jour" },
+        { "p": "30 décembre 2026 : le même compte Weibo a publié le 29 décembre des chiffres différents : un prix de départ de 5 499 yuans, une batterie de 10 000 mAh, trois capteurs de 200 Mpx, une ouverture variable et une charge de 100 W, avec ou sans fil. Il ne cite toujours aucune source. Ces versions qui changent d'un message à l'autre confirment l'indice de 1 sur 5." }
       ],
       "source": {
         "nom": "Weibo (小绵羊说数码)",

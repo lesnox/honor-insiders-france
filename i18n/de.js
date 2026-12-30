@@ -301,6 +301,114 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"pliant-large-honor-sans-camera-sous-ecran": {
+  "titre": "Breites HONOR-Foldable: keine Kamera unter dem Display, anders als beim iPhone Duo?",
+  "chapo": "Laut SmartPikachu übernehmen die breiten chinesischen Foldables, die er bisher kennt, die Kamera unter dem Display des iPhone Duo nicht. Seinen Beitrag verknüpft er mit dem Modell von HONOR.",
+  "corps": [
+    {
+      "p": "Am 30. Dezember veröffentlichte SmartPikachu (智慧皮卡丘) auf Weibo einen einzigen Satz mit dem Hashtag „breites HONOR-Foldable“. Demnach folgt keines der bisher gesichteten breiten Foldables aus China Apple bei der unter dem Display versteckten Kamera."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Keine Kamera unter dem Display bei den breiten chinesischen Foldables, die der Leaker derzeit kennt",
+        "HONOR wird nur im Hashtag genannt: Der Satz bezieht sich auf die chinesischen Marken insgesamt",
+        "Er sagt nicht, ob er das innere oder das äußere Display meint und welche Lösung stattdessen kommt",
+        "Das von Teme am 28. Dezember gepostete Bild zeigte ein einfaches Punch-Hole im Außendisplay, seine Herkunft ist aber weiter unbekannt"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 3 von 5: SmartPikachu ist ein bekannter Leaker, und der Hashtag zielt klar auf das Foldable von HONOR. Er steht damit aber allein da, formuliert allgemein und spricht nur von dem, was er „bisher“ gesehen hat. Die Antwort gibt es wohl auf dem MWC Anfang März 2027."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"honor-x90-pro-max-ia-anti-arnaque": {
+  "titre": "HONOR X90 Pro Max: KI-Betrugsschutz direkt im System?",
+  "chapo": "Wenige Tage vor der Vorstellung am 4. Januar spricht Digital Chat Station von einem KI-Schutz gegen Betrug auf Systemebene. Er gibt es als Hörensagen weiter.",
+  "corps": [
+    {
+      "p": "Das X90 Pro Max ist offiziell und wird am 4. Januar 2027 in China vorgestellt. In einem Weibo-Beitrag vom 28. Dezember nennt Digital Chat Station (数码闲聊站) zwei Details, die HONOR bisher nicht hervorgehoben hat. Huawei Central griff die Meldung am selben Tag auf."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Ein KI-Betrugsschutz, der ins System integriert ist und als der stärkste der Branche beschrieben wird",
+        "Laut Huawei Central soll er sich gegen unerwünschte Anrufe und Nachrichten, Betrug und Deepfakes richten; der Originalbeitrag nennt diese Details nicht",
+        "Ein vollständig nutzbarer Akku mit 13.500 mAh, ohne gesperrte Kapazität",
+        "Ein Dimensity 7550 Elite, der bereits in anderen Leaks auftauchte"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 3 von 5: Digital Chat Station ist ein anerkannter Leaker, schreibt beim Betrugsschutz aber selbst „habe ich gehört“, und „der stärkste der Branche“ klingt nach Werbespruch. Unklar ist auch, ob es die Funktion außerhalb Chinas gäbe. Die Antwort kommt am 4. Januar."
+    }
+  ],
+  "source": "Weibo (Digital Chat Station)"
+},
+"honor-power-3-prix-3000-yuans": {
+  "titre": "HONOR Power 3: Startpreis um die 3.000 Yuan?",
+  "chapo": "Chinesische Websites nennen für das Power 3 einen Preis nahe oder über 3.000 Yuan. Ein Leaker wird nicht genannt: eine wackelige Info, die mit Vorsicht zu genießen ist.",
+  "corps": [
+    {
+      "p": "HONOR startet die Vorbestellungen für das Power 3 am 14. Januar 2027, hat zum Preis aber nichts gesagt. Am 30. Dezember erwähnte ein Artikel auf der chinesischen Plattform SMZDM das Gerücht über einen Preis, der „mit einer 3 beginnt“, und wies darauf hin, dass es unbestätigt ist."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Ein Startpreis, der laut SMZDM-Artikeln vom 25. und 30. Dezember die Marke von 3.000 Yuan überschreiten könnte",
+        "Eine niedrigere Schätzung von 2.999 Yuan kursierte schon Mitte Dezember",
+        "Das Power 2 startete bei 2.699 Yuan, es wäre also eine Erhöhung",
+        "Die staatlichen Kaufzuschüsse in China gelten 2027 nicht mehr für Smartphones, was den tatsächlich gezahlten Preis beeinflussen könnte"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 2 von 5: Die Größenordnung ist für einen Power-2-Nachfolger plausibel, aber niemand nennt eine genaue Quelle, und die Zahlen weichen leicht voneinander ab. Also Vorsicht, zumal ein chinesischer Preis nichts über einen möglichen Preis in Frankreich aussagt."
+    }
+  ],
+  "source": "SMZDM (值得买)"
+},
+"honor-watch-7-lancement-proche": {
+  "titre": "HONOR Watch 7: Kommt bald eine neue Smartwatch?",
+  "chapo": "Ein wenig verfolgtes Weibo-Konto behauptet, die HONOR Watch 7 komme bald. Eine einzige Quelle, keine Belege und ein Detail, das nicht passt: mit großer Vorsicht genießen.",
+  "corps": [
+    {
+      "p": "Am 29. Dezember schrieb der Blogger 小小小才神 (rund 54.000 Follower) auf Weibo, die „HONOR Watch 7“ werde demnächst erscheinen. Er wundert sich, dass die Marke die sechste Generation überspringt."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Eine Uhr namens HONOR Watch 7, die kurz vor dem Start stehen soll",
+        "Laut ihm ein direkter Sprung zur siebten Generation",
+        "Ein anderer Weibo-Beitrag vom selben Tag erwähnt jedoch eine HONOR Watch 6 Plus als Zugabe zum Robot Phone",
+        "Weder Datum noch Preis, Bild oder technische Daten"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 1 von 5: Es ist ein einzelner Beitrag ohne Quelle, und wir haben weder ein anderes Medium noch einen Leaker gefunden, der ihn stützt. Eine „übersprungene“ sechste Generation passt schlecht zur Erwähnung einer Watch 6 Plus. Wir melden es der Vollständigkeit halber, ohne dem besonderes Gewicht zu geben."
+    }
+  ],
+  "source": "Weibo (小小小才神)"
+},
 "honor-win-3-ecran-large-ventilateur": {
   "titre": "HONOR WIN 3: breites Display und Lüfter für das nächste Gaming-Handy?",
   "chapo": "Laut SmartPikachu prüft HONOR ein Gaming-Smartphone im Breitformat mit eingebautem Lüfter. Das Projekt soll sich noch in der Prüfphase befinden.",
@@ -1021,7 +1129,9 @@ articles: {
   },
   {
    "p": "Index 1 von 5: Das ist ein isoliertes Gerücht aus unbekannter Quelle ohne überprüfbare Angaben. Wir geben es der Vollständigkeit halber weiter, aber diese Zahlen bestätigen sich womöglich nie."
-  }
+  },
+   { "h": "Update" },
+   { "p": "30. Dezember 2026: Dasselbe Weibo-Konto nannte am 29. Dezember andere Zahlen: Startpreis 5.499 Yuan, 10.000-mAh-Akku, drei 200-MP-Sensoren, variable Blende und 100-W-Laden, mit und ohne Kabel. Eine Quelle nennt es weiterhin nicht. Dass sich die Angaben von Beitrag zu Beitrag ändern, bestätigt den Index 1 von 5." }
  ],
  "source": "Weibo (小绵羊说数码)"
 },
