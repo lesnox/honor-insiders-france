@@ -301,6 +301,86 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"honor-camera-de-poche-stabilisee-mwc-2027": {
+  "titre": "HONOR: eine stabilisierte Pocket-Kamera auf dem MWC 2027?",
+  "chapo": "Der HONOR-Chef verspricht für den MWC 2027 ein „völlig neues Imaging-Produkt“, verrät aber nicht, welches. Ein Leak aus dem Sommer deutet auf eine kleine Gimbal-Kamera hin.",
+  "corps": [
+    {
+      "p": "Am 31. Dezember kündigte Li Jian auf Weibo an, dass HONOR auf dem MWC 2027 zwei Neuheiten zeigt: das erste breite Foldable der Marke mit ARRI-Kinolooks und ein ganz neues Imaging-Produkt. Mit dem Foldable war zu rechnen. Das zweite Gerät bleibt ein Rätsel, und chinesische Blogger hatten schnell ihre Theorien parat."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Offiziell: Auf dem MWC 2027 wird ein neues Imaging-Produkt gezeigt; HONOR nennt weder Namen noch technische Daten und zeigt kein Bild",
+        "Am 22. August schrieb Digital Chat Station, HONOR (mit einem Spitznamen bezeichnet) arbeite an einer eigenständigen Gimbal-Kamera für die Hand",
+        "Auch der Blogger 数码捷克 tippt auf eine Pocket-Kamera, betont aber, dass er nur rät",
+        "Das Robot Phone nutzt bereits eine Kamera auf einem Gimbal: HONOR kennt die Technik also"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 4 von 5: Dass ein neues Produkt kommt, ist offiziell, und der Hinweis auf die Kamera stammt von einem anerkannten Leaker. Niemand belegt jedoch, dass beides dasselbe ist. Es könnte auch ein Zubehörteil oder eine andere Art von Kamera sein. Die Antwort gibt es auf der Messe in Barcelona vom 1. bis 4. März 2027."
+    }
+  ],
+  "source": "Weibo (Li Jian, CEO von HONOR)"
+},
+"honor-batteries-plus-grosses-anciens-telephones-2027": {
+  "titre": "HONOR: größere Akkus für ältere Smartphones im Jahr 2027?",
+  "chapo": "Laut einem viel gelesenen chinesischen Blogger will HONOR die Akkus älterer Modelle gegen Versionen mit mehr Kapazität tauschen, etwa ab dem zweiten Quartal 2027.",
+  "corps": [
+    {
+      "p": "Was wäre, wenn dein Smartphone nach einem Akkutausch länger durchhält als im Neuzustand? Am 31. Dezember schrieb der Blogger 旺仔百事通, der oft über die Pläne von HONOR berichtet, auf Weibo, dass die Marke tatsächlich daran arbeitet."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Neue Akkus mit größerer Kapazität für einige ältere HONOR-Smartphones",
+        "Nicht alle Modelle wären dabei, zumindest nicht von Anfang an",
+        "Zwei Akkustufen werden genannt, „Pro“ und „至臻版“ (eine höherwertige Ausgabe); die zweite käme später und nicht unbedingt für dieselben Smartphones",
+        "Ein grober Zeitplan: das zweite Quartal 2027"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 3 von 5: Der Blogger hat über 900.000 Follower, nennt HONOR ausdrücklich und liefert konkrete Details. Er ist damit aber allein, und die Marke hat nichts angekündigt. Modelle, Kapazitäten und Preise sind unbekannt. Es gibt auch keinen Hinweis darauf, dass das Angebot über China hinausgeht: Warte also nicht darauf, wenn dein Akku schwächelt."
+    }
+  ],
+  "source": "Weibo (旺仔百事通)"
+},
+"honor-ecrans-pc-retour-2027": {
+  "titre": "PC-Monitore von HONOR schon Anfang 2027?",
+  "chapo": "Ein chinesisches Branchenmedium berichtet, dass Computermonitore von HONOR im ersten Quartal 2027 kommen könnten. Es ist eine einzelne Quelle mit einer erstaunlichen Geschichte: bitte mit Vorsicht genießen.",
+  "corps": [
+    {
+      "p": "Am 30. Dezember fragte der Blogger 旺仔百事通 seine Follower auf Weibo, was sie von HONOR-Monitoren halten würden. Dazu stellte er den Screenshot eines am selben Tag erschienenen Artikels von ChannelGate (视博合聚), der ein Marktgerücht wiedergibt."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "HONOR soll bereits früher ein Monitorprojekt gehabt haben, das nie zu Ende geführt wurde",
+        "Wiederbelebt würde es vom chinesischen Konzern 新紫光 (die neue Tsinghua Unigroup), der auch Monitore unter eigener Marke verkaufen würde",
+        "Als Termin wird etwa das erste Quartal 2027 genannt, ohne Modell, Größe oder Preis"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Bewertung 2 von 5: Alles beruht auf einem einzigen Artikel, der selbst von einem Gerücht spricht. Zudem bezeichnet er HONOR als Marke der Huawei-Familie, obwohl beide Unternehmen seit Ende 2020 getrennt sind, was die Glaubwürdigkeit nicht stärkt. Der Blogger stellt nur eine Frage und bestätigt nichts. Für eine Marke, die schon Laptops verkauft, wäre der Schritt logisch, doch Vorsicht ist angebracht."
+    }
+  ],
+  "source": "Weibo (旺仔百事通, Screenshot von ChannelGate)"
+},
 "pliant-large-honor-sans-camera-sous-ecran": {
   "titre": "Breites HONOR-Foldable: keine Kamera unter dem Display, anders als beim iPhone Duo?",
   "chapo": "Laut SmartPikachu übernehmen die breiten chinesischen Foldables, die er bisher kennt, die Kamera unter dem Display des iPhone Duo nicht. Seinen Beitrag verknüpft er mit dem Modell von HONOR.",
@@ -351,6 +431,12 @@ articles: {
     },
     {
       "p": "Bewertung 3 von 5: Digital Chat Station ist ein anerkannter Leaker, schreibt beim Betrugsschutz aber selbst „habe ich gehört“, und „der stärkste der Branche“ klingt nach Werbespruch. Unklar ist auch, ob es die Funktion außerhalb Chinas gäbe. Die Antwort kommt am 4. Januar."
+    },
+    {
+      "h": "Update"
+    },
+    {
+      "p": "31. Dezember 2026: Es ist bestätigt. Der offizielle HONOR-Shop stellt das X90 Pro Max auf Weibo als „Anti-Betrugs-Experten“ für die ganze Familie vor (https://m.weibo.cn/status/Ryt0fxkoW). Der chinesische Tester 码哥评测 nennt Sprachwarnungen, das Blockieren riskanter Zahlungen, die Erkennung von per KI gefälschten Stimmen und Gesichtern sowie Fernhilfe für Angehörige, auch mit Smartphones anderer Marken. Der Chip und der vollständig nutzbare Akku sind dagegen noch nicht offiziell."
     }
   ],
   "source": "Weibo (Digital Chat Station)"
@@ -516,6 +602,12 @@ articles: {
     },
     {
       "p": "Bewertung 4 von 5: Der Leaker ist anerkannt, die Zahlen sind präzise, und Guan Haitaos Beitrag macht einen Auftritt auf dem MWC sehr wahrscheinlich. Offiziell bestätigt hat HONOR aber weder Kapazität noch Namen noch Starttermin, und das Zertifizierungsdokument selbst haben wir nicht gesehen. Eine Vorführung in Barcelona sagt auch nichts über einen Verkauf in Europa: Teme sprach für den internationalen Start von Juni oder Juli 2027."
+    },
+    {
+      "h": "Update"
+    },
+    {
+      "p": "31. Dezember 2026: Der Termin ist jetzt offiziell. HONOR-Chef Li Jian kündigt auf Weibo an, dass das erste breite Foldable der Marke mit ARRI-Kinolooks auf dem MWC 2027 gezeigt wird (https://m.weibo.cn/status/Ryt7n3FIE). Zu Akku, Name und Preis sagt er nichts: Dieser Teil des Gerüchts bleibt unbestätigt."
     }
   ],
   "source": "Weibo (Digital Chat Station)"
@@ -570,6 +662,12 @@ articles: {
     },
     {
       "p": "Bewertung 1 von 5: Die Quelle ist kaum bekannt und sagt nicht, woher die Zahl stammt; die übrigen Beiträge sind bloße Kopien desselben Textes. Die Größenordnung ist für diese Reihe plausibel, mehr nicht. Am 4. Januar wissen wir es."
+    },
+    {
+      "h": "Update"
+    },
+    {
+      "p": "31. Dezember 2026: Ein anderer Weibo-Blogger, 薛定谔的机, schätzt den Startpreis eher auf 2.499 Yuan für die Version mit 8 + 128 GB (https://m.weibo.cn/status/RynLD4HAZ). Er bezeichnet die Zahl als Vermutung; beide Beträge sind also gleichermaßen unsicher."
     }
   ],
   "source": "Weibo (小绵羊说数码)"

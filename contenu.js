@@ -42,6 +42,113 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "honor-camera-de-poche-stabilisee-mwc-2027",
+      "type": "rumeur",
+      "titre": "HONOR : une caméra de poche stabilisée au MWC 2027 ?",
+      "date": "2026-12-31",
+      "gamme": "Général",
+      "fiabilite": 4,
+      "statut": "En cours",
+      "chapo": "Le PDG de HONOR promet un « tout nouveau produit d'imagerie » au MWC 2027, sans dire lequel. Une fuite de l'été fait penser à une petite caméra à stabilisateur.",
+      "corps": [
+        {
+          "p": "Le 31 décembre, Li Jian a annoncé sur Weibo que HONOR montrerait deux nouveautés au MWC 2027 : son premier pliant large avec les rendus cinéma ARRI, et un produit d'imagerie inédit. Le pliant était attendu. Le second appareil reste un mystère, et les blogueurs chinois ont vite avancé leurs hypothèses."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Officiel : un nouveau produit d'imagerie sera présenté au MWC 2027 ; HONOR ne donne ni nom, ni image, ni caractéristique",
+            "Le 22 août, Digital Chat Station écrivait que HONOR, désigné par un surnom, travaillait sur une caméra à stabilisateur tenue en main et indépendante du téléphone",
+            "Le blogueur 数码捷克 parie lui aussi sur une caméra de poche, en précisant que c'est une pure supposition",
+            "Le Robot Phone utilise déjà une caméra montée sur stabilisateur : HONOR connaît donc cette technique"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 4 sur 5 : l'arrivée d'un nouveau produit est officielle, et la piste de la caméra vient d'un leaker reconnu. Mais personne ne prouve que les deux ne font qu'un. Il pourrait aussi s'agir d'un accessoire ou d'un autre type de caméra. Réponse au salon de Barcelone, du 1er au 4 mars 2027."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (Li Jian, PDG de HONOR)",
+        "url": "https://m.weibo.cn/status/Ryt7n3FIE"
+      }
+    },
+    {
+      "slug": "honor-batteries-plus-grosses-anciens-telephones-2027",
+      "type": "rumeur",
+      "titre": "HONOR : des batteries plus grosses pour les anciens téléphones en 2027 ?",
+      "date": "2026-12-31",
+      "gamme": "Général",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "Selon un blogueur chinois bien suivi, HONOR préparerait le remplacement de la batterie d'anciens modèles par une version de plus grande capacité, vers le deuxième trimestre 2027.",
+      "corps": [
+        {
+          "p": "Et si changer la batterie de ton téléphone te faisait gagner de l'autonomie par rapport au neuf ? Le 31 décembre, le blogueur 旺仔百事通, qui parle souvent des projets de HONOR, a écrit sur Weibo que la marque y travaillait bel et bien."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Des batteries neuves de plus grande capacité pour certains anciens téléphones HONOR",
+            "Tous les modèles ne seraient pas concernés, du moins pas dès le départ",
+            "Deux niveaux de batterie sont cités, « Pro » et « 至臻版 » (édition supérieure) ; le second arriverait plus tard, et pas forcément pour les mêmes téléphones",
+            "Un calendrier approximatif : le deuxième trimestre 2027"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : le blogueur est suivi par plus de 900 000 personnes, nomme clairement HONOR et donne des détails précis. Mais il est seul à le dire, et la marque n'a rien annoncé. Aucun modèle, aucune capacité et aucun prix ne sont connus. Rien n'indique non plus que l'offre sortirait de Chine : n'attends pas après elle pour remplacer une batterie fatiguée."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (旺仔百事通)",
+        "url": "https://m.weibo.cn/status/RyteF8H4q"
+      }
+    },
+    {
+      "slug": "honor-ecrans-pc-retour-2027",
+      "type": "rumeur",
+      "titre": "HONOR : des écrans PC à la marque dès le début de 2027 ?",
+      "date": "2026-12-31",
+      "gamme": "PC et tablettes",
+      "fiabilite": 2,
+      "statut": "En cours",
+      "chapo": "Un média professionnel chinois évoque l'arrivée d'écrans d'ordinateur HONOR au premier trimestre 2027. La source est unique et son récit étonne : à prendre avec prudence.",
+      "corps": [
+        {
+          "p": "Le 30 décembre, le blogueur 旺仔百事通 a demandé à ses abonnés sur Weibo ce qu'ils penseraient de moniteurs HONOR. Il a joint la capture d'un article publié le même jour par ChannelGate (视博合聚), qui rapporte une rumeur de marché."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "HONOR aurait déjà eu un projet d'écrans d'ordinateur, resté sans suite",
+            "Il serait relancé par le groupe chinois 新紫光 (nouveau Tsinghua Unigroup), qui vendrait aussi des écrans sous sa propre marque",
+            "La sortie est annoncée vers le premier trimestre 2027, sans modèle, taille ni prix"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 2 sur 5 : tout repose sur un seul article, qui parle lui-même de rumeur. Il présente en plus HONOR comme une marque de la famille Huawei, alors que les deux entreprises sont séparées depuis fin 2020, ce qui n'aide pas à le croire. Le blogueur, lui, pose une question et ne confirme rien. L'idée reste logique pour une marque qui vend déjà des PC portables, mais la prudence s'impose."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (旺仔百事通, capture de ChannelGate)",
+        "url": "https://m.weibo.cn/status/RykSwt2bg"
+      }
+    },
+    {
       "slug": "pliant-large-honor-sans-camera-sous-ecran",
       "type": "rumeur",
       "titre": "Pliant large HONOR : pas de caméra cachée sous l'écran, contrairement à l'iPhone Duo ?",
@@ -84,7 +191,7 @@ window.CONTENU = {
       "date": "2026-12-30",
       "gamme": "Série chiffrée",
       "fiabilite": 3,
-      "statut": "En cours",
+      "statut": "Confirmée",
       "chapo": "À quelques jours de la présentation du 4 janvier, Digital Chat Station évoque une protection par IA contre les arnaques, au niveau du système. Il en parle comme d'un ouï-dire.",
       "corps": [
         {
@@ -106,6 +213,12 @@ window.CONTENU = {
         },
         {
           "p": "Indice 3 sur 5 : Digital Chat Station est un leaker reconnu, mais il écrit lui-même « j'ai entendu dire » pour la fonction anti-arnaque, et « la plus poussée du secteur » sent le slogan. On ne sait pas non plus si elle existerait hors de Chine. Réponse le 4 janvier."
+        },
+        {
+          "h": "Mise à jour"
+        },
+        {
+          "p": "31 décembre 2026 : c'est confirmé. La boutique officielle de HONOR sur Weibo présente le X90 Pro Max comme un « expert anti-arnaque » pour toute la famille (https://m.weibo.cn/status/Ryt0fxkoW). Un testeur chinois, 码哥评测, cite des alertes vocales, le blocage de paiements à risque, la détection des voix et visages truqués par IA et une aide à distance pour les proches, même avec un téléphone d'une autre marque. La puce et la batterie utilisable en totalité, elles, ne sont pas encore officielles."
         }
       ],
       "source": {
@@ -325,6 +438,12 @@ window.CONTENU = {
         },
         {
           "p": "Indice 4 sur 5 : le leaker est reconnu, il donne des chiffres précis et le message de Guan Haitao rend une présence au MWC très probable. Mais HONOR n'a officialisé ni la capacité, ni le nom, ni la date de sortie, et nous n'avons pas vu le document de certification lui-même. Une présentation à Barcelone ne dit rien non plus d'une vente en Europe : Teme parlait de juin ou juillet 2027 pour l'international."
+        },
+        {
+          "h": "Mise à jour"
+        },
+        {
+          "p": "31 décembre 2026 : le rendez-vous est désormais officiel. Li Jian, PDG de HONOR, annonce sur Weibo que le premier pliant large de la marque, avec les rendus cinéma ARRI, sera présenté au MWC 2027 (https://m.weibo.cn/status/Ryt7n3FIE). Il ne dit rien de la batterie, du nom ni du prix : cette partie de la rumeur reste à confirmer."
         }
       ],
       "source": {
@@ -397,6 +516,12 @@ window.CONTENU = {
         },
         {
           "p": "Indice 1 sur 5 : la source est peu connue, ne dit pas d'où vient le chiffre, et les reprises ne sont que des copies du même texte. L'ordre de grandeur est plausible pour cette gamme, rien de plus. Réponse le 4 janvier."
+        },
+        {
+          "h": "Mise à jour"
+        },
+        {
+          "p": "31 décembre 2026 : un autre blogueur Weibo, 薛定谔的机, estime plutôt le prix de départ à 2 499 yuans pour la version 8 + 128 Go (https://m.weibo.cn/status/RynLD4HAZ). Il présente ce chiffre comme une supposition : les deux montants restent donc aussi fragiles l'un que l'autre."
         }
       ],
       "source": {
