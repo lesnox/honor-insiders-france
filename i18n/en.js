@@ -301,6 +301,33 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"telephone-large-honor-prix-3999-5000-yuans": {
+  "titre": "HONOR wide phone: priced between 3,999 and 5,000 yuan?",
+  "chapo": "Two Weibo accounts give different prices for HONOR's upcoming wide phone. Neither cites a source, so this is very shaky information to be treated with great caution.",
+  "corps": [
+    {
+      "p": "HONOR is said to be working on a non-folding phone with a wider screen than usual, expected in spring 2027. Until now, leaks have mostly covered its specifications. On 31 December, two Chinese bloggers talked about its price, with a gap of around 1,000 yuan between them."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "A starting price of 3,999 yuan according to 小绵羊说数码, commenting on a concept image: a lemon yellow body, two camera rings and a 9.5:16 screen",
+        "A price closer to 5,000 yuan according to 叫兽科技说, who compares it with two other wide phones already on sale",
+        "A battery of around 9,000 mAh, mentioned by both accounts",
+        "A disagreement over the chip: Snapdragon 8 Elite Gen 5 for the first, a 2 nm flagship model for the second"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 1 out of 5: the two figures do not match and nobody explains where they come from. The first goes with a concept image that its author admits is far from production. 小绵羊说数码 had already put forward an unsourced price for the X90 Pro Max. Nor is there any indication of whether this phone will join the HONOR 800 series or be released in France."
+    }
+  ],
+  "source": "Weibo (小绵羊说数码)"
+},
 "honor-camera-de-poche-stabilisee-mwc-2027": {
   "titre": "HONOR: a stabilised pocket camera at MWC 2027?",
   "chapo": "HONOR's CEO is promising a “brand-new imaging product” at MWC 2027 without saying what it is. A leak from last summer points to a small gimbal camera.",
@@ -668,8 +695,10 @@ articles: {
     },
     {
       "p": "31 December 2026: another Weibo blogger, 薛定谔的机, instead estimates a starting price of 2,499 yuan for the 8 + 128 GB version (https://m.weibo.cn/status/RynLD4HAZ). He presents the figure as a guess, so both amounts are equally shaky."
-    }
-  ],
+    },
+   { "h": "Update" },
+   { "p": "1 January 2027: a third figure in just a few days. The Weibo account 小黄玩数码 reports 2,299 yuan for the 8 + 128 GB version and 3,499 yuan for the 12 + 512 GB version (https://m.weibo.cn/status/Ryvod9R3c). It describes this as a number circulating online and does not say where it comes from. It also counts on China's purchase subsidies to bring the price below 2,000 yuan, although they no longer cover phones in 2027. The score stays at 1." }
+ ],
   "source": "Weibo (小绵羊说数码)"
 },
 "magic-10-ultra-grand-angle-200-mpx": {
@@ -1175,7 +1204,9 @@ articles: {
    "p": "Score 2 out of 5: the chip claim rests on a single, little-followed blogger and contradicts another leak. Only the battery and charging are corroborated. Caution until the official spec sheet."
   },
    { "h": "Update" },
-   { "p": "28 December 2026: Digital Chat Station, a well-established leaker, now also names the Dimensity 7550 Elite and an 18.8:9 screen. The MediaTek lead is becoming much stronger. HONOR has made the 13,500 mAh battery and a 7-inch screen official, but not the chip yet: the answer comes on 4 January." }
+   { "p": "28 December 2026: Digital Chat Station, a well-established leaker, now also names the Dimensity 7550 Elite and an 18.8:9 screen. The MediaTek lead is becoming much stronger. HONOR has made the 13,500 mAh battery and a 7-inch screen official, but not the chip yet: the answer comes on 4 January." },
+   { "h": "Update" },
+   { "p": "1 January 2027: Weibo blogger 叫兽科技说 says demo units can already be seen in stores in China, and also names the Dimensity 7550 Elite, along with a 7-inch 1.5K display (https://m.weibo.cn/status/RyuOYsIoC). The MediaTek theory gains more weight, but as far as we know HONOR still has not made the chip official." }
  ],
  "source": "Weibo (via 暨南数码 and 黄海峰看科技)"
 },
@@ -1811,7 +1842,9 @@ articles: {
    "Codename “Krupp”, burgundy colour and three rear lenses"
   ] },
   { h: "Our take" },
-  { p: "Score 4 out of 5: the phone is confirmed and the information comes from Digital Chat Station, one of the most reliable leakers in the Chinese market, corroborated by Fixed Focus Digital. Price, weight and launch countries remain unknown, including for France." }
+  { p: "Score 4 out of 5: the phone is confirmed and the information comes from Digital Chat Station, one of the most reliable leakers in the Chinese market, corroborated by Fixed Focus Digital. Price, weight and launch countries remain unknown, including for France." },
+   { "h": "Update" },
+   { "p": "1 January 2027: on 31 December, Digital Chat Station again mentioned the Power 3 and its 14,000 mAh, at the top of his ranking of the biggest batteries in Chinese phones (https://m.weibo.cn/status/RyuXqb5zT). He adds that several brands, which he does not name, are trying to launch models of around 15,000 mAh in 2027. HONOR has not yet made the Power 3's capacity official." }
  ],
  source: "Notebookcheck"
 },

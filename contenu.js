@@ -42,6 +42,42 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "telephone-large-honor-prix-3999-5000-yuans",
+      "type": "rumeur",
+      "titre": "Téléphone large HONOR : un prix entre 3 999 et 5 000 yuans ?",
+      "date": "2027-01-01",
+      "gamme": "Général",
+      "fiabilite": 1,
+      "statut": "En cours",
+      "chapo": "Deux comptes Weibo avancent des prix différents pour le futur téléphone large de HONOR. Aucun ne cite de source : une info très fragile, à prendre avec beaucoup de prudence.",
+      "corps": [
+        {
+          "p": "HONOR préparerait un téléphone non pliant à l'écran plus large que la moyenne, attendu au printemps 2027. Jusqu'ici, les fuites portaient surtout sur sa fiche technique. Le 31 décembre, deux blogueurs chinois ont parlé de son prix, avec un écart d'environ 1 000 yuans entre eux."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un prix de départ de 3 999 yuans selon 小绵羊说数码, qui commente une image de concept : une coque jaune citron, deux anneaux photo et un écran au format 9,5:16",
+            "Un tarif plutôt autour de 5 000 yuans selon 叫兽科技说, qui le compare à deux autres téléphones larges déjà en vente",
+            "Une batterie d'environ 9 000 mAh citée par les deux comptes",
+            "Un désaccord sur la puce : Snapdragon 8 Elite Gen 5 pour le premier, modèle haut de gamme gravé en 2 nm pour le second"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 1 sur 5 : les deux montants ne concordent pas et personne n'explique d'où ils viennent. Le premier accompagne une image de concept, que son auteur juge lui-même loin de la production. 小绵羊说数码 avait déjà avancé un prix sans source pour le X90 Pro Max. Rien ne dit non plus si ce téléphone rejoindra la série HONOR 800, ni s'il sortira en France."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (小绵羊说数码)",
+        "url": "https://m.weibo.cn/status/RyxMQEhI0"
+      }
+    },
+    {
       "slug": "honor-camera-de-poche-stabilisee-mwc-2027",
       "type": "rumeur",
       "titre": "HONOR : une caméra de poche stabilisée au MWC 2027 ?",
@@ -522,7 +558,9 @@ window.CONTENU = {
         },
         {
           "p": "31 décembre 2026 : un autre blogueur Weibo, 薛定谔的机, estime plutôt le prix de départ à 2 499 yuans pour la version 8 + 128 Go (https://m.weibo.cn/status/RynLD4HAZ). Il présente ce chiffre comme une supposition : les deux montants restent donc aussi fragiles l'un que l'autre."
-        }
+        },
+        { "h": "Mise à jour" },
+        { "p": "1er janvier 2027 : troisième montant en quelques jours. Le compte Weibo 小黄玩数码 rapporte un prix de 2 299 yuans pour la version 8 + 128 Go et de 3 499 yuans pour la version 12 + 512 Go (https://m.weibo.cn/status/Ryvod9R3c). Il parle d'un chiffre qui circule sur le web, sans en donner l'origine. Il compte aussi sur les aides à l'achat chinoises pour passer sous 2 000 yuans, alors qu'elles ne couvrent plus les téléphones en 2027. L'indice reste à 1." }
       ],
       "source": {
         "nom": "Weibo (小绵羊说数码)",
@@ -1171,7 +1209,9 @@ window.CONTENU = {
         },
         {
           "p": "28 décembre 2026 : Digital Chat Station, leaker reconnu, cite à son tour le Dimensity 7550 Elite et un écran au format 18,8:9. La piste MediaTek devient nettement plus solide. HONOR a officialisé la batterie de 13 500 mAh et un écran de 7 pouces, mais pas encore la puce : réponse le 4 janvier."
-        }
+        },
+        { "h": "Mise à jour" },
+        { "p": "1er janvier 2027 : le blogueur Weibo 叫兽科技说 indique que des exemplaires de démonstration sont déjà visibles en magasin en Chine, et cite à son tour le Dimensity 7550 Elite, avec un écran 1.5K de 7 pouces (https://m.weibo.cn/status/RyuOYsIoC). La piste MediaTek se confirme un peu plus, mais HONOR n'a toujours pas officialisé la puce à notre connaissance." }
       ],
       "source": {
         "nom": "Weibo (relais 暨南数码 et 黄海峰看科技)",
@@ -2444,7 +2484,9 @@ window.CONTENU = {
           "Nom de code « Krupp », coloris bordeaux et trois objectifs à l'arrière"
         ] },
         { h: "Notre avis" },
-        { p: "Indice 4 sur 5 : le téléphone est confirmé et les infos viennent de Digital Chat Station, l'un des leakers les plus fiables du marché chinois, recoupé par Fixed Focus Digital. Le prix, le poids et les pays de lancement restent inconnus, notamment pour la France." }
+        { p: "Indice 4 sur 5 : le téléphone est confirmé et les infos viennent de Digital Chat Station, l'un des leakers les plus fiables du marché chinois, recoupé par Fixed Focus Digital. Le prix, le poids et les pays de lancement restent inconnus, notamment pour la France." },
+        { "h": "Mise à jour" },
+        { "p": "1er janvier 2027 : le 31 décembre, Digital Chat Station a de nouveau cité le Power 3 et ses 14 000 mAh, en tête de son classement des plus grosses batteries de téléphones chinois (https://m.weibo.cn/status/RyuXqb5zT). Il ajoute que plusieurs marques, sans les nommer, tentent de lancer des modèles d'environ 15 000 mAh en 2027. HONOR n'a pas encore officialisé la capacité du Power 3." }
       ],
       source: { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Honor-s-next-outdoor-phone-appears-with-two-headlight-style-flashes.1481452.0.html" }
     },
