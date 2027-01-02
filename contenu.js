@@ -42,6 +42,115 @@ window.CONTENU = {
      Pour savoir ce qui reste à traduire : node outils/traductions.mjs */
   articles: [
     {
+      "slug": "telephone-large-honor-empreinte-ultrasons-sans-visage-3d",
+      "type": "rumeur",
+      "titre": "Téléphone large HONOR : une empreinte à ultrasons, mais pas de reconnaissance faciale 3D ?",
+      "date": "2027-01-02",
+      "gamme": "Magic",
+      "fiabilite": 3,
+      "statut": "En cours",
+      "chapo": "SmartPikachu affirme que deux marques testent un lecteur d'empreintes à ultrasons sur leur futur téléphone large, sans visage 3D. HONOR n'est cité que par un mot-dièse, et une autre fuite disait l'inverse.",
+      "corps": [
+        {
+          "p": "Le futur téléphone large de HONOR, qui ne se plie pas, fait encore parler de lui. Le 2 janvier, SmartPikachu (智慧皮卡丘) a évoqué sur Weibo la façon dont il se déverrouillerait. Sa phrase vise deux marques qu'il ne nomme pas, mais elle s'accompagne du mot-dièse « Magic9 » de HONOR."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Un lecteur d'empreintes à ultrasons, technique qui se loge sous l'écran, serait en test chez les deux marques",
+            "Pas de reconnaissance faciale 3D ni de lecteur d'empreintes sur la tranche à ce stade",
+            "Une fuite de 郭丶静, le 21 décembre, évoquait au contraire un possible visage 3D sur le téléphone large de HONOR",
+            "Huawei Central reprend le message en y ajoutant une batterie de 9 000 mAh, un petit écran au dos et une sortie au deuxième trimestre : rien de cela ne figure dans le message d'origine"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 3 sur 5 : SmartPikachu est un leaker connu, et il répond par de simples émojis aux lecteurs qui parlent de HONOR, sans les contredire. Mais la marque n'apparaît que par un mot-dièse, et les fuites se contredisent sur le visage 3D. L'appareil serait encore en test : ce choix peut changer."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (SmartPikachu)",
+        "url": "https://m.weibo.cn/status/RyNewd9sE"
+      }
+    },
+    {
+      "slug": "honor-magic-famille-formats-larges-premier-semestre-2027",
+      "type": "rumeur",
+      "titre": "HONOR Magic : toute une famille de formats larges au premier semestre 2027 ?",
+      "date": "2027-01-02",
+      "gamme": "Magic",
+      "fiabilite": 4,
+      "statut": "En cours",
+      "chapo": "Digital Chat Station cite une « famille large » HONOR Magic parmi les téléphones à surveiller d'ici l'été. Le téléphone large de la marque pourrait donc porter le nom Magic.",
+      "corps": [
+        {
+          "p": "Le 2 janvier, Digital Chat Station (数码闲聊站) a publié sur Weibo sa liste des téléphones à attendre au premier semestre 2027. HONOR y figure en toutes lettres, non pas avec un modèle précis, mais avec une « famille large » Magic."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "Une « famille large » HONOR Magic attendue au premier semestre 2027, citée à côté de celle d'OPPO",
+            "Aucun nom de modèle, aucune caractéristique et aucun prix dans le message",
+            "En commentaire, le leaker ajoute que la plupart des téléphones de sa liste arriveraient après le Nouvel An chinois, en mars et avril",
+            "Le mot « famille » laisse penser au pliant large, officiellement attendu au MWC 2027, et au téléphone large non pliant : c'est notre lecture, il ne le précise pas"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 4 sur 5 : le leaker est reconnu et nomme clairement HONOR et la gamme Magic. La composition de cette famille reste une déduction. Teme, lui, rangeait plutôt le téléphone large dans la série N ou HONOR 800 : deux appareils différents sont possibles. Rien n'est dit sur une sortie en France."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (Digital Chat Station)",
+        "url": "https://m.weibo.cn/status/RyLvQuQE7"
+      }
+    },
+    {
+      "slug": "pliant-large-honor-prix-9499-12999-yuans",
+      "type": "rumeur",
+      "titre": "Pliant large HONOR : un prix dès 9 499 yuans ?",
+      "date": "2027-01-02",
+      "gamme": "Magic V",
+      "fiabilite": 1,
+      "statut": "En cours",
+      "chapo": "Un blogueur chinois avance une grille de prix complète pour le premier pliant large de HONOR. C'est un simple pronostic personnel, sans source : à prendre avec beaucoup de prudence.",
+      "corps": [
+        {
+          "p": "HONOR présentera son premier pliant large au MWC 2027, début mars, mais n'a rien dit de son prix. Le 1er janvier, le compte Weibo 寒科技 s'est lancé dans ce qu'il appelle lui-même une « prédiction audacieuse »."
+        },
+        {
+          "h": "Ce qui circule"
+        },
+        {
+          "ul": [
+            "9 499 yuans en 12 + 256 Go",
+            "10 499 yuans en 12 + 512 Go",
+            "11 499 yuans en 16 + 512 Go",
+            "12 999 yuans en 16 Go + 1 To",
+            "La hausse du prix de la mémoire rendrait, selon lui, un tarif accessible peu probable"
+          ]
+        },
+        {
+          "h": "Notre avis"
+        },
+        {
+          "p": "Indice 1 sur 5 : ce n'est pas une fuite mais l'estimation d'un seul blogueur, qui ne cite aucune source. L'argument de la mémoire plus chère se tient, pas au point de valider ces montants. Ils concernent la Chine : inutile de les convertir pour deviner un prix en France."
+        }
+      ],
+      "source": {
+        "nom": "Weibo (寒科技)",
+        "url": "https://m.weibo.cn/status/RyH3Aj7ZM"
+      }
+    },
+    {
       "slug": "telephone-large-honor-prix-3999-5000-yuans",
       "type": "rumeur",
       "titre": "Téléphone large HONOR : un prix entre 3 999 et 5 000 yuans ?",
@@ -1314,7 +1423,9 @@ window.CONTENU = {
         { h: "Notre avis" },
         { p: "Indice 4 sur 5 : la date chinoise vient de Digital Chat Station et colle avec ce qu'a laissé entendre le PDG de HONOR, ce qui la rend solide. La date mondiale, elle, repose sur un seul leaker moins suivi : prenez juin-juillet comme une tendance, pas comme une date ferme. Comme les Magic V précédents, une sortie en France est probable, mais rien n'est confirmé." },
         { h: "Mise à jour" },
-        { p: "22 décembre 2026 : Digital Chat Station décrit sur Weibo un prototype de pliant large avec une puce Snapdragon gravée en 2 nm, un écran de 7,6 pouces, une batterie d'un peu plus de 7 000 mAh, une charnière nettement revue pour rendre le pli presque imperceptible et des capteurs de 200 Mpx. Rendez-vous serait donné après le Nouvel An chinois. Il ne nomme pas la marque, mais le média chinois 快科技 (Kuai Technology) l'attribue au premier pliant large de HONOR, et ces éléments correspondent à ceux déjà connus du Magic V7." }
+        { p: "22 décembre 2026 : Digital Chat Station décrit sur Weibo un prototype de pliant large avec une puce Snapdragon gravée en 2 nm, un écran de 7,6 pouces, une batterie d'un peu plus de 7 000 mAh, une charnière nettement revue pour rendre le pli presque imperceptible et des capteurs de 200 Mpx. Rendez-vous serait donné après le Nouvel An chinois. Il ne nomme pas la marque, mais le média chinois 快科技 (Kuai Technology) l'attribue au premier pliant large de HONOR, et ces éléments correspondent à ceux déjà connus du Magic V7." },
+        {"h":"Mise à jour"},
+        {"p":"2 janvier 2027 : SmartPikachu situe à son tour le pliant large de HONOR, comme celui d'OPPO, aux alentours de mars (https://m.weibo.cn/status/RyL5D39t7). Il cite une puce de la série Snapdragon « 8E6 » (sixième génération), un capteur principal de 200 Mpx et un pli moins visible que celui de l'iPhone Duo. Les deux marques en seraient à tester l'adaptation de l'interface et les fonctions d'IA."}
       ],
       source: { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Global-launch-window-leaks-for-new-premium-wide-foldable-with-record-breaking-battery.1484960.0.html" }
     },

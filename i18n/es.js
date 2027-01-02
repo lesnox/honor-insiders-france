@@ -301,6 +301,88 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "¿Cuántos mAh tiene la batería del Power 3? Escribe el número, sin espacios."
 },
 articles: {
+"telephone-large-honor-empreinte-ultrasons-sans-visage-3d": {
+  "titre": "Teléfono ancho de HONOR: ¿huella por ultrasonidos, pero sin reconocimiento facial 3D?",
+  "chapo": "SmartPikachu afirma que dos marcas prueban un lector de huellas por ultrasonidos en sus futuros teléfonos anchos, sin reconocimiento facial 3D. HONOR solo aparece en una etiqueta, y otra filtración decía lo contrario.",
+  "corps": [
+    {
+      "p": "El futuro teléfono ancho de HONOR, que no se pliega, vuelve a dar que hablar. El 2 de enero, SmartPikachu (智慧皮卡丘) comentó en Weibo cómo se desbloquearía. Su frase se refiere a dos marcas que no nombra, pero lleva la etiqueta «Magic9» de HONOR."
+    },
+    {
+      "h": "Lo que se dice"
+    },
+    {
+      "ul": [
+        "Un lector de huellas por ultrasonidos, una técnica que va bajo la pantalla, estaría en pruebas en ambas marcas",
+        "Ni reconocimiento facial 3D ni lector de huellas lateral por ahora",
+        "Una filtración de 郭丶静 del 21 de diciembre apuntaba, en cambio, a un posible reconocimiento facial 3D en el teléfono ancho de HONOR",
+        "Huawei Central recoge el mensaje y añade una batería de 9.000 mAh, una pequeña pantalla trasera y un lanzamiento en el segundo trimestre: nada de eso figura en el mensaje original"
+      ]
+    },
+    {
+      "h": "Nuestra opinión"
+    },
+    {
+      "p": "Índice 3 de 5: SmartPikachu es un filtrador conocido, y responde con simples emojis a los lectores que hablan de HONOR, sin contradecirlos. Pero la marca solo aparece en una etiqueta, y las filtraciones se contradicen sobre el reconocimiento facial 3D. El teléfono seguiría en pruebas, así que la decisión puede cambiar."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"honor-magic-famille-formats-larges-premier-semestre-2027": {
+  "titre": "HONOR Magic: ¿toda una familia de formato ancho en el primer semestre de 2027?",
+  "chapo": "Digital Chat Station cita una «familia ancha» HONOR Magic entre los teléfonos que habrá que seguir antes del verano. El teléfono ancho de la marca podría llevar, por tanto, el nombre Magic.",
+  "corps": [
+    {
+      "p": "El 2 de enero, Digital Chat Station (数码闲聊站) publicó en Weibo su lista de teléfonos más esperados del primer semestre de 2027. HONOR aparece con todas las letras, no con un modelo concreto, sino con una «familia ancha» Magic."
+    },
+    {
+      "h": "Lo que se dice"
+    },
+    {
+      "ul": [
+        "Una «familia ancha» HONOR Magic esperada en el primer semestre de 2027, citada junto a la de OPPO",
+        "Ningún nombre de modelo, ninguna característica y ningún precio en el mensaje",
+        "En los comentarios, el filtrador añade que la mayoría de los teléfonos de su lista llegarían después del Año Nuevo chino, en marzo y abril",
+        "La palabra «familia» hace pensar en el plegable ancho, previsto oficialmente para el MWC 2027, y en el teléfono ancho no plegable: es nuestra lectura, él no lo precisa"
+      ]
+    },
+    {
+      "h": "Nuestra opinión"
+    },
+    {
+      "p": "Índice 4 de 5: el filtrador es reconocido y nombra con claridad a HONOR y la gama Magic. La composición de esta familia sigue siendo una deducción. Teme, por su parte, situaba el teléfono ancho en la serie N o en la serie HONOR 800, así que podría haber dos dispositivos distintos. No se dice nada de un lanzamiento en Francia."
+    }
+  ],
+  "source": "Weibo (Digital Chat Station)"
+},
+"pliant-large-honor-prix-9499-12999-yuans": {
+  "titre": "Plegable ancho de HONOR: ¿un precio desde 9.499 yuanes?",
+  "chapo": "Un bloguero chino propone una lista completa de precios para el primer plegable ancho de HONOR. Es un simple pronóstico personal, sin fuente: hay que tomarlo con mucha cautela.",
+  "corps": [
+    {
+      "p": "HONOR presentará su primer plegable ancho en el MWC 2027, a principios de marzo, pero no ha dicho nada de su precio. El 1 de enero, la cuenta de Weibo 寒科技 se lanzó a lo que ella misma llama una «predicción audaz»."
+    },
+    {
+      "h": "Lo que se dice"
+    },
+    {
+      "ul": [
+        "9.499 yuanes con 12 + 256 GB",
+        "10.499 yuanes con 12 + 512 GB",
+        "11.499 yuanes con 16 + 512 GB",
+        "12.999 yuanes con 16 GB + 1 TB",
+        "La subida del precio de la memoria haría poco probable, en su opinión, una tarifa asequible"
+      ]
+    },
+    {
+      "h": "Nuestra opinión"
+    },
+    {
+      "p": "Índice 1 de 5: no es una filtración, sino la estimación de un solo bloguero que no cita ninguna fuente. El argumento de la memoria más cara tiene sentido, pero no basta para validar estas cifras. Se refieren a China: no sirve de nada convertirlas para adivinar un precio en Francia."
+    }
+  ],
+  "source": "Weibo (寒科技)"
+},
 "telephone-large-honor-prix-3999-5000-yuans": {
   "titre": "Teléfono ancho de HONOR: ¿un precio entre 3.999 y 5.000 yuanes?",
   "chapo": "Dos cuentas de Weibo dan precios distintos para el futuro teléfono ancho de HONOR. Ninguna cita una fuente: es una información muy frágil, que hay que tomar con mucha cautela.",
@@ -1296,7 +1378,9 @@ articles: {
    },
    {
     "p": "22 de diciembre de 2026: Digital Chat Station describe en Weibo un prototipo de plegable ancho con un Snapdragon de 2 nm, pantalla de 7,6 pulgadas, una batería de algo más de 7000 mAh, una bisagra muy renovada para que el pliegue sea casi imperceptible y cámaras de 200 Mpx. Llegaría después del Año Nuevo chino. No nombra la marca, pero el medio chino 快科技 (Kuai Technology) lo atribuye al primer plegable ancho de HONOR, y los datos coinciden con lo que ya se sabía del Magic V7."
-   }
+   },
+    {"h":"Actualización"},
+    {"p":"2 de enero de 2027: SmartPikachu también sitúa el plegable ancho de HONOR, como el de OPPO, en torno a marzo (https://m.weibo.cn/status/RyL5D39t7). Cita un chip de la serie Snapdragon «8E6» (sexta generación), una cámara principal de 200 Mpx y un pliegue menos visible que el del iPhone Duo. Ambas marcas estarían probando la adaptación de la interfaz y las funciones de IA."}
   ],
   "source": "Notebookcheck"
  },

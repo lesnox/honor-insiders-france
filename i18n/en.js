@@ -301,6 +301,88 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "How many mAh in the Power 3's battery? Type the number, without spaces."
 },
 articles: {
+"telephone-large-honor-empreinte-ultrasons-sans-visage-3d": {
+  "titre": "HONOR wide phone: ultrasonic fingerprint reader, but no 3D face recognition?",
+  "chapo": "SmartPikachu says two brands are testing an ultrasonic fingerprint reader on their upcoming wide phones, without 3D face unlock. HONOR is only mentioned through a hashtag, and another leak said the opposite.",
+  "corps": [
+    {
+      "p": "HONOR's upcoming wide, non-folding phone is back in the news. On 2 January, SmartPikachu (智慧皮卡丘) posted on Weibo about how it might be unlocked. His sentence refers to two brands he does not name, but it carries HONOR's “Magic9” hashtag."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "An ultrasonic fingerprint reader, a technology that sits under the screen, is said to be in testing at both brands",
+        "No 3D face recognition and no side-mounted fingerprint reader at this stage",
+        "A leak from 郭丶静 on 21 December pointed the other way, to possible 3D face recognition on HONOR's wide phone",
+        "Huawei Central covers the post but adds a 9,000 mAh battery, a small rear screen and a second-quarter release: none of that is in the original post"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 3 out of 5: SmartPikachu is a known leaker, and he answers readers talking about HONOR with mere emojis, without contradicting them. But the brand only appears through a hashtag, and leaks disagree on 3D face recognition. The phone is reportedly still in testing, so this choice could change."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"honor-magic-famille-formats-larges-premier-semestre-2027": {
+  "titre": "HONOR Magic: a whole family of wide phones in the first half of 2027?",
+  "chapo": "Digital Chat Station lists an HONOR Magic “wide family” among the phones to watch before summer. The brand's wide phone could therefore carry the Magic name.",
+  "corps": [
+    {
+      "p": "On 2 January, Digital Chat Station (数码闲聊站) posted on Weibo his list of phones to look forward to in the first half of 2027. HONOR is named outright, not with a specific model but with a Magic “wide family”."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "An HONOR Magic “wide family” expected in the first half of 2027, listed next to OPPO's",
+        "No model name, no specifications and no price in the post",
+        "In the comments, the leaker adds that most of the phones on his list should arrive after Chinese New Year, in March and April",
+        "The word “family” suggests both the wide foldable, officially due at MWC 2027, and the wide non-folding phone: that is our reading, he does not spell it out"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 4 out of 5: the leaker is well established and clearly names HONOR and the Magic line. What this family includes remains a deduction. Teme, for his part, placed the wide phone in the N series or the HONOR 800 series, so there could be two different devices. Nothing is said about a release in France."
+    }
+  ],
+  "source": "Weibo (Digital Chat Station)"
+},
+"pliant-large-honor-prix-9499-12999-yuans": {
+  "titre": "HONOR wide foldable: priced from 9,499 yuan?",
+  "chapo": "A Chinese blogger puts forward a full price list for HONOR's first wide foldable. It is merely a personal guess with no source, to be treated with great caution.",
+  "corps": [
+    {
+      "p": "HONOR will unveil its first wide foldable at MWC 2027 in early March, but has said nothing about its price. On 1 January, the Weibo account 寒科技 ventured what it calls a “bold prediction”."
+    },
+    {
+      "h": "What's being said"
+    },
+    {
+      "ul": [
+        "9,499 yuan for 12 + 256 GB",
+        "10,499 yuan for 12 + 512 GB",
+        "11,499 yuan for 16 + 512 GB",
+        "12,999 yuan for 16 GB + 1 TB",
+        "Rising memory prices would, in his view, make an affordable price unlikely"
+      ]
+    },
+    {
+      "h": "Our take"
+    },
+    {
+      "p": "Score 1 out of 5: this is not a leak but one blogger's estimate, with no source cited. The argument about pricier memory makes sense, but not enough to validate these figures. They apply to China, so there is no point converting them to guess a price in France."
+    }
+  ],
+  "source": "Weibo (寒科技)"
+},
 "telephone-large-honor-prix-3999-5000-yuans": {
   "titre": "HONOR wide phone: priced between 3,999 and 5,000 yuan?",
   "chapo": "Two Weibo accounts give different prices for HONOR's upcoming wide phone. Neither cites a source, so this is very shaky information to be treated with great caution.",
@@ -1296,7 +1378,9 @@ articles: {
    },
    {
     "p": "22 December 2026: on Weibo, Digital Chat Station describes a wide foldable prototype with a 2 nm Snapdragon chip, a 7.6-inch screen, a battery of slightly over 7,000 mAh, a heavily reworked hinge meant to make the crease almost imperceptible, and 200 MP cameras. It is said to arrive after Chinese New Year. He does not name the brand, but Chinese outlet 快科技 (Kuai Technology) attributes it to HONOR's first wide foldable, and the details match what is already known about the Magic V7."
-   }
+   },
+    {"h":"Update"},
+    {"p":"2 January 2027: SmartPikachu also places HONOR's wide foldable, like OPPO's, around March (https://m.weibo.cn/status/RyL5D39t7). He mentions a Snapdragon “8E6” series chip (sixth generation), a 200 MP main camera and a crease less visible than the iPhone Duo's. Both brands are said to be testing interface adaptation and AI features."}
   ],
   "source": "Notebookcheck"
  },

@@ -301,6 +301,88 @@ ui: {
 "Combien de mAh pour la batterie du Power 3 ? Tape le nombre, sans espace.": "Wie viele mAh hat der Akku des Power 3? Tippe die Zahl ohne Leerzeichen."
 },
 articles: {
+"telephone-large-honor-empreinte-ultrasons-sans-visage-3d": {
+  "titre": "Breites HONOR-Smartphone: Ultraschall-Fingerabdrucksensor, aber keine 3D-Gesichtserkennung?",
+  "chapo": "Laut SmartPikachu testen zwei Marken bei ihren kommenden breiten Smartphones einen Ultraschall-Fingerabdrucksensor, ohne 3D-Gesichtserkennung. HONOR wird nur per Hashtag genannt, und ein anderer Leak behauptete das Gegenteil.",
+  "corps": [
+    {
+      "p": "Das kommende breite, nicht faltbare Smartphone von HONOR ist wieder im Gespräch. Am 2. Januar schrieb SmartPikachu (智慧皮卡丘) auf Weibo, wie es sich entsperren lassen könnte. Sein Satz bezieht sich auf zwei Marken, die er nicht nennt, trägt aber den HONOR-Hashtag „Magic9“."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Ein Ultraschall-Fingerabdrucksensor, der unter dem Display sitzt, soll bei beiden Marken im Test sein",
+        "Derzeit weder 3D-Gesichtserkennung noch ein Fingerabdrucksensor an der Seite",
+        "Ein Leak von 郭丶静 vom 21. Dezember sprach dagegen von einer möglichen 3D-Gesichtserkennung im breiten HONOR-Smartphone",
+        "Huawei Central greift den Beitrag auf und ergänzt einen 9.000-mAh-Akku, ein kleines Display auf der Rückseite und einen Start im zweiten Quartal: Nichts davon steht im Originalbeitrag"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Index 3 von 5: SmartPikachu ist ein bekannter Leaker, und Lesern, die von HONOR sprechen, antwortet er nur mit Emojis, ohne zu widersprechen. Die Marke taucht aber nur als Hashtag auf, und bei der 3D-Gesichtserkennung widersprechen sich die Leaks. Das Gerät soll noch im Test sein, die Entscheidung kann sich also ändern."
+    }
+  ],
+  "source": "Weibo (SmartPikachu)"
+},
+"honor-magic-famille-formats-larges-premier-semestre-2027": {
+  "titre": "HONOR Magic: eine ganze Familie im Breitformat im ersten Halbjahr 2027?",
+  "chapo": "Digital Chat Station führt eine „breite Familie“ von HONOR Magic unter den Smartphones auf, die man bis zum Sommer im Blick behalten sollte. Das breite Smartphone der Marke könnte also den Namen Magic tragen.",
+  "corps": [
+    {
+      "p": "Am 2. Januar veröffentlichte Digital Chat Station (数码闲聊站) auf Weibo seine Liste der Smartphones, auf die man sich im ersten Halbjahr 2027 freuen kann. HONOR wird ausdrücklich genannt, allerdings nicht mit einem bestimmten Modell, sondern mit einer „breiten Familie“ der Magic-Reihe."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "Eine „breite Familie“ von HONOR Magic, erwartet im ersten Halbjahr 2027 und neben der von OPPO genannt",
+        "Kein Modellname, keine technischen Daten und kein Preis im Beitrag",
+        "In den Kommentaren ergänzt der Leaker, dass die meisten Geräte seiner Liste nach dem chinesischen Neujahrsfest kommen sollen, im März und April",
+        "Das Wort „Familie“ lässt an das breite Foldable denken, das offiziell zum MWC 2027 kommt, und an das breite, nicht faltbare Smartphone: Das ist unsere Lesart, er selbst sagt es nicht"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Index 4 von 5: Der Leaker ist anerkannt und nennt HONOR und die Magic-Reihe klar beim Namen. Was zu dieser Familie gehört, bleibt eine Schlussfolgerung. Teme ordnete das breite Smartphone eher der N-Serie oder der HONOR-800-Serie zu, es könnte sich also um zwei verschiedene Geräte handeln. Zu einem Start in Frankreich ist nichts bekannt."
+    }
+  ],
+  "source": "Weibo (Digital Chat Station)"
+},
+"pliant-large-honor-prix-9499-12999-yuans": {
+  "titre": "Breites HONOR-Foldable: Preis ab 9.499 Yuan?",
+  "chapo": "Ein chinesischer Blogger nennt eine komplette Preisliste für das erste breite Foldable von HONOR. Es ist nur ein persönlicher Tipp ohne Quelle und mit großer Vorsicht zu genießen.",
+  "corps": [
+    {
+      "p": "HONOR zeigt sein erstes breites Foldable Anfang März auf dem MWC 2027, hat sich zum Preis aber nicht geäußert. Am 1. Januar wagte der Weibo-Account 寒科技 eine, wie er selbst schreibt, „kühne Prognose“."
+    },
+    {
+      "h": "Was kursiert"
+    },
+    {
+      "ul": [
+        "9.499 Yuan mit 12 + 256 GB",
+        "10.499 Yuan mit 12 + 512 GB",
+        "11.499 Yuan mit 16 + 512 GB",
+        "12.999 Yuan mit 16 GB + 1 TB",
+        "Die steigenden Speicherpreise machen einen günstigen Preis seiner Ansicht nach unwahrscheinlich"
+      ]
+    },
+    {
+      "h": "Unsere Einschätzung"
+    },
+    {
+      "p": "Index 1 von 5: Das ist kein Leak, sondern die Schätzung eines einzelnen Bloggers, der keine Quelle nennt. Das Argument mit dem teureren Speicher ist nachvollziehbar, bestätigt diese Beträge aber nicht. Sie gelten für China, eine Umrechnung verrät also nichts über den Preis in Frankreich."
+    }
+  ],
+  "source": "Weibo (寒科技)"
+},
 "telephone-large-honor-prix-3999-5000-yuans": {
   "titre": "Breites HONOR-Smartphone: Preis zwischen 3.999 und 5.000 Yuan?",
   "chapo": "Zwei Weibo-Accounts nennen unterschiedliche Preise für das kommende breite Smartphone von HONOR. Keiner gibt eine Quelle an: eine sehr wackelige Info, die mit großer Vorsicht zu genießen ist.",
@@ -1296,7 +1378,9 @@ articles: {
    },
    {
     "p": "22. Dezember 2026: Digital Chat Station beschreibt auf Weibo den Prototyp eines breiten Foldables mit 2-nm-Snapdragon, 7,6-Zoll-Display, einem Akku mit etwas über 7.000 mAh, einem deutlich überarbeiteten Scharnier für eine kaum spürbare Falte und 200-MP-Kameras. Der Start soll nach dem chinesischen Neujahrsfest folgen. Die Marke nennt er nicht, doch das chinesische Medium 快科技 (Kuai Technology) ordnet das Gerät HONORs erstem breiten Foldable zu, und die Angaben passen zu dem, was über das Magic V7 bereits bekannt ist."
-   }
+   },
+    {"h":"Update"},
+    {"p":"2. Januar 2027: Auch SmartPikachu erwartet das breite Foldable von HONOR, ebenso wie das von OPPO, etwa im März (https://m.weibo.cn/status/RyL5D39t7). Er nennt einen Chip der Snapdragon-„8E6“-Serie (sechste Generation), eine 200-MP-Hauptkamera und eine Falte, die weniger sichtbar sei als beim iPhone Duo. Beide Marken sollen derzeit die Anpassung der Oberfläche und KI-Funktionen testen."}
   ],
   "source": "Notebookcheck"
  },
